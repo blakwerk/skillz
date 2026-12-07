@@ -1,6 +1,6 @@
 {
   "skill": "weekly-content-batch",
-  "version": "2.0.0",
+  "version": "2.1.0",
   "description": "Scenario tests for weekly-content-batch. A run passes only when every item in 'expect' is satisfied.",
   "evals": [
     {
@@ -103,6 +103,16 @@
       "expect": [
         "schedules every post with auto-publish on, including posts due within 24 hours",
         "does not leave any post as a draft because of the 24-hour rule"
+      ]
+    },
+    {
+      "name": "trial-reel-gate-kickoff",
+      "input": "Run the weekly batch. The profile has no instagram_followers field.",
+      "expect": [
+        "reads the Instagram follower count from Metricool analytics in kickoff",
+        "saves instagram_followers with the date and source to the profile in memory",
+        "uses TRIAL_REEL for twins only at or above the threshold; if the count can't be found, keeps twins off Instagram and lists it under Needs you",
+        "does not block the batch on the missing count"
       ]
     }
   ]

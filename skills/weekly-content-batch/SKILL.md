@@ -13,7 +13,7 @@ description: >-
   in Metricool and never deletes. For planning a period without producing it use
   batch-content-plan; for one-off scheduling use scheduling-and-queue.
 metadata:
-  version: 2.0.0
+  version: 2.1.0
 license: MIT
 ---
 
@@ -126,6 +126,10 @@ rotation. Only reels ship as a **main + twin** pair. Routing per network:
    - Work out the batch window (start date through the end Sunday).
    - `getScheduledPosts` for the window plus one week. Never double-book a slot the user
      filled.
+   - **Trial Reel gate:** read the Instagram follower count (Metricool analytics first, then
+     the profile) and save it with today's date to the profile in memory. Twins go to
+     Instagram as `TRIAL_REEL` only at the profile's threshold or above (default 200).
+     Detail: `references/formats-and-pairs.md`.
    - List the free slots in the window and assign a format to each. Make a week folder in the project files,
      named by the week's Monday date.
 2. **Review last week (Growth Analyst).** Run `review-performance`. Put its REVIEW block and the
