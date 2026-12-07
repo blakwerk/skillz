@@ -1,14 +1,14 @@
 {
-  "name": "social-media-skills",
+  "name": "skillz",
   "owner": {
-    "name": "Frank Heijdenrijk"
+    "name": "blakwerk"
   },
   "plugins": [
     {
-      "name": "social-media-skills",
+      "name": "skillz",
       "source": "./",
-      "description": "106 social media skills for AI agents \u2014 strategy, writing, video, design, platform growth, publishing, and analytics.",
-      "version": "1.0.1"
+      "description": "109 social media skills for AI agents: a weekly short-form process (batch, auto-publish via Metricool, review) on top of strategy, writing, video, design, growth and analytics craft.",
+      "version": "2.0.0"
     }
   ]
 }

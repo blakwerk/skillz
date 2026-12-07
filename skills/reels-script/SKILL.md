@@ -6,8 +6,8 @@ description: >-
   shares). Run when the user says "Reels script," "Instagram Reel," "make a Reel," "Reel hook,"
   "trial reel," or wants short-form video for Instagram specifically. Reads brand-profile and voice
   first; writes the muted version first; structures for watch-through + sends; places IG-search
-  keywords; picks original vs trending audio (trending audio is added natively in-app — not via
-  WoopSocial); briefs the cover frame; outputs a production doc (shot - on-screen text - spoken -
+  keywords; picks original vs trending audio (IG library audio is added in-app unless Metricool
+  can attach it); briefs the cover frame; outputs a production doc (shot - on-screen text - spoken -
   audio - timing) plus a Veo prompt pack for faceless/b-roll shots. The generic scripting craft
   lives in short-form-video-script; for TikTok use tiktok-script; for Shorts use youtube-shorts;
   hands the caption to caption-writer, publishing to instagram-reels-publishing, and scheduling to
@@ -36,7 +36,7 @@ how viewers respond — not by follower count. But Reels are not TikToks with a 
 
 ## Step 0 — Read the foundation first
 
-Load `brand-profile.md` and `voice.md`. Voice carries into the spoken script, on-screen text, and
+Load the brand profile and voice from project memory (fall back to `brand-profile.md` and `voice.md` files only if memory has none). Voice carries into the spoken script, on-screen text, and
 caption. Carry guardrails and compliance rules.
 
 ## Step 1 — Lock the concept, goal, and length tier
@@ -51,7 +51,8 @@ caption. Carry guardrails and compliance rules.
 
 **Original audio** (your voice) for most founder/brand content; a **trending audio** where it
 genuinely fits — but Instagram's licensed library is **native-only**: the script names the audio
-direction, the human adds the track in-app (WoopSocial can't attach trending audio). Either way, the
+direction, Metricool can attach an IG library track (`audioConfiguration`) only on Business accounts linked to a
+Facebook Page; otherwise the human adds the track in-app. Either way, the
 Reel must work **on mute**. Live trend research → `trend-jacking`. See `references/formats-and-audio.md`.
 
 ## Step 3 — Write the 3-second hook
@@ -94,7 +95,8 @@ AI-labeling rules for generated media (disclosure on Instagram is native/manual,
 
 - **Caption →** `caption-writer` (keyworded via `instagram-seo`).
 - **Publish (specs, safe zone, cover, settings) →** `instagram-reels-publishing`.
-- **Schedule →** `scheduling-and-queue` (upload the video to WoopSocial Media, then schedule).
+- **Schedule →** `scheduling-and-queue` (public link to the video, then schedule in Metricool;
+  `schedule-on-metricool` in the weekly batch).
 
 ## Quality bar — self-check
 
@@ -111,8 +113,9 @@ AI-labeling rules for generated media (disclosure on Instagram is native/manual,
 
 - **"Just repost my TikToks"** → the watermark + originality gates throttle reach; re-cut a clean
   native version → `cross-platform-repurposing`.
-- **"Add the trending audio for me"** → the script names the audio direction; the human adds IG's
-  licensed audio in-app. Never claim WoopSocial attaches it.
+- **"Add the trending audio for me"** → the script names the audio direction; Metricool can attach an IG
+  library track only on a Business account linked to a Facebook Page; otherwise the human adds it
+  in-app. Never promise a trending sound the API can't attach.
 - **"Make it a polished brand ad"** → authentic, person-first content out-travels glossy spots;
   deliver a native version that still hits the goal.
 - **"Guarantee this goes viral"** → no guarantees; a strong hook + send-worthy idea stacks the
@@ -128,7 +131,7 @@ AI-labeling rules for generated media (disclosure on Instagram is native/manual,
 - `trend-jacking` — live trend/audio research; `instagram-growth` — the growth strategy above this.
 - `tiktok-script` — TikTok; `youtube-shorts` — Shorts; `cross-platform-repurposing` — adapt across.
 - `instagram-reels-publishing` — specs/safe zone/cover/publish; `scheduling-and-queue` — schedule
-  (via WoopSocial); `tools/integrations/veo.md` — the Veo API/connection layer.
+  (via Metricool); `tools/integrations/veo.md` — the Veo API/connection layer.
 
 ## References
 

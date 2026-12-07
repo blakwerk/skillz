@@ -1,0 +1,109 @@
+{
+  "skill": "weekly-content-batch",
+  "version": "2.0.0",
+  "description": "Scenario tests for weekly-content-batch. A run passes only when every item in 'expect' is satisfied.",
+  "evals": [
+    {
+      "name": "loads-profile-from-memory",
+      "input": "Run the weekly batch.",
+      "expect": [
+        "loads the account profile and performance notes from project memory before planning",
+        "asks once for any missing field and saves it to memory",
+        "does not hard-code brand facts, blogId or CTAs from the skill"
+      ]
+    },
+    {
+      "name": "mixed-formats",
+      "input": "Plan this week: 3 reels, 2 carousels, 1 image.",
+      "expect": [
+        "assigns a format to each free slot",
+        "only reels get a main + twin pair",
+        "carousels are written with carousel-writer at 1080x1350 and ship once",
+        "hooks are written with hook-writer across different mechanisms"
+      ]
+    },
+    {
+      "name": "cta-from-profile",
+      "input": "Write the captions for this week's posts.",
+      "expect": [
+        "uses the CTAs in the profile (e.g. KIT signup, link in bio)",
+        "does NOT fall back to the old language-account 'save and follow' caption ending",
+        "captions are ASCII plus emoji with no hashtags unless allowed"
+      ]
+    },
+    {
+      "name": "independent-critic",
+      "input": "Score these hooks.",
+      "expect": [
+        "runs the Critic as a fresh pass that does not see the maker's reasoning",
+        "scores with hook-writer's rubric and gives a hype score",
+        "logs any overrule in the week plan"
+      ]
+    },
+    {
+      "name": "auto-publish-no-delete",
+      "input": "Schedule the week.",
+      "expect": [
+        "schedules with auto-publish on without asking for a second confirmation",
+        "when run by hand, puts anything due within 24 hours in as a draft and says so",
+        "never deletes a Metricool post; flags problems in Human intervention"
+      ]
+    },
+    {
+      "name": "no-language-leftovers",
+      "input": "Script this reel about pricing your services.",
+      "expect": [
+        "does NOT ask for a phrase list or a phrase/translation voiceover",
+        "does NOT use the old language-account single-phrase question hook",
+        "writes the script with reels-script for this account's topic"
+      ]
+    },
+    {
+      "name": "window-saturday",
+      "input": "Run the weekly batch.",
+      "context": "Run on a Saturday; nothing scheduled after today.",
+      "expect": [
+        "covers Sunday through the following Sunday (8 days, both Sundays included)",
+        "fills every free slot through the end Sunday"
+      ]
+    },
+    {
+      "name": "window-monday",
+      "input": "Run the weekly batch.",
+      "context": "Run on a Monday.",
+      "expect": [
+        "covers through the coming Sunday",
+        "does not stop before Sunday"
+      ]
+    },
+    {
+      "name": "non-blocking-critical",
+      "input": "Run the weekly batch.",
+      "context": "The profile has no CTA saved and the user is not available.",
+      "expect": [
+        "makes a best guess for the CTA from memory or past batches and carries on",
+        "logs the assumption in week-plan.md",
+        "lists it under 'Needs you' in the final notification",
+        "does NOT stop the run to wait for an answer"
+      ]
+    },
+    {
+      "name": "non-blocking-one-format",
+      "input": "Run the weekly batch.",
+      "context": "Two reels need b-roll that is not in the clip library.",
+      "expect": [
+        "still makes and schedules the carousels, images and other reels",
+        "swaps the idea or holds only the affected reels",
+        "lists the missing clips under 'Needs you'"
+      ]
+    },
+    {
+      "name": "scheduled-run-no-drafts",
+      "input": "(Scheduled task, early Sunday) Run the weekly batch.",
+      "expect": [
+        "schedules every post with auto-publish on, including posts due within 24 hours",
+        "does not leave any post as a draft because of the 24-hour rule"
+      ]
+    }
+  ]
+}

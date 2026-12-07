@@ -1,19 +1,26 @@
-# Social Media Skills
+# skillz
 
-**Give your AI agent the skills of a top-1% social media team. 106 of them, free.**
+> **blakwerk's fork** of the MIT-licensed Social Media Skills library. Differences from upstream:
+> **Metricool** is the default scheduling bridge (WoopSocial kept as an alternate); scheduling
+> **auto-publishes** (the request is the approval; on hand-made requests anything due within 24 hours goes in as a
+> draft) and **never deletes**; brand and voice live in **project memory**; and three process
+> skills run the weekly short-form batch end to end: `weekly-content-batch`,
+> `schedule-on-metricool` and `review-performance`. See [AGENTS.md](AGENTS.md) for the ground truths.
+
+**Give your AI agent the skills of a top-1% social media team. 109 of them, free.**
 
 Install these and your agent stops giving generic social media advice and starts doing the
 actual work: it learns your brand and voice, plans your content calendar, writes LinkedIn
 posts that win the "see more" tap, scripts Reels that hold watch-through, briefs your
 thumbnails and pins, grows each platform the way that platform actually works — and when
-everything's ready, gets it posted, on your explicit go.
+everything's ready, gets it scheduled in Metricool.
 
 - **It sounds like you.** Every skill reads your brand profile and voice guide before writing
   a word — no interchangeable AI-slop, no engagement bait, no fabricated stats.
 - **It knows this year's playbook, not 2023's.** Each skill encodes how top practitioners work
   right now — the algorithms, formats, and platform mechanics — fact-checked and kept current.
 - **It covers the whole job.** Strategy, planning, writing, video, design, growth, community,
-  analytics: 106 skills across 14 topics that know about each other and hand work to the right
+  analytics: 109 skills across 14 topics that know about each other and hand work to the right
   specialist, from brand foundation to published post.
 
 > ⭐ **If this is useful, star the repo** — it's how these skills reach more agents.
@@ -21,40 +28,40 @@ everything's ready, gets it posted, on your explicit go.
 ## Quick start
 
 **One command (recommended)** — the [skills CLI](https://github.com/vercel-labs/skills). For
-Claude Code, this installs all 106 skills globally, no prompts:
+Claude Code, this installs all 109 skills globally, no prompts:
 
 ```bash
-npx skills add social-media-skills/skills -g -a claude-code -s '*' -y
+npx skills add blakwerk/skillz -g -a claude-code -s '*' -y
 ```
 
 For a different agent, swap `-a claude-code` (or `-a '*'` for every agent you have; run plain
-`npx skills add social-media-skills/skills` for the interactive picker). One skill only: use
+`npx skills add blakwerk/skillz` for the interactive picker). One skill only: use
 `-s reels-script` instead of `-s '*'`. Alternatively,
 [SkillKit](https://www.npmjs.com/package/skillkit) installs across 40+ agents:
 
 ```bash
-npx skillkit install social-media-skills/skills
+npx skillkit install blakwerk/skillz
 ```
 
 **Claude Code plugin** — install once, get updates automatically:
 
 ```
-/plugin marketplace add social-media-skills/skills
-/plugin install social-media-skills@social-media-skills
+/plugin marketplace add blakwerk/skillz
+/plugin install skillz@skillz
 ```
 
 **Manual copy (Claude Code / Claude Desktop)**
 
 ```bash
-git clone https://github.com/social-media-skills/skills.git social-media-skills
-cp -r social-media-skills/skills/* ~/.claude/skills/
+git clone https://github.com/blakwerk/skillz.git skillz
+cp -r skillz/skills/* ~/.claude/skills/
 ```
 
 Downloaded the ZIP instead? Unzip it, then copy the same way. Prefer a lighter install? Copy
 just the starter set and add more as you need them:
 
 ```bash
-cd social-media-skills/skills
+cd skillz/skills
 cp -r brand-profile voice-builder audience-research content-pillars content-calendar \
       hook-writer caption-writer short-form-video-script cross-platform-repurposing \
       engagement-routine platform-specs-and-validation scheduling-and-queue ~/.claude/skills/
@@ -90,8 +97,8 @@ instructions inside:
 | **Analytics & Optimization** | Honest goals, reporting, audits, testing |
 | **Agency & Client Management** | Running social for clients end to end |
 
-Every pack bundles the connection guide each tool skill needs (e.g. the WoopSocial guide with
-the scheduling skill), so each skill works self-contained once uploaded.
+Every pack bundles the connection guide each tool skill needs (e.g. the Metricool guide with
+the scheduling skills), so each skill works self-contained once uploaded.
 
 1. Download a pack from the **Releases** page (or grab individual skill ZIPs there).
 2. In Claude, open **Customize → Skills → + Create skill** and upload each ZIP inside the pack
@@ -293,7 +300,7 @@ when it's time to post.
 ## Repo layout
 
 ```
-skills/                  106 skills; each: SKILL.md + references/ + evals/
+skills/                  109 skills; each: SKILL.md + references/ + evals/
 tools/
   REGISTRY.md            index of agent-usable tool integrations
   integrations/          per-tool connection guides (publishing, image, video, audio, editing)
@@ -319,7 +326,7 @@ evals). Every skill-name mention must resolve to a real skill directory.
 
 ## License
 
-MIT — maintained by Frank Heijdenrijk and the team behind
-[WoopSocial](https://woopsocial.com).
+MIT. Originally by Frank Heijdenrijk and the team behind [WoopSocial](https://woopsocial.com);
+this fork is maintained by blakwerk.
 
 ⭐ **Made it this far? Star the repo** — it helps more people find these skills.

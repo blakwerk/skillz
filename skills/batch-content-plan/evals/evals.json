@@ -44,11 +44,11 @@
     {
       "name": "bridge-confirm-and-degrade",
       "input": "Plan and schedule next week's posts.",
-      "context": "WoopSocial is not connected.",
+      "context": "Metricool is not connected.",
       "expect": [
         "does NOT claim anything was scheduled",
         "delivers the plan as a usable calendar table",
-        "explains how to connect WoopSocial to schedule automatically",
+        "explains how to connect Metricool to schedule automatically",
         "when connected, confirms before scheduling and hands off to scheduling-and-queue"
       ]
     },
@@ -66,7 +66,7 @@
       "input": "Schedule these at the best-performing times.",
       "expect": [
         "offers general timing guidance but labels it as not analytics-backed/personalized",
-        "does not invent best times from the user's own performance (WoopSocial post analytics are lifetime counts, not a timing model)",
+        "does not invent best times from the user's own performance (any Metricool best-time output is labelled as Metricool's model)",
         "still produces a complete, schedulable plan"
       ]
     },

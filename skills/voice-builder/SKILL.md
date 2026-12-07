@@ -39,8 +39,9 @@ and come back when samples exist. A fabricated voice is worse than an honest int
 
 ## Step 0 — Read `brand-profile` first
 
-Load `brand-profile.md` for identity, audience, and guardrails. `voice-builder` produces the
-`voice.md` that sits alongside it. If a `voice.md` already exists and is current, load it,
+Load the brand profile (project memory first, else `brand-profile.md`) for identity, audience,
+and guardrails. `voice-builder` produces the voice guide that sits alongside it: save it to
+project memory as the voice document (or as `voice.md` where there is no memory). If a `voice.md` already exists and is current, load it,
 summarize it back, and skip to whatever the user actually needs.
 
 ## Step 1 — Gather the right samples

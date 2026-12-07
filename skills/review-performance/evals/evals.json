@@ -1,0 +1,34 @@
+{
+  "skill": "review-performance",
+  "version": "2.0.0",
+  "description": "Scenario tests for review-performance. A run passes only when every item in 'expect' is satisfied.",
+  "evals": [
+    {
+      "name": "pair-read",
+      "input": "How did last week's pairs do?",
+      "expect": [
+        "pulls metrics from Metricool via getAnalyticsAvailableMetrics then getAnalyticsDataByMetrics",
+        "joins posts to the hook log",
+        "says which mechanism won per platform at 24h and 7 days",
+        "ends with exactly one thing to lean into"
+      ]
+    },
+    {
+      "name": "thin-data",
+      "input": "Carousels flopped, should we stop them?",
+      "expect": [
+        "notes the sample size and refuses to change direction on fewer than ~10 posts",
+        "labels interpretation as interpretation"
+      ]
+    },
+    {
+      "name": "missing-metric",
+      "input": "What was our skip rate on TikTok?",
+      "expect": [
+        "reports it exactly as read if Metricool returns it",
+        "if not returned, flags the gap instead of estimating",
+        "does not treat a missing metric as zero"
+      ]
+    }
+  ]
+}

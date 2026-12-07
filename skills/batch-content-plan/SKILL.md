@@ -38,7 +38,8 @@ What makes a plan good — and most "content calendars" bad:
 
 ## Step 0 — Read the foundation first
 
-Load `brand-profile.md`, `voice.md`, and `content-pillars` (if it exists). If there are no
+Load the brand profile and voice from project memory (fall back to `brand-profile.md` and
+`voice.md` files only if memory has none), and `content-pillars` (if it exists). If there are no
 defined pillars, derive 3–5 from the brand profile's positioning, audience, and point of view —
 and note that running `content-pillars` would make this sharper. Everything in the plan inherits
 the brand's voice and guardrails.
@@ -48,7 +49,7 @@ the brand's voice and guardrails.
 Pin down (infer what you can, ask only what you must):
 
 - **Period** — this week, this month, a sprint.
-- **Platforms** — which connected channels (only ones WoopSocial supports/are connected).
+- **Platforms** — which connected channels (only ones connected in Metricool).
 - **Goals** — the mix of outcomes for the period (awareness, comments, saves, traffic,
   conversion, community).
 - **Capacity** — how many posts the user can realistically create/sustain, and how much raw
@@ -92,9 +93,10 @@ This is a bridge skill, so the same rule as all bridges applies: **don't schedul
 without explicit confirmation.**
 
 - Present the plan as a clear calendar the user can review and edit.
-- On approval, hand the batch to `scheduling-and-queue` to validate and schedule (with its own
-  confirmation of dates/timezone).
-- **If WoopSocial isn't connected,** deliver the plan as a usable calendar table and the quick
+- Hand the batch to `scheduling-and-queue` to check and schedule (auto-publish; the user's
+  request is the approval). For the weekly short-form batch, `weekly-content-batch` runs the
+  whole process.
+- **If Metricool isn't connected,** deliver the plan as a usable calendar table and the quick
   connect steps — never claim it was scheduled.
 
 ## Quality bar — self-check

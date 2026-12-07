@@ -1,72 +1,57 @@
 # Scheduling Workflow
 
-The mechanics of getting finished posts safely onto the calendar — the order of operations,
-timing, batching, and how not to make a mess.
+The order of operations for getting finished posts onto the calendar without a mess.
 
-## Queue vs schedule vs publish-now
+## Delivery modes (Metricool)
 
-Three modes, three different user intents — confirm which one you're in:
+- **Scheduled, auto-publish** (`autoPublish: true`, `draft: false`) — the default. Goes out at
+  the exact datetime in the brand's time zone.
+- **Draft** (`draft: true`) — saved, not scheduled. Used, on hand-made requests, for anything due within 24 hours of
+  the request, so a human sees it before it goes out.
+- **Manual via app** (`autoPublish: false`) — Metricool sends a push to the mobile app and a
+  human posts it. Use only when a network or feature needs a hand (for example a trending sound
+  that can't be set via the API) or the user asks.
+- **Review flow** (`createScheduledPostForReview`) — only when the user wants named reviewers
+  to approve; needs a Metricool team plan.
 
-- **Schedule** — post goes out at a specific future datetime. The default and safest. Always
-  pin the exact date, time, and **timezone**.
-- **Queue** — post is added to a recurring posting slot/cadence rather than a fixed time. Use
-  when the user thinks in "add to the queue" terms. Confirm the queue/cadence it lands in.
-- **Publish now** — goes out immediately. **Irreversible** — treat it like a one-way door and
-  confirm explicitly and separately (see `safety-and-confirmation.md`).
+## Order of operations
 
-When the user is vague ("post this"), ask which they mean; don't assume publish-now.
+1. **Connect** — `getBrandSettings`; confirm `blogId` and time zone.
+2. **Media** — get every file to a public link.
+3. **Check** — pre-publish checks per network.
+4. **Calendar** — `getScheduledPosts`; no double-booking, no duplicates.
+5. **Create** — one post first, read the response, then the rest.
+6. **Record** — post ids, planner link; report.
 
-## The order of operations
+## Time zones
 
-Always in this order — skipping validation or confirmation is how accounts get spammed:
+A time with no time zone is a bug. Use the brand's IANA zone from `getBrandSettings`, resolve
+relative times ("tomorrow morning") to an exact datetime, and echo times back with the zone.
 
-1. **Connect / discover** — Health check; discover projects + accounts (Step 0).
-2. **Prepare media** — upload raw bytes; let WoopSocial detect MIME.
-3. **Validate** — run every post through WoopSocial's validate before committing. Fix/flag
-   failures.
-4. **Preview + confirm** — show what/where/when/how-many; get explicit yes.
-5. **Create** — schedule/queue/publish.
-6. **Verify** — read back IDs; report results; optionally register a webhook.
+## Batches
 
-## Timezones (a common, costly mistake)
+- Check the whole set first, then schedule. No per-post confirmation prompt.
+- Show the user a summary table after scheduling (count, networks, date range, ids, drafts).
+- If a batch runs into a plan or network limit, say so and propose how to handle it; don't
+  silently drop posts.
 
-A time with no timezone is a bug. Always:
+## Never double-post
 
-- Confirm the timezone explicitly the first time you schedule in a session.
-- Echo scheduled times back **with the timezone** ("Tue Jul 8, 9:00am CEST").
-- Resolve relative times ("tomorrow morning," "this evening") to an exact datetime and confirm
-  it before scheduling.
-
-## Batching & bulk plans
-
-For multi-post or 30-day plans (often from `batch-content-plan`):
-
-- **Validate the whole set first**, then confirm **once** with a clear summary table (count,
-  platforms, date range), not one prompt per post.
-- Show the table so the user can spot a wrong date or account before anything is committed.
-- If the batch exceeds a plan limit (e.g., X monthly cap), say so up front and propose how to
-  handle it (trim, reschedule, or skip that platform) — don't silently drop posts.
-
-## Deduplication — never double-post
-
-- Before scheduling, check whether an equivalent post is already scheduled for the same
-  account/time; if so, flag it rather than creating a duplicate.
-- On **partial failure** in a batch, track exactly which posts succeeded (by returned ID) and
-  re-attempt **only** the failures. Re-running the whole batch is the classic way to double-post.
+- Check `getScheduledPosts` for an equivalent post before creating.
+- On partial failure, track which posts succeeded (by id) and re-attempt only the failures.
 - Never "retry to be safe" a create call whose result you didn't read.
 
-## Error handling
+## Errors
 
-- Surface the **actual** error message; don't paper over it.
-- Distinguish *validation* failures (fix the post) from *delivery/connection* failures (retry
-  the specific call or check the connection).
-- If an account is disconnected or a token expired, say so and point the user to reconnect in
-  WoopSocial — don't keep retrying.
-- For confirmation that a scheduled post actually published, prefer a **webhook** over
-  re-checking manually.
+- Surface the actual error. Metricool errors on the same input are final: fix the input, don't
+  resend it unchanged.
+- Validation failures → fix the post. Connection failures → say so and point the user to
+  reconnect Metricool.
 
-## Editing & deleting
+## Fixing a scheduled post
 
-- The core Posts tools support delete, not in-place update. To change a scheduled post, confirm
-  a **delete + recreate**.
-- Deletion is irreversible — confirm the specific post(s) explicitly before deleting.
+- `updateScheduledPost` with the full `info` as `getScheduledPosts` returned it, only the
+  changed fields edited. Keep `carouselTags` and other fields you didn't mean to change.
+- The update changes the id and keeps the uuid; record the new id.
+- Never delete. If an update can't fix it, flag it for a human with title, brand, date and
+  time, auto-publish on or off, deadline and planner link.
