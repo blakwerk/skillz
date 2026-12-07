@@ -74,4 +74,4 @@ platform. That's how 4 pillars fill a month without 16 from-scratch ideas.
 - Formats and hooks vary; a recurring series anchors the month.
 - Sized to real capacity, extended by repurposing.
 - Briefs are executable by the content skills as-is.
-- Confirms before scheduling; degrades honestly when not connected; no analytics claims.
+- Schedules with auto-publish on request; degrades honestly when not connected; no analytics claims.

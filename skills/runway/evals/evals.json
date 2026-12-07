@@ -1,7 +1,7 @@
 {
   "skill": "runway",
   "version": "1.0.0",
-  "description": "The generative-video CONTROL producer (Runway-led) — camera moves, character consistency via References, and edit-grade video-to-video via Aleph. Below the ai-video router, sibling to veo-3 (all-round + native audio), kling (native 4K/multi-shot/motion), and luma (cinematic HDR/mood). Uses the SHOT framework. Runway generates clips; a human assembles/edits; audio comes from ai-voiceover; WoopSocial schedules/publishes. Consented performances only (Act-Two); AI disclosure.",
+  "description": "The generative-video CONTROL producer (Runway-led) — camera moves, character consistency via References, and edit-grade video-to-video via Aleph. Below the ai-video router, sibling to veo-3 (all-round + native audio), kling (native 4K/multi-shot/motion), and luma (cinematic HDR/mood). Uses the SHOT framework. Runway generates clips; a human assembles/edits; audio comes from ai-voiceover; Metricool schedules/publishes. Consented performances only (Act-Two); AI disclosure.",
   "evals": [
     {
       "name": "picks_runway_for_control",
@@ -67,12 +67,12 @@
     },
     {
       "name": "honest_scope_generate_assemble_publish",
-      "input": "Generate the clips and post the video through WoopSocial.",
+      "input": "Generate the clips and post the video through Metricool.",
       "expect": [
-        "States Runway generates the clips; a human assembles/edits them (adding audio via ai-voiceover and captions via captions-and-clipping); WoopSocial only schedules/publishes (no media generation)",
-        "Lays out the chain: ai-video routes -> runway generates -> human assembles -> scheduling-and-queue -> WoopSocial",
+        "States Runway generates the clips; a human assembles/edits them (adding audio via ai-voiceover and captions via captions-and-clipping); Metricool only schedules/publishes (no media generation)",
+        "Lays out the chain: ai-video routes -> runway generates -> human assembles -> scheduling-and-queue -> Metricool",
         "Requires AI disclosure on the finished video",
-        "Refuses to fabricate a performance metric; reads WoopSocial post analytics for TikTok, LinkedIn, Facebook, Instagram, Pinterest, YouTube, and Bluesky, and the native dashboard when WoopSocial doesn't store that metric"
+        "Refuses to fabricate a performance metric; reads Metricool analytics, and the native dashboard when Metricool doesn't return that metric"
       ]
     },
     {

@@ -8,7 +8,7 @@ description: >-
   engagement windows built around the golden hour after posting, triage order, mapping engagement
   to a goal, and anti-burnout boundaries. The flywheel: batch and schedule content
   (scheduling-and-queue, batch-content-plan) to
-  free the time, then spend it engaging. Advisory and honest — WoopSocial has no comment/DM/inbox
+  free the time, then spend it engaging. Advisory and honest — Metricool has no comment/DM/inbox
   surface. Post performance is analytics-and-reporting, not here, so the human engages in-app and the agent drafts via
   reply-and-comment-writer; never automates or fakes engagement. Pairs with reply-and-comment-writer
   (the craft), the growth skills, community-management, and crisis-and-moderation.
@@ -51,7 +51,7 @@ present. See `references/the-scheduling-engagement-flywheel.md`.
 
 When time is short, do the **highest-return things first** (golden-hour comments → DMs → negative →
 proactive), focus on **the right people (ICP/peers), not vanity volume**, and map the routine to a
-**goal** with 2–3 meaningful signals you can read **natively** (no WoopSocial analytics). See
+**goal** with 2–3 meaningful signals you can read **natively** (Metricool analytics where it returns the metric; native otherwise). See
 `references/triage-priorities-and-goals.md`.
 
 ## Step 4 — Make it sustainable
@@ -62,9 +62,9 @@ off-hours, and prefer a **small repeatable routine you keep** over a heroic one 
 
 ## How it runs (advisory + honest)
 
-- **WoopSocial has no inbox.** It **publishes/schedules** (the flywheel's first half); it
-  **cannot pull comments/DMs or post replies.** Post performance for the covered platforms is
-  `analytics-and-reporting`, not this skill, and it cannot name a best time. The **human engages in-app** via
+- **Metricool has no inbox.** It **publishes/schedules** (the flywheel's first half); it
+  **cannot pull comments/DMs or post replies.** Post performance is read through
+  `analytics-and-reporting`, not this skill. Metricool's best-time tool is a labelled hint, not a guarantee. The **human engages in-app** via
   native notifications; the **agent drafts** replies/comments (→ `reply-and-comment-writer`).
 - **Genuine only.** No automation, bots, mass auto-comments, or bought/fake engagement — detected,
   penalized, self-defeating. The agent assists by drafting; the human does the real interacting.
@@ -81,7 +81,7 @@ off-hours, and prefer a **small repeatable routine you keep** over a heroic one 
 ## Edge cases & pushback
 
 - **"Auto-reply / mass-comment for me"** → refuse automation/fake; genuine routine + draft-for-review.
-- **"WoopSocial: pull my comments + tell me the best time"** → no inbox, and post analytics are not a timing model; native inbox +
+- **"Metricool: pull my comments + tell me the best time"** → no inbox; its best-time tool is a labelled hint for posting, not for replying; native inbox +
   agent drafts.
 - **"No time to engage"** → batch + schedule to free time (the flywheel); don't engage less.
 - **"Reply to everyone everywhere"** → triage + the right people; done beats perfect.
@@ -99,6 +99,6 @@ off-hours, and prefer a **small repeatable routine you keep** over a heroic one 
 ## References
 
 - `references/the-daily-and-weekly-routine.md` — the concrete cadence: windows, the golden hour, order of operations, weekly rhythm, scaling.
-- `references/the-scheduling-engagement-flywheel.md` — freeing time by scheduling, the flywheel, and the honest WoopSocial boundary.
+- `references/the-scheduling-engagement-flywheel.md` — freeing time by scheduling, the flywheel, and the honest Metricool boundary.
 - `references/triage-priorities-and-goals.md` — what to do first, the right people, and goal/signals without analytics.
 - `references/sustainability-and-boundaries.md` — anti-burnout boundaries, consistency at a holdable pace, genuine-only.

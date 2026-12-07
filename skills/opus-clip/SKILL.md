@@ -7,7 +7,7 @@ description: >-
   plan, pull a moment from a long recording (ClipAnything moment search), or automate a clipping
   pipeline. Uses the CLIPS framework. Reads captions-and-clipping + the source skill + brand-profile
   first. The agent plans the pipeline, credit math, and QA; the HUMAN reviews every clip and approves;
-  WoopSocial publishes the finished exports (it does not clip or edit video). Integrity spine: the
+  Metricool publishes the finished exports (it does not clip or edit video). Integrity spine: the
   Virality Score is a PREDICTION for triage, never truth; 1 credit = 1 SOURCE minute; no unreviewed
   auto-post pipelines; no out-of-context clips. Distinct from captions-and-clipping (general craft),
   descript (long-form edit), capcut (short-form polish), and the platform publishing skills.
@@ -17,7 +17,7 @@ version: 1.0.0
 # opus-clip
 
 The **clip-pipeline tool skill** — choose the source, let AI find candidates, inspect and rank honestly, polish
-the top few, ship on a drip. The agent plans and QA-checks; the **human reviews every clip**; **WoopSocial
+the top few, ship on a drip. The agent plans and QA-checks; the **human reviews every clip**; **Metricool
 publishes**. (Ships with `tools/integrations/opus-clip.md`; pairs with the `captions-and-clipping` craft skill.)
 
 ## The POV: a first-pass clip finder, not a one-click viral machine
@@ -50,7 +50,7 @@ that catches everyone: **1 credit = 1 minute of SOURCE video, regardless of clip
 - **P — Polish the top few:** edit only the top 3–5, approve clean mid-scorers, discard without guilt; fix the
   hook's first line, caption errors, reframe drift, boundaries; one brand template across the batch; auto-music
   OFF → licensed/native audio at publish.
-- **S — Ship on a drip:** batch-schedule spread across the week → WoopSocial; download exports promptly; study
+- **S — Ship on a drip:** batch-schedule spread across the week → Metricool; download exports promptly; study
   real retention vs the scores monthly and recalibrate.
 
 ## The reality (verify-quarterly)
@@ -70,7 +70,7 @@ recalibration, and two worked examples: `references/workflows-and-templates.md`.
 - **The agent** plans (pipeline, prompts, triage, QA, credit math, drip) and drafts fixes; the **human reviews
   every clip** and approves (the agent can't see video; never fabricates "that clip works"). **Automation
   honesty:** API reported Business-only; Zapier/Make exist lower; **no unreviewed auto-post pipeline on any
-  tier.** **WoopSocial publishes** approved exports (its scheduler-vs-OpusClip's is a stated choice); it does
+  tier.** **Metricool publishes** approved exports (its scheduler-vs-OpusClip's is a stated choice); it does
   **not** clip/edit/score video; native audio/stickers are added in-app by the human.
 - **The score spine:** a prediction — triage, never truth, never quoted as a metric. **The fairness spine:**
   clips keep context and meaning; no manufactured endorsements or gotchas (deception/defamation); consent/
@@ -88,7 +88,7 @@ applies · **tiktok-video-publishing / instagram-reels-publishing / youtube-shor
 Reads first: **captions-and-clipping** + the **source skill** + **brand-profile/design-and-templates.** Pulls the
 master from: **descript** (the edited episode), **livestream-and-realtime** (VODs), webinars. Feeds: **capcut**
 (polish), the **platform publishing skills**, **content-recycling**, **scheduling-and-queue.** Publishes via:
-approved exports → **scheduling-and-queue → WoopSocial.** Tool file: **`tools/integrations/opus-clip.md`.**
+approved exports → **scheduling-and-queue → Metricool.** Tool file: **`tools/integrations/opus-clip.md`.**
 Measure with: native + **analytics-and-reporting** on per-clip retention vs score (recalibrate monthly) — never
 fabricated.
 
@@ -98,7 +98,7 @@ A clip pipeline that treats OpusClip as a first-pass finder: source chosen and t
 ranking only with a planned ~40% discard, every clip passed through the human three-question gate (stands alone /
 fair to the speaker with context intact / serves the audience), only the top 3–5 edited (hook line, caption
 accuracy on names/jargon, reframe drift, boundaries) with one brand template across the batch and auto-music off
-in favor of licensed/native audio, the approved set drip-scheduled and published via WoopSocial with exports
+in favor of licensed/native audio, the approved set drip-scheduled and published via Metricool with exports
 downloaded promptly, and real retention tracked against the scores monthly to recalibrate; tier/editor/API gating
 verified in-app before subscribing (API automation claimed only at the reported Business tier; no unreviewed
 auto-posting anywhere); **no score treated as truth, no out-of-context clips, no fabricated tiers/capabilities/

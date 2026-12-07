@@ -10,7 +10,7 @@ description: >-
   boxes, hex palettes), native 2K, transparency, and Layerize Text. Also covers the Ideogram
   app-editor workflow (Canvas, Magic Fill, Extend, Style References). Honest: review rendered text,
   disclose AI images and sign with C2PA, never generate real identifiable people or copyrighted
-  characters/IP/logos. The API/connection and the generate -> upload to WoopSocial Media -> attach
+  characters/IP/logos. The API/connection and the generate -> a public media link for Metricool -> attach
   flow live in tools/integrations/ideogram.md.
 metadata:
   version: 1.0.0
@@ -23,7 +23,7 @@ Write prompts that get **design-grade images with correct text and deliberate la
 **Ideogram** (**Ideogram 4.0**). This is the **prompt-craft** layer of a three-layer setup, and the
 **typography/layout sibling to `nano-banana`** under the **image-prompt** router.
 
-- **Connection/API** (per-image pricing, MCP, the *generate → upload to WoopSocial Media → attach*
+- **Connection/API** (per-image pricing, MCP, the *generate → a public media link for Metricool → attach*
   flow) → `tools/integrations/ideogram.md`.
 - **Prompt craft** (this skill) → how to direct the right asset well.
 - **Router** → `image-prompt` picks the tool for the job.
@@ -68,8 +68,8 @@ per-element **bounding boxes**, **hex palette** (up to ~16), and each text eleme
 - **Verify** the rendered **text** and composition before publishing.
 - **Disclose** AI images (**EU AI Act Article 50**, **California AB 853**) and sign with **C2PA**;
   never pass an AI image off as a real photo. Open weights are **non-commercial** (commercial → plan/API).
-- **Ship:** generate per the integration guide → **upload to WoopSocial Media → attach** via
-  `scheduling-and-queue`. WoopSocial doesn't generate images.
+- **Ship:** generate per the integration guide → **a public media link for Metricool → attach** via
+  `scheduling-and-queue`. Metricool doesn't generate images.
 
 ## Quality bar — self-check
 - Did I **match the tool to the job** (route conversational/photoreal to `nano-banana`)?
@@ -78,7 +78,7 @@ per-element **bounding boxes**, **hex palette** (up to ~16), and each text eleme
 - Did I use **JSON** where layout/text precision matters (and **magic-prompt** for casual)?
 - Did I plan **iterate-cheap → finalize**, and **verify the rendered text**?
 - Did I handle **disclosure + C2PA**, **non-commercial license**, and **refuse real people / IP / logos**?
-- Did I point to **`tools/integrations/ideogram.md`** for the API + WoopSocial flow (no claim WoopSocial
+- Did I point to **`tools/integrations/ideogram.md`** for the API + Metricool flow (no claim Metricool
   generates images)?
 
 ## Edge cases & pushback
@@ -88,12 +88,12 @@ per-element **bounding boxes**, **hex palette** (up to ~16), and each text eleme
   an original/owned alternative.
 - **"Editable text layers"** → **Layerize Text is live (beta**, all plans + API endpoint**)** — best on
   clear, straight standard type; curved/decorative text may not be detected.
-- **"Generate it in WoopSocial"** → WoopSocial doesn't generate; this prompts Ideogram, then the image
+- **"Generate it in Metricool"** → Metricool doesn't generate; this prompts Ideogram, then the image
   is uploaded to Media and attached.
 - **Long paragraph of text in-image** → keep lines short, hierarchy clear; verify the render.
 
 ## Related
-- `tools/integrations/ideogram.md` — API/pricing/MCP, the upload-to-WoopSocial flow.
+- `tools/integrations/ideogram.md` — API/pricing/MCP, the upload-to-Metricool flow.
 - `image-prompt` — the router; `nano-banana` — the conversational/photoreal image sibling.
 - `brand-profile` — the visual brand; `carousel-writer`, `caption-writer`, `hook-writer` — copy that
   pairs with the asset; `veo-3` — animate a still into video (image-to-video).

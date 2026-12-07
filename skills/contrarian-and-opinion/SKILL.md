@@ -6,7 +6,7 @@ description: >-
   someone wants a POV, a hot take, an "unpopular opinion", a contrarian angle, an opinion piece, or
   to stop sounding like everyone else and build thought leadership. Uses the STAND framework. Reads
   brand-profile + voice-builder first. The agent argues the human's OWN opinion with evidence; the
-  human owns the stance and the live debate; WoopSocial publishes. Never manufactures a stance,
+  human owns the stance and the live debate; Metricool publishes. Never manufactures a stance,
   controversy, or ragebait; no strawmen, punching down, or defamation; opinion stays clearly opinion
   and factual claims must be true. Distinct from hook-writer (the opening-line mechanic this feeds),
   educational-content-and-how-to (teaches a process), storytelling-and-narrative (narrative vs
@@ -17,7 +17,7 @@ version: 1.0.0
 # contrarian-and-opinion
 
 The **point-of-view content type** — stake a belief you actually hold, target the idea, argue it, steelman the
-other side, then declare it and engage. The **format writers** turn the argument into cuts, **WoopSocial
+other side, then declare it and engage. The **format writers** turn the argument into cuts, **Metricool
 publishes**, and the **human owns the stance** and the live debate.
 
 ## The POV: a real stance is rare and valuable — the counterfeits both fail
@@ -62,7 +62,7 @@ real takes come from, the genuine-vs-ragebait line, the post shape, and two work
 
 ## Honest scope (never violate)
 - **The agent** articulates, sharpens, and **argues the human's genuinely-held** opinion (evidence + steelman +
-  voice); the **human owns the stance + the reputational call** and engages the live debate; **WoopSocial
+  voice); the **human owns the stance + the reputational call** and engages the live debate; **Metricool
   publishes**. It does **NOT** manufacture a stance/controversy, generate ragebait, or decide whether to publish.
 - **Never** produce manufactured outrage, strawmen, punching-down, harassment, defamation, or misinformation
   dressed as opinion; **opinion stays clearly opinion** and any factual claim must be **true and sourced**;
@@ -83,7 +83,7 @@ Pulls evidence from: **data-and-original-research**, **social-proof-and-testimon
 founder**. Feeds: **hook-writer** (the take as hook), **thread-writer** + **caption-writer** + **reels-script**
 (the argument as cuts), **reply-and-comment-writer** + **community-management** (good-faith engagement),
 **social-strategy** (where POV fits the mix), **crisis-and-moderation** (if it escalates). Publishes via: the
-format writer's output → **scheduling-and-queue → WoopSocial** (human engages the debate). Measure with: native +
+format writer's output → **scheduling-and-queue → Metricool** (human engages the debate). Measure with: native +
 **analytics-and-reporting** on saves/shares + comment depth + profile visits/follows — never engagement-bait,
 never a fabricated controversy.
 
@@ -93,7 +93,7 @@ targeting the idea/practice and punching up or sideways (never down), earned wit
 inside true and sourced), steelmanning the strongest opposing view, and declared as one specific unhedged claim
 that's clearly opinion and invites genuine debate (no engagement-bait, no strawman); framed in the brand voice,
 atomized into the right format-writer cuts, with a good-faith engagement + de-escalation plan; the human owns the
-stance and the publish decision, WoopSocial publishes, and it's measured on saves/shares + comment depth + follows
+stance and the publish decision, Metricool publishes, and it's measured on saves/shares + comment depth + follows
 rather than outrage; defamation, punching-down, YMYL, and opinion-vs-fact handled; **nothing manufactured, no
 ragebait, no strawman, no fabricated controversy**; and correctly distinguished from hook-writer, educational-
 content-and-how-to, storytelling-and-narrative, and behind-the-scenes-and-founder.

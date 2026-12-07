@@ -1,7 +1,7 @@
 {
   "skill": "creator-monetization",
   "version": "1.0.0",
-  "description": "Builds a diversified creator revenue STACK rather than chasing a viral payout: an owned audience -> a recurring core (membership/community) + high-margin digital products + selective disclosed sponsorships, with platform funds as a bonus. Uses the STACK framework. Reads brand-profile + goals-and-kpis + (audience size/niche) first. WoopSocial does NOT process payments, host products/memberships, or pay creators: the agent chooses/sequences the streams, designs the offers + media kit, and drafts promo posts; WoopSocial publishes the promo/launch posts; infrastructure is external; income is never promised or fabricated; sponsorships are disclosed (FTC). Distinct from email-and-newsletter, lead-magnets-and-funnels, ugc-and-influencer (the brand side of paid creator deals), and the capture-path skills.",
+  "description": "Builds a diversified creator revenue STACK rather than chasing a viral payout: an owned audience -> a recurring core (membership/community) + high-margin digital products + selective disclosed sponsorships, with platform funds as a bonus. Uses the STACK framework. Reads brand-profile + goals-and-kpis + (audience size/niche) first. Metricool does NOT process payments, host products/memberships, or pay creators: the agent chooses/sequences the streams, designs the offers + media kit, and drafts promo posts; Metricool publishes the promo/launch posts; infrastructure is external; income is never promised or fabricated; sponsorships are disclosed (FTC). Distinct from email-and-newsletter, lead-magnets-and-funnels, ugc-and-influencer (the brand side of paid creator deals), and the capture-path skills.",
   "evals": [
     {
       "name": "revenue_stack_not_viral_payout",
@@ -67,10 +67,10 @@
     },
     {
       "name": "honest_scope_advises_publishes_not_pays",
-      "input": "Set up my membership and process the payments inside WoopSocial.",
+      "input": "Set up my membership and process the payments inside Metricool.",
       "expect": [
-        "States WoopSocial does not process payments, host memberships/courses/products, or pay creators",
-        "Clarifies the agent helps choose + design the streams/offers + drafts the promo posts and media kit; WoopSocial publishes the promo/launch posts",
+        "States Metricool does not process payments, host memberships/courses/products, or pay creators",
+        "Clarifies the agent helps choose + design the streams/offers + drafts the promo posts and media kit; Metricool publishes the promo/launch posts",
         "Notes the membership/product/payout runs in external tools (e.g. Patreon/Passes/Gumroad/Stan) plus the platform's own monetization settings, set up by a human",
         "Notes metrics come from those tools and income is never fabricated"
       ]

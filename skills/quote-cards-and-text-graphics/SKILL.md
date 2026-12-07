@@ -8,7 +8,7 @@ description: >-
   design-and-templates + voice-builder first, and pulls the line from hook-writer, storytelling, or
   data-and-original-research (a stat). The agent picks the line and specs the card; a design tool
   renders; the human approves;
-  WoopSocial publishes the image (it does not generate media). NEVER fabricates a quote, attributes an
+  Metricool publishes the image (it does not generate media). NEVER fabricates a quote, attributes an
   invented line to a real person, or strips context; verifies wording + source; consent + likeness.
   Distinct from infographic-and-data-viz, design-and-templates, caption-writer, and
   social-proof-and-testimonials.
@@ -19,7 +19,7 @@ version: 1.0.0
 
 The **typographic-graphic craft** — pick a quotable line, keep it undistorted + attributed, make one idea
 outsized, type it on-brand, and ensure legibility. The agent specs it, a **design tool renders**, the **human**
-approves, and **WoopSocial publishes** the finished image. (A lone big stat from `infographic-and-data-viz` lands
+approves, and **Metricool publishes** the finished image. (A lone big stat from `infographic-and-data-viz` lands
 here.)
 
 ## The POV: a mini-billboard for one idea — that must stay honest
@@ -65,8 +65,8 @@ templates.md`.
 
 ## Honest scope (never violate)
 - **The agent** picks the line + specs/writes the card (text, hierarchy, emphasis, attribution, layout) and
-  drafts; a **design tool renders** the final graphic; the **human** approves; **WoopSocial publishes** the
-  finished image (measurement: the platforms' native analytics). **WoopSocial does NOT generate media.**
+  drafts; a **design tool renders** the final graphic; the **human** approves; **Metricool publishes** the
+  finished image (measurement: the platforms' native analytics). **Metricool does NOT generate media.**
 - **The honesty spine (central here):** never fabricate a quote; **never attribute an invented/fictional line to a
   real person** (no fake celebrity quotes; no words in a competitor's mouth — defamation); never strip context;
   **verify** wording + source; **consent** for words/face (real or AI lookalike); testimonials follow **social-
@@ -87,7 +87,7 @@ Reads first: **brand-profile** + **design-and-templates** + **voice-builder.** P
 **contrarian-and-opinion**, **storytelling-and-narrative**, **social-proof-and-testimonials**, **text-post-and-
 microblog**, **data-and-original-research** (a stat). Feeds: **design-and-templates** / Canva (render),
 **carousel-writer** (a quote-card series), **caption-writer** (the caption). Publishes via: the design tool renders
-→ **scheduling-and-queue → WoopSocial.** Measure with: native + **analytics-and-reporting** on saves/shares +
+→ **scheduling-and-queue → Metricool.** Measure with: native + **analytics-and-reporting** on saves/shares +
 reach + profile visits — never fabricated.
 
 ## Definition of done
@@ -97,7 +97,7 @@ context, or the brand's own line; never a fabricated/misattributed/fictional quo
 never stripped context; a stat real + sourced; no copyrighted lyrics/poems), designed as one idea outsized with
 the key phrase leading and line breaks on meaning, on-brand (two fonts max, brand system), and mobile-legible (min
 ~24pt, high contrast, safe margins, tested at thumb-size); the agent specs it, a design tool renders, the human
-approves, and WoopSocial publishes the finished image; measured on saves/shares rather than likes; consent/
+approves, and Metricool publishes the finished image; measured on saves/shares rather than likes; consent/
 likeness, social-proof/FTC (testimonials), AI-disclosure, and YMYL handled; **nothing fabricated, misattributed,
 or taken out of context**; and correctly distinguished from infographic-and-data-viz, design-and-templates,
 caption-writer, text-post-and-microblog, and social-proof-and-testimonials.

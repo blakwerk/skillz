@@ -2,9 +2,9 @@
 
 Connection + API guide for Runway (control-grade generative video). The **connection layer** of the
 three-layer pattern: `tools/integrations/runway.md` (this file) → `runway` mini-skill → `ai-video`
-router. WoopSocial does **not** generate video — Runway renders; a human assembles/edits; the
-finished file publishes via `scheduling-and-queue → WoopSocial` (upload media → attach → validate →
-create post — see `tools/integrations/woopsocial.md`; measurement: the platforms' native analytics).
+router. Metricool does **not** generate video — Runway renders; a human assembles/edits; the
+finished file publishes via `scheduling-and-queue → Metricool` (public media link → pre-publish
+checks → createScheduledPost — see `tools/integrations/metricool.md`; measurement: Metricool analytics, native for the rest).
 
 > **Verify before building.** Confirm model IDs, endpoints, and per-second prices against
 > docs.dev.runwayml.com — Runway ships changes weekly.
@@ -50,4 +50,4 @@ Entry in `tools/REGISTRY.md`:
 Mini-skill: `runway`. Router: `ai-video`. Sibling guides: `tools/integrations/veo.md`,
 `tools/integrations/kling.md`, `tools/integrations/luma.md`, `tools/integrations/heygen.md`,
 `tools/integrations/elevenlabs.md`, `tools/integrations/clipping.md`.
-Publish bridge: `tools/integrations/woopsocial.md`.
+Publish bridge: `tools/integrations/metricool.md`.

@@ -1,7 +1,7 @@
 # OpusClip — integration & connection guide
 
 **What it is:** the AI clip-finder (opus.pro) this stack uses to turn long video into short-clip candidates.
-**OpusClip finds + cuts candidates; the human approves; WoopSocial publishes.** Skill: `skills/opus-clip/`;
+**OpusClip finds + cuts candidates; the human approves; Metricool publishes.** Skill: `skills/opus-clip/`;
 the general craft lives in `skills/captions-and-clipping/` (`clipping.md` covers the multi-tool clipping
 layer; this file goes deep on OpusClip itself). Tiers/gates shift and sources conflict — **verify-quarterly**, confirm in-app.
 
@@ -13,8 +13,8 @@ layer; this file goes deep on OpusClip itself). Tiers/gates shift and sources co
 2. **In-app (human executes):** the agent supplies the pipeline plan — genre/length settings, negative prompts
    ("exclude intros, audio checks, sponsor reads"), moment-search phrasing, the triage plan, the per-clip QA
    checklist, caption fixes, the drip schedule — and the human runs it.
-3. **Publish handoff:** approved exports → `scheduling-and-queue` → **WoopSocial** (upload media → attach → validate → create post; per-platform required fields validate atomically — see `woopsocial.md`). OpusClip's own scheduler exists; the WoopSocial split
-   (10 platforms, validation, one queue; measurement stays in the platforms' native analytics) is a stated stack choice.
+3. **Publish handoff:** approved exports → `scheduling-and-queue` → **Metricool** (public media link → pre-publish checks → createScheduledPost; per-network fields checked first — see `metricool.md`). OpusClip's own scheduler exists; the Metricool split
+   (its supported networks, one calendar; measurement stays in the platforms' native analytics) is a stated stack choice.
 
 ## Credit mechanics (the billing trap — attribute)
 **1 credit = 1 minute of SOURCE video processed, regardless of clips out.** +1 credit per direct X post (refunded
@@ -41,4 +41,4 @@ status page or SLA** — build slack into deadlines. SOC 2 Type II.
 Human reviews every clip (stands alone / fair to the speaker / serves the audience) before publish · no
 unreviewed auto-post pipelines · no out-of-context clips or manufactured endorsements (deception/defamation;
 consent + likeness rules) · the score is never a guarantee or an auto-delete threshold · never state a
-tier/gate/capability as fact without in-app verification · WoopSocial does not clip, edit, or score video.
+tier/gate/capability as fact without in-app verification · Metricool does not clip, edit, or score video.

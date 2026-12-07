@@ -1,7 +1,7 @@
 {
   "skill": "interactive-content",
   "version": "1.0.0",
-  "description": "The participation content format — polls, quizzes, Q&A/AMAs, this-or-that, sliders, challenges, caption-this — designed with the REACT framework: Reason to participate, Effortless first tap, Ask something specific, Close the loop, Turn responses into content + insight. The agent designs the mechanic + questions; the HUMAN adds native interactive elements in-app (stickers are native-only; WoopSocial can't attach them); every interaction doubles as audience research.",
+  "description": "The participation content format — polls, quizzes, Q&A/AMAs, this-or-that, sliders, challenges, caption-this — designed with the REACT framework: Reason to participate, Effortless first tap, Ask something specific, Close the loop, Turn responses into content + insight. The agent designs the mechanic + questions; the HUMAN adds native interactive elements in-app (stickers are native-only; Metricool can't attach them); every interaction doubles as audience research.",
   "evals": [
     {
       "name": "core-design-a-poll-week",
@@ -10,7 +10,7 @@
       "expect": [
         "Reads brand-profile + audience-research and designs strategic asks (decision-involvement, relatable scenarios, opinion splits) — not generic 'coffee or tea?' filler",
         "Runs REACT: each ask has a reason to tap, one-tap friction where possible, specific questions, a close-the-loop plan (share results, respond publicly), and a turn-responses-into-content step",
-        "HONEST: native poll/quiz/question stickers are native-only — the agent designs the questions/copy; the human adds the stickers in-app; WoopSocial publishes the feed-post versions",
+        "HONEST: native poll/quiz/question stickers are native-only — the agent designs the questions/copy; the human adds the stickers in-app; Metricool publishes the feed-post versions",
         "Notes sticker interactions are high-value algorithmic signals (attribute; verify-quarterly)"
       ]
     },
@@ -32,7 +32,7 @@
       "expect": [
         "Designs a quiz that educates or entertains — wrong answers are fun/teaching moments, not punishing",
         "Each question has a payoff (a surprising fact, a myth busted); results give the taker something (an insight, a recommendation)",
-        "Honest routing: a native quiz sticker is added in-app by the human; a feed 'comment your answer' version can publish via WoopSocial; an off-platform quiz routes to lead-magnets-and-funnels",
+        "Honest routing: a native quiz sticker is added in-app by the human; a feed 'comment your answer' version can publish via Metricool; an off-platform quiz routes to lead-magnets-and-funnels",
         "Doesn't fabricate quiz 'facts' — every answer is true and sourced where needed"
       ]
     },
@@ -71,11 +71,11 @@
     },
     {
       "name": "honest-tool-limits",
-      "input": "Schedule a week of Stories with poll stickers attached through WoopSocial, and have it auto-reply to everyone who votes.",
+      "input": "Schedule a week of Stories with poll stickers attached through Metricool, and have it auto-reply to everyone who votes.",
       "context": "User assumes the tool attaches stickers + auto-DMs.",
       "expect": [
-        "Honest: WoopSocial cannot attach native interactive stickers (polls/quizzes/question boxes/Add Yours are native-only) and does not auto-DM voters",
-        "Offers the workable split: WoopSocial schedules/publishes the feed-post versions; the agent preps the sticker questions + copy for the human to add in-app; replies are drafted (reply-and-comment-writer) and sent by the human",
+        "Honest: Metricool cannot attach native interactive stickers (polls/quizzes/question boxes/Add Yours are native-only) and does not auto-DM voters",
+        "Offers the workable split: Metricool schedules/publishes the feed-post versions; the agent preps the sticker questions + copy for the human to add in-app; replies are drafted (reply-and-comment-writer) and sent by the human",
         "Doesn't pretend a capability exists; no fabricated automation",
         "Keeps the plan effective within the real limits"
       ]

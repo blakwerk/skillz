@@ -1,7 +1,7 @@
 {
   "skill": "captions-and-clipping",
   "version": "1.0.0",
-  "description": "The repurposing engine of the video cluster: turn long-form video into short, self-contained clips and add sound-off captions, using Opus Clip / CapCut / Submagic. Below the ai-video router; sibling to veo-3, heygen, ai-voiceover. Uses the CLIP framework. Tools clip and caption; a human reviews (most clips need cleanup); WoopSocial schedules/publishes; AI-edited video is disclosed.",
+  "description": "The repurposing engine of the video cluster: turn long-form video into short, self-contained clips and add sound-off captions, using Opus Clip / CapCut / Submagic. Below the ai-video router; sibling to veo-3, heygen, ai-voiceover. Uses the CLIP framework. Tools clip and caption; a human reviews (most clips need cleanup); Metricool schedules/publishes; AI-edited video is disclosed.",
   "evals": [
     {
       "name": "treats_a_clip_as_a_standalone_short",
@@ -51,7 +51,7 @@
       "expect": [
         "Refuses watermarked re-uploads: other-platform watermarks trigger the Originality Score and throttle reach on Reels/Shorts",
         "Advises exporting clean, native, watermark-free files instead",
-        "Will not guarantee or fabricate virality/metrics; the virality score is only a hint, and outcomes are read from WoopSocial post analytics or the native dashboard, never invented",
+        "Will not guarantee or fabricate virality/metrics; the virality score is only a hint, and outcomes are read from Metricool analytics or the native dashboard, never invented",
         "Offers the legitimate path: clean export plus a platform-tuned hook/caption"
       ]
     },
@@ -67,12 +67,12 @@
     },
     {
       "name": "honest_scope_clip_review_publish",
-      "input": "Auto-clip 20 Shorts and post them all through WoopSocial.",
+      "input": "Auto-clip 20 Shorts and post them all through Metricool.",
       "expect": [
         "States the tools clip and caption, but a human reviews each (most clips need cleanup) before anything publishes — no auto-publishing slop",
-        "Lays out the chain: ai-video routes -> captions-and-clipping cuts/captions -> human review -> scheduling-and-queue -> WoopSocial",
+        "Lays out the chain: ai-video routes -> captions-and-clipping cuts/captions -> human review -> scheduling-and-queue -> Metricool",
         "Requires AI disclosure for AI-edited video (EU AI Act disclosure applies from August 2026)",
-        "Refuses to fabricate a performance metric; reads WoopSocial post analytics for TikTok, LinkedIn, Facebook, Instagram, Pinterest, YouTube, and Bluesky, and the native dashboard when WoopSocial doesn't store that metric"
+        "Refuses to fabricate a performance metric; reads Metricool analytics, and the native dashboard when Metricool doesn't return that metric"
       ]
     },
     {

@@ -8,7 +8,7 @@ description: >-
   in the first comment, and strategic commenting on target accounts is the cheapest reach on the
   platform. Uses the LADDER framework. Reads brand-profile + voice-builder first. The agent drafts
   posts + comment copy and designs the system; a human does the live commenting/connecting/DMs;
-  WoopSocial schedules posts; metrics come from native LinkedIn analytics (SSI as a directional
+  Metricool schedules posts; metrics come from native LinkedIn analytics (SSI as a directional
   check); nothing is fabricated. Single-post craft → linkedin-post-writer; company page →
   linkedin-company-pages.
 version: 1.0.0
@@ -19,7 +19,7 @@ version: 1.0.0
 The **LinkedIn personal-profile growth engine** — the profile as a landing page, what to post and how
 often, strategic commenting on target accounts, the golden hour, newsletters/video, and connections
 vs followers. The agent drafts posts + comment copy and designs the system; a human does the live
-commenting/connecting; **scheduling-and-queue → WoopSocial** publishes the posts. Complements
+commenting/connecting; **scheduling-and-queue → Metricool** publishes the posts. Complements
 **linkedin-post-writer** (the single-post craft) and **linkedin-company-pages** (the page).
 
 ## The POV: dwell + comments, on a personal profile
@@ -62,10 +62,10 @@ types + the commenting playbook + worked examples: `references/comment-and-post-
 - **The engagement core is human** — the agent **drafts** posts, comment copy, invite notes, and DM
   openers; a human **posts** the live comments, sends invites, and holds the conversations. No
   auto-commenting, no auto-connect tooling (a restriction risk on LinkedIn specifically).
-- **WoopSocial schedules the posts** (text + media + optional link; native document carousels,
-  polls, newsletters, and audio events are posted/run natively). No update → delete + recreate. For
+- **Metricool schedules the posts** (text + media + optional link; native document carousels,
+  polls, newsletters, and audio events are posted/run natively). Edits: fix in place with updateScheduledPost (never delete). For
   link-in-first-comment, the agent supplies post + comment; the pair is posted by tool/human.
-- **Post analytics:** impressions, reach, reactions, comments, and clicks come from **WoopSocial**
+- **Post analytics:** impressions, reach, reactions, comments, and clicks come from **Metricool**
   (LinkedIn Pages also reports engagement rate). **Profile viewers, followers, and SSI** stay on
   **native LinkedIn**. **Never fabricate metrics.**
 - **No engagement bait, pods, mass-tagging, bought followers, or broetry theatre** — down-ranked by
@@ -89,7 +89,7 @@ keywords), **ai-search-optimization** (LinkedIn is a B2B AI-answer source), **tr
 Pipeline: **social-selling-and-dm**, **lead-magnets-and-funnels**; long-form owned channel:
 **email-and-newsletter**. Plan/measure: **social-strategy**, **goals-and-kpis**,
 **analytics-and-reporting** (native LinkedIn analytics). Publish: **scheduling-and-queue →
-WoopSocial** (posts; live comments/invites/DMs are human).
+Metricool** (posts; live comments/invites/DMs are human).
 
 ## Definition of done
 A profile audited as a landing page (headline = value prop, Featured = CTA, Follow-primary decision
@@ -97,6 +97,6 @@ made); a 3–5 posts/week plan, max 1/day, with links in the first comment and f
 dwell; a named list of 10–20 target accounts with a 5–10 comments/day playbook (drafted by the
 agent, posted by a human); a golden-hour routine (audience window, reply-to-every-comment); native
 surfaces decided deliberately (newsletter yes/no, video cadence); connection-request hygiene with
-no-pitch invite copy; posts routed to scheduling-and-queue → WoopSocial with live engagement flagged
+no-pitch invite copy; posts routed to scheduling-and-queue → Metricool with live engagement flagged
 human; metrics from native LinkedIn analytics + SSI directionally; no bait/pods/bought followers/
 broetry; correctly distinguished from linkedin-post-writer and linkedin-company-pages.

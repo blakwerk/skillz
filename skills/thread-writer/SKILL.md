@@ -109,7 +109,7 @@ If any post doesn't pull the reader forward, cut or rewrite it before delivering
 - `hook-writer` — the opener (and re-hooks).
 - `caption-writer` — single posts/captions; `threads-post` — a single Meta Threads post (not a
   chain); `cross-platform-repurposing` — turn long-form into a thread.
-- `scheduling-and-queue` — schedule via WoopSocial. Note: WoopSocial publishes **single posts only**
+- `scheduling-and-queue` — schedule via Metricool. Note: Metricool publishes **single posts only**
   (no native multi-post chain), so schedule the opener and post the chain natively/manually.
 
 ## References

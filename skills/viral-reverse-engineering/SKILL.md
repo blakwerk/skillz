@@ -10,7 +10,7 @@ description: >-
   audience first, deconstructs the piece layer by layer, isolates the real driver, runs a
   replicability check, extracts the transferable principle, and applies it to the user's niche via
   the content skills. Mechanism, never a copy; flags non-replicable virality; visible signals only
-  (no WoopSocial analytics). Single-POST teardown only: for the account-level competitive
+  (Metricool analytics for your own posts). Single-POST teardown only: for the account-level competitive
   landscape use competitor-analysis; for riding a live trend use trend-jacking.
 metadata:
   version: 1.0.0
@@ -48,7 +48,7 @@ play-by-play/transcript, caption + on-screen text, format, stats, creator size, 
 The rule: **the human (or a transcript/screenshot/tool) is the eyes; the skill is the analyst.**
 Never fabricate frames or lines you weren't given — analyze what's provided and **name the gaps**.
 Also: **patterns need multiple examples** — one viral post is an anecdote. (Other people's posts
-are visible/native signals or pasted data. Your own posts on the covered platforms can use WoopSocial post analytics.)
+are visible/native signals or pasted data. Your own posts can use Metricool analytics.)
 
 ## Step 2 — Deconstruct (the teardown)
 

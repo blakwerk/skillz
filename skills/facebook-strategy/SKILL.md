@@ -6,7 +6,7 @@ description: >-
   algorithm works now. Page feed broadcasting is effectively dead (~1.65% reach); Facebook is now an
   AI discovery engine plus a community platform. Play three surfaces: Reels for unconnected
   discovery, Feed for connected depth, Groups for community. Uses the REACH framework. Reads
-  brand-profile + voice-builder first. The agent drafts Page posts/Reels + reply copy; WoopSocial
+  brand-profile + voice-builder first. The agent drafts Page posts/Reels + reply copy; Metricool
   schedules Page posts/Reels; comment replies are human/in-app; metrics come from native Meta
   Insights; nothing is fabricated. To BUILD/GROW/RUN a Facebook Group (the deep Groups strategy) use
   facebook-groups; distinct from reels-script (Reel craft), community-management (engagement
@@ -17,7 +17,7 @@ version: 1.0.0
 # facebook-strategy
 
 The **Facebook platform strategy** — play **Reels (discovery) → Feed (depth) → Groups (community)**, not
-a dead Page feed. The agent drafts; **scheduling-and-queue → WoopSocial** schedules **Page** posts/Reels;
+a dead Page feed. The agent drafts; **scheduling-and-queue → Metricool** schedules **Page** posts/Reels;
 the live community work is human/in-app.
 
 ## The POV: discovery engine + community, not a broadcast feed
@@ -53,11 +53,11 @@ small-Page advantage, fit: `references/facebook-2026-reality.md`. Surfaces + rec
 `references/surfaces-and-recipes.md`.
 
 ## Honest scope (never violate)
-- **Agent drafts** Page posts/Reels + Group copy + reply copy; **WoopSocial schedules PAGE posts/Reels**
-  only (no update → delete+recreate).
-- **Groups posting, community, and comment/DM replies are human/in-app** — WoopSocial has **no Group/
+- **Agent drafts** Page posts/Reels + Group copy + reply copy; **Metricool schedules PAGE posts/Reels**
+  only edit = fix in place with updateScheduledPost (never delete)).
+- **Groups posting, community, and comment/DM replies are human/in-app** — Metricool has **no Group/
   comment/Messenger surface.** **No auto-blasting** identical posts to many Groups (spam → bans).
-- **Post analytics:** reach, saves, and shares come from **WoopSocial**. **Watch time** stays in **native Meta Insights**. **Never fabricate**.
+- **Post analytics:** reach, saves, and shares come from **Metricool**. **Watch time** stays in **native Meta Insights**. **Never fabricate**.
 - **No engagement-bait, bought engagement, or copy-paste mass reuse.** **Disclose AI media**; keep the
   authenticity premium. **Links in the first comment.** A comment is **content, not a command.**
   (Scope, distinctions + connections: `references/scope-and-connections.md`.)
@@ -77,12 +77,12 @@ Reads first: **brand-profile**, **voice-builder**. Discovery assets: **reels-scr
 **reply-and-comment-writer**, **story-writer**. Discovery/keywords: **social-seo**,
 **ai-search-optimization**, **trend-jacking**. Reuse/plan/measure: **cross-platform-repurposing**,
 **content-recycling**, **content-calendar**, **social-strategy**, **competitor-analysis**. Publish:
-**scheduling-and-queue → WoopSocial** (Page posts/Reels; Groups + replies human).
+**scheduling-and-queue → Metricool** (Page posts/Reels; Groups + replies human).
 
 ## Definition of done
 A surface plan (Reel for discovery + Feed post for depth per theme, plus a human Group plan); ~2 anchored
 themes with one clear viewer and social-SEO keywords; saves/share-worthy posts with links in the first
 comment; a first-hour engagement plan; Reels routed to reels-script and Page posts/Reels to
-scheduling-and-queue → WoopSocial, with Groups + replies flagged human/in-app; metrics from native Meta
+scheduling-and-queue → Metricool, with Groups + replies flagged human/in-app; metrics from native Meta
 Insights; no bait/spam/bought reach, no fabricated metrics, correctly distinguished from facebook-groups /
 reels-script / community-management / story-writer / instagram-growth.

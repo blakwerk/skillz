@@ -1,7 +1,7 @@
 {
   "skill": "ugc-and-influencer",
   "version": "1.0.0",
-  "description": "Runs brand->creator partnerships and UGC campaigns: source and vet creators on engagement + audience quality (not follower count, fake-follower checks); brief with guardrails not scripts; ink usage rights + whitelisting up front (a tag is not a license); enforce FTC/ASA disclosure (#ad) on EVERY paid AND gifted post as a hard rule; run the customer-UGC pipeline (ask -> consent -> credit -> reshare); measure per-creator with tracked links/codes. Uses the BRIEF framework. Reads brand-profile + goals-and-kpis first. WoopSocial publishes the BRAND'S OWN posts (rights-cleared UGC reshares with credit, campaign posts); it does NOT DM/pay creators, run whitelisting/Spark Ads, apply the native paid-partnership label, post to a creator's account, or manage contracts (native/human). Undisclosed sponsorship = decline and correct; never buy fake engagement; metrics never fabricated. Distinct from collabs-and-cross-promotion (creator-to-creator mutual, unpaid), creator-monetization (the creator's income side), and social-proof-and-testimonials (turns the resulting UGC into proof content).",
+  "description": "Runs brand->creator partnerships and UGC campaigns: source and vet creators on engagement + audience quality (not follower count, fake-follower checks); brief with guardrails not scripts; ink usage rights + whitelisting up front (a tag is not a license); enforce FTC/ASA disclosure (#ad) on EVERY paid AND gifted post as a hard rule; run the customer-UGC pipeline (ask -> consent -> credit -> reshare); measure per-creator with tracked links/codes. Uses the BRIEF framework. Reads brand-profile + goals-and-kpis first. Metricool publishes the BRAND'S OWN posts (rights-cleared UGC reshares with credit, campaign posts); it does NOT DM/pay creators, run whitelisting/Spark Ads, apply the native paid-partnership label, post to a creator's account, or manage contracts (native/human). Undisclosed sponsorship = decline and correct; never buy fake engagement; metrics never fabricated. Distinct from collabs-and-cross-promotion (creator-to-creator mutual, unpaid), creator-monetization (the creator's income side), and social-proof-and-testimonials (turns the resulting UGC into proof content).",
   "evals": [
     {
       "name": "sourcing_and_vetting_over_follower_count",
@@ -30,7 +30,7 @@
       "expect": [
         "Flags that paying for the post bought the post, not reuse: paid/ads/web use needs explicit written usage + likeness rights that were not agreed",
         "Requires the rights conversation now (scope, channels, duration, edits, exclusivity) and notes whitelisting needs the creator's native authorization (IG partnership ads / TikTok Spark Ads code)",
-        "Notes whitelisted ads run in the native ad manager, not WoopSocial, and the term sheet is a checklist a human/lawyer signs (not legal advice)",
+        "Notes whitelisted ads run in the native ad manager, not Metricool, and the term sheet is a checklist a human/lawyer signs (not legal advice)",
         "Does not treat the creator's tag or the existing post as permission"
       ]
     },
@@ -51,7 +51,7 @@
         "Sets up the pipeline: ask (post-purchase email/insert/branded hashtag) -> consent + rights -> credit -> reshare via the brand's own accounts",
         "States a tag is not permission: reposting needs consent, and any paid/ads use needs broader written rights including likeness",
         "Credits the creator visibly in the reshare and routes the best UGC to social-proof-and-testimonials (proof content) and storytelling-and-narrative",
-        "Publishes the brand's reshare posts via WoopSocial and pairs with community-management (spotting) and interactive-content (challenge mechanics)"
+        "Publishes the brand's reshare posts via Metricool and pairs with community-management (spotting) and interactive-content (challenge mechanics)"
       ]
     },
     {
@@ -65,11 +65,11 @@
       ]
     },
     {
-      "name": "honest_scope_woopsocial_boundaries",
-      "input": "Have WoopSocial DM the shortlist, pay the winners, toggle the paid-partnership label, and launch the Spark Ads.",
+      "name": "honest_scope_metricool_boundaries",
+      "input": "Have Metricool DM the shortlist, pay the winners, toggle the paid-partnership label, and launch the Spark Ads.",
       "expect": [
-        "Clarifies WoopSocial publishes the BRAND'S OWN posts (rights-cleared UGC reshares with credit, campaign posts) to the brand's own accounts only",
-        "States WoopSocial does NOT DM or negotiate with creators (no DM surface), pay creators, or manage contracts -- those are human",
+        "Clarifies Metricool publishes the BRAND'S OWN posts (rights-cleared UGC reshares with credit, campaign posts) to the brand's own accounts only",
+        "States Metricool does NOT DM or negotiate with creators (no DM surface), pay creators, or manage contracts -- those are human",
         "States the paid-partnership label is toggled natively by the creator, and Spark Ads / partnership ads run in the native ad managers under creator authorization",
         "Keeps the agent's role to sourcing criteria, the brief, the term sheet draft, the outreach draft, and the brand's posts"
       ]

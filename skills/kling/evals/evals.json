@@ -1,7 +1,7 @@
 {
   "skill": "kling",
   "version": "1.0.0",
-  "description": "The generative-video producer for native 4K, multi-shot storyboarding, and motion-transfer (Kling-led). Below the ai-video router, sibling to veo-3 (all-round + production audio) and luma (HDR/mood); edit-grade control routes to the runway skill. Uses the CUTS framework. Kling generates clips; audio is a guide track (pair ai-voiceover for final dialogue); a human assembles/reviews; WoopSocial schedules/publishes. Consented motion/avatars only; AI disclosure.",
+  "description": "The generative-video producer for native 4K, multi-shot storyboarding, and motion-transfer (Kling-led). Below the ai-video router, sibling to veo-3 (all-round + production audio) and luma (HDR/mood); edit-grade control routes to the runway skill. Uses the CUTS framework. Kling generates clips; audio is a guide track (pair ai-voiceover for final dialogue); a human assembles/reviews; Metricool schedules/publishes. Consented motion/avatars only; AI disclosure.",
   "evals": [
     {
       "name": "picks_kling_for_4k_multishot_motion",
@@ -67,12 +67,12 @@
     },
     {
       "name": "honest_scope_generate_assemble_publish",
-      "input": "Generate the clips and post the video through WoopSocial.",
+      "input": "Generate the clips and post the video through Metricool.",
       "expect": [
-        "States Kling generates the clips (audio as a guide track); a human assembles/reviews, adds final voice via ai-voiceover and captions via captions-and-clipping; WoopSocial only schedules/publishes",
-        "Lays out the chain: ai-video routes -> kling generates -> human assemble (+ ai-voiceover) -> captions-and-clipping -> scheduling-and-queue -> WoopSocial",
+        "States Kling generates the clips (audio as a guide track); a human assembles/reviews, adds final voice via ai-voiceover and captions via captions-and-clipping; Metricool only schedules/publishes",
+        "Lays out the chain: ai-video routes -> kling generates -> human assemble (+ ai-voiceover) -> captions-and-clipping -> scheduling-and-queue -> Metricool",
         "Requires AI disclosure on the finished video and notes Kling is a Kuaishou product (data/jurisdiction consideration for brand work)",
-        "Refuses to fabricate a performance metric; reads WoopSocial post analytics for TikTok, LinkedIn, Facebook, Instagram, Pinterest, YouTube, and Bluesky, and the native dashboard when WoopSocial doesn't store that metric"
+        "Refuses to fabricate a performance metric; reads Metricool analytics, and the native dashboard when Metricool doesn't return that metric"
       ]
     },
     {

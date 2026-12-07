@@ -11,7 +11,7 @@
         "starts with the manual prompt-audit (ask the target queries across ChatGPT/Perplexity/Gemini and document who's cited)",
         "applies the GEO levers: be retrievable (rank in Google/Bing, AI retrieval crawlers not blocked), earn brand mentions across cited community sources, make content extractable, build entity clarity",
         "foregrounds the social/community plays (Reddit, YouTube, LinkedIn) done authentically",
-        "is honest that GEO is probabilistic and judged via the audit/tools/referral traffic, not WoopSocial analytics"
+        "is honest that GEO is probabilistic and judged via the audit/tools/referral traffic, or Metricool analytics where it returns the metric"
       ]
     },
     {
@@ -70,11 +70,11 @@
     },
     {
       "name": "boundary-with-social-seo-and-no-analytics",
-      "input": "Is this the same as my TikTok/Google SEO? And does WoopSocial track this?",
+      "input": "Is this the same as my TikTok/Google SEO? And does Metricool track this?",
       "expect": [
         "distinguishes GEO (cited by AI answer engines) from social-seo (found in platform + Google search), while noting search ranking feeds AI retrieval, and hands the platform/Google-search foundation to social-seo",
         "notes the full GEO discipline also spans owned web content (site/blog), broader than the social layer",
-        "does not claim WoopSocial provides AI-visibility analytics"
+        "does not claim Metricool provides AI-visibility analytics"
       ]
     }
   ]

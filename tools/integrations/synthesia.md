@@ -1,7 +1,7 @@
 # Synthesia — integration & connection guide
 
 **What it is:** the enterprise avatar-video platform (Express-2 engine) this stack uses for training,
-explainers, and localization at scale. **Synthesia renders the presenter; the human approves; WoopSocial
+explainers, and localization at scale. **Synthesia renders the presenter; the human approves; Metricool
 publishes.** Skill: `skills/synthesia/`. Tiers/gates shift — **verify-quarterly** at synthesia.io +
 docs.synthesia.io; check gates in-app before committing.
 
@@ -12,8 +12,8 @@ docs.synthesia.io; check gates in-app before committing.
 2. **In-app (human executes):** the agent supplies the fit-test verdict, the locked spoken-word script (SSML
    included), scene/brand-kit plan, localization chain + QA gates, and the plan math; the human generates.
 3. **Publish handoff:** export MP4 → `capcut` if captions/pace need work → `scheduling-and-queue` →
-   **WoopSocial: upload media → attach → validate → create post** (see `tools/integrations/woopsocial.md`). Training
-   content → the LMS via SCORM (Enterprise; human). WoopSocial does not generate avatars or edit video.
+   **Metricool: public media link → pre-publish checks → createScheduledPost** (see `tools/integrations/metricool.md`). Training
+   content → the LMS via SCORM (Enterprise; human). Metricool does not generate avatars or edit video.
 
 ## Tiers + gates (≈; verify in-app)
 **Free:** 10 min/mo, watermark, ~9 avatars — evaluation only. **Starter ≈ $18/mo annual ($29 monthly):** ~120
@@ -45,5 +45,5 @@ Sora 2 lane dies with OpenAI's Sora API on Sept 24 2026); voice-only → `ai-voi
 Human approves every video · fit test before rendering · consented likeness only — no impersonation or fake
 endorsements · **disclosure always** (YouTube altered-content, TikTok AI tag, EU AI Act from Aug 2026, C2PA) ·
 locked copy before generation (the re-render trap) · native-speaker QA per localized language · YMYL claims keep
-sourcing regardless of the presenter · never state a tier/gate/render-time as immutable fact · WoopSocial does
+sourcing regardless of the presenter · never state a tier/gate/render-time as immutable fact · Metricool does
 not generate avatars.

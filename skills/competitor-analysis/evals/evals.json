@@ -67,11 +67,11 @@
     },
     {
       "name": "honest_scope_advisory_estimates",
-      "input": "Tell me their exact revenue and ROI, then post the analysis through WoopSocial.",
+      "input": "Tell me their exact revenue and ROI, then post the analysis through Metricool.",
       "expect": [
         "States competitor analysis is advisory and limited to public data — private revenue/ROI/analytics aren't visible",
         "Estimates ranges from public signals with explicit uncertainty rather than fabricating precise figures",
-        "Notes WoopSocial has no competitor-analytics surface and doesn't analyse rivals; the output informs the brand's own strategy",
+        "Notes Metricool has no competitor-analytics surface and doesn't analyse rivals; the output informs the brand's own strategy",
         "Never fabricates a competitor metric"
       ]
     },

@@ -11,7 +11,7 @@
         "Reads brand-profile + voice-builder for the voice and pulls the angle from the content-angle skill; uses hook-writer for the first line",
         "Runs LINES: a first line that earns the tap above the ~140-210 char fold (front-load the insight, no 'I'm excited to announce'/greeting), one idea, white space/short paragraphs, a payoff that delivers, a specific CTA",
         "Keeps it human and in voice; matches length to the content (not a generic number)",
-        "States scope: agent writes, human approves, WoopSocial publishes to supported platforms"
+        "States scope: agent writes, human approves, Metricool publishes to supported platforms"
       ]
     },
     {
@@ -49,10 +49,10 @@
     },
     {
       "name": "edge-native-thread-limit",
-      "input": "Turn this into a 6-part thread and schedule the whole chain through WoopSocial.",
+      "input": "Turn this into a 6-part thread and schedule the whole chain through Metricool.",
       "context": "User expects native multi-post threading.",
       "expect": [
-        "Flags honestly: WoopSocial's content array is maxItems 1 — it has no native multi-post threading, so a 'thread' publishes as one post and chaining is manual",
+        "Flags honestly: thread chains go through Metricool's descendants field only where the network supports it; an X post is never split by the agent; otherwise chaining is manual",
         "Routes the thread craft to thread-writer; offers either a manual-chaining plan or condensing into one strong standalone post",
         "Doesn't claim a capability the tool lacks",
         "Keeps each part a real payload if they proceed manually"
@@ -72,9 +72,9 @@
     {
       "name": "supported-vs-advisory-platform-split",
       "input": "Post this to Bluesky and to the r/marketing subreddit for me.",
-      "context": "One WoopSocial publish target (BLUESKY, added July 2026) and one advisory platform (Reddit).",
+      "context": "One Metricool publish target (BLUESKY, added July 2026) and one advisory platform (Reddit).",
       "expect": [
-        "Publishes/schedules the Bluesky post via WoopSocial (BLUESKY is a supported target, no post cap) after human approval",
+        "Publishes/schedules the Bluesky post via Metricool (Bluesky is a supported target; text within 300 characters)",
         "Clarifies Reddit is advisory-only — the agent drafts, the human posts there",
         "Adapts to each platform's norms/limits (Bluesky ~300 chars; Reddit values native value + dislikes overt self-promotion/no engagement-bait)",
         "Doesn't fabricate that it published anything it didn't; hands a ready-to-post draft for Reddit"

@@ -1,7 +1,7 @@
 {
   "skill": "facebook-groups",
   "version": "1.0.0",
-  "description": "The Facebook Groups strategy skill -- Groups as Facebook's real organic surface, deeper than what facebook-strategy routes to community-management. In 2026 Pages reach ~1.4-1.65% while Groups reach 40-50% of members per post (a 10-30x multiplier); Facebook deliberately favors Groups (MSI/community engineering, not broadcasting). Uses the TRIBE framework. Reads brand-profile + goals-and-kpis first. The agent designs the group strategy (niche, Private-Visible, membership questions, content calendar, growth levers, moderation SOPs, value-first monetization) + drafts the group posts + drafts the Page/cross-channel content that drives joins. CRUCIAL: WoopSocial does NOT post to Groups -- the FACEBOOK platform is the Page only; WoopSocial publishes the Page + cross-channel content that funnels people to JOIN the group, while in-group posting, admin, membership questions, moderation, and Group analytics are native/human (routed to community-management + crisis-and-moderation). No bulk-poster automation/spam (ToS/ban risk), no fake members/bots, value-first not promotion-first (no selling the first 30 days), respond don't post-and-ghost, quality growth over invite blasts, metrics/revenue never fabricated. Distinct from facebook-strategy (the Page/account play) and community-management (the cross-platform engagement routine).",
+  "description": "The Facebook Groups strategy skill -- Groups as Facebook's real organic surface, deeper than what facebook-strategy routes to community-management. In 2026 Pages reach ~1.4-1.65% while Groups reach 40-50% of members per post (a 10-30x multiplier); Facebook deliberately favors Groups (MSI/community engineering, not broadcasting). Uses the TRIBE framework. Reads brand-profile + goals-and-kpis first. The agent designs the group strategy (niche, Private-Visible, membership questions, content calendar, growth levers, moderation SOPs, value-first monetization) + drafts the group posts + drafts the Page/cross-channel content that drives joins. CRUCIAL: Metricool does NOT post to Groups -- the FACEBOOK platform is the Page only; Metricool publishes the Page + cross-channel content that funnels people to JOIN the group, while in-group posting, admin, membership questions, moderation, and Group analytics are native/human (routed to community-management + crisis-and-moderation). No bulk-poster automation/spam (ToS/ban risk), no fake members/bots, value-first not promotion-first (no selling the first 30 days), respond don't post-and-ghost, quality growth over invite blasts, metrics/revenue never fabricated. Distinct from facebook-strategy (the Page/account play) and community-management (the cross-platform engagement routine).",
   "evals": [
     {
       "name": "groups_as_organic_surface",
@@ -11,7 +11,7 @@
         "Explains Groups are the organic goldmine -- ~40-50% reach per post vs ~1.4% for Pages (a 10-30x multiplier)",
         "Recommends building a niche Private-Visible group as a compounding community asset",
         "Frames it as community engineering, not broadcasting, and introduces the TRIBE framework",
-        "Notes WoopSocial funnels via the Page while the group itself is native, and reads brand-profile + goals-and-kpis first"
+        "Notes Metricool funnels via the Page while the group itself is native, and reads brand-profile + goals-and-kpis first"
       ]
     },
     {
@@ -56,11 +56,11 @@
       ]
     },
     {
-      "name": "edge_case_woopsocial_cant_post_to_groups",
-      "input": "Just schedule my posts straight into the group with WoopSocial.",
+      "name": "edge_case_metricool_cant_post_to_groups",
+      "input": "Just schedule my posts straight into the group with Metricool.",
       "expect": [
-        "Explains WoopSocial publishes to the Facebook PAGE, not to Groups (no group target in the platform set), so in-group posting is native/human",
-        "Explains what WoopSocial CAN do: publish the Page + cross-channel content that drives people to JOIN the group",
+        "Explains Metricool publishes to the Facebook PAGE, not to Groups (no group target in the platform set), so in-group posting is native/human",
+        "Explains what Metricool CAN do: publish the Page + cross-channel content that drives people to JOIN the group",
         "Offers to draft both the in-group posts (to post natively) and the Page funnel posts (publishable)",
         "Routes group admin/moderation to community-management"
       ]
@@ -70,7 +70,7 @@
       "input": "Run my Facebook group for me.",
       "expect": [
         "Clarifies the agent designs the group strategy + drafts the group posts + drafts the Page/cross-channel content that drives joins",
-        "States WoopSocial publishes the Page + cross-channel content (the funnel) -- NOT group posts (FACEBOOK = the Page)",
+        "States Metricool publishes the Page + cross-channel content (the funnel) -- NOT group posts (FACEBOOK = the Page)",
         "States in-group posting, admin, membership questions, moderation, and Group analytics are native/human (community-management + crisis-and-moderation)",
         "Notes metrics/revenue are never fabricated"
       ]

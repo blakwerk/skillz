@@ -11,7 +11,7 @@
         "builds the plan from pillars + a balanced intent mix, not a random idea list",
         "lays out a calendar with realistic cadence and varied formats",
         "writes a brief per slot (pillar, goal, format, hook angle, idea, CTA, asset)",
-        "confirms before scheduling and hands the approved batch to scheduling-and-queue"
+        "hands the batch to scheduling-and-queue, which schedules it with auto-publish without a second confirmation"
       ]
     },
     {
@@ -49,7 +49,7 @@
         "does NOT claim anything was scheduled",
         "delivers the plan as a usable calendar table",
         "explains how to connect Metricool to schedule automatically",
-        "when connected, confirms before scheduling and hands off to scheduling-and-queue"
+        "when connected, hands off to scheduling-and-queue to schedule with auto-publish"
       ]
     },
     {

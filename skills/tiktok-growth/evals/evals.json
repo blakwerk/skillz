@@ -11,7 +11,7 @@
         "diagnoses which stage/phase of the test-and-expand loop is stuck",
         "centers completion rate (70%+) and rewatches as the dominant signals, with a 1-second hook",
         "routes fixes to the right skills (tiktok-script, hook-writer, profile-optimization, content-calendar, etc.)",
-        "ties cadence to sustainable consistency and judges progress via native TikTok analytics, not WoopSocial analytics"
+        "ties cadence to sustainable consistency and judges progress via native TikTok analytics, or Metricool analytics where it returns the metric"
       ]
     },
     {
@@ -73,7 +73,7 @@
       "input": "I post about marketing, gaming, and cooking. How do I know what's working?",
       "expect": [
         "advises tightening to a clear niche so TikTok's interest graph can categorize and recommend the account",
-        "does not claim WoopSocial provides analytics",
+        "does not claim metrics Metricool doesn't return",
         "points to native TikTok analytics (completion, rewatch, shares, traffic source FYP vs Search vs Profile, follower conversion) and notes a business/creator account is needed"
       ]
     }

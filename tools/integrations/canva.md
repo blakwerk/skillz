@@ -1,7 +1,7 @@
 # Canva — integration & connection guide
 
 **What it is:** the brand-aware design platform (editor + Sheets + Code + Video 2.0 + Affinity) this stack uses
-to render on-brand social assets at scale. **Canva renders; WoopSocial publishes.** Skill: `skills/canva/`.
+to render on-brand social assets at scale. **Canva renders; Metricool publishes.** Skill: `skills/canva/`.
 Everything below is volatile — **verify-quarterly** against https://www.canva.dev and the in-app plan pages.
 
 ## Connection layers (use the highest one available)
@@ -31,12 +31,12 @@ Everything below is volatile — **verify-quarterly** against https://www.canva.
 
 ## The stack workflow (canonical)
 `brand-profile`/`design-and-templates` → Canva (Brand Kit → master template → Bulk Create/Resize) → human
-approves → export (correct format/size per platform) → `scheduling-and-queue` → **WoopSocial** (upload media → attach → validate → create post; per-platform required fields validate atomically — see `woopsocial.md`). Canva's own Content
-Planner exists; this stack publishes via WoopSocial for the 10-platform set + validation + one queue — a stated
+approves → export (correct format/size per platform) → `scheduling-and-queue` → **Metricool** (public media link → pre-publish checks → createScheduledPost; per-network fields checked first — see `metricool.md`). Canva's own Content
+Planner exists; this stack publishes via Metricool for its supported networks + pre-publish checks + one calendar — a stated
 choice, not a Canva limitation.
 
 ## Hard lines
 Human approves every visual · no watermark-stripping / template-ripping / license evasion · no brand
 impersonation or unpermitted likeness (real or AI lookalike) · AI-disclosure for generated visuals where required
 (EU AI Act; C2PA) · accessibility floor before export (WCAG contrast, sizes, ≤2 fonts, alt text) · never fabricate
-credits, availability, or capabilities — verify in-app · WoopSocial does not generate or edit designs.
+credits, availability, or capabilities — verify in-app · Metricool does not generate or edit designs.

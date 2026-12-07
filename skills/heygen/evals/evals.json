@@ -1,7 +1,7 @@
 {
   "skill": "heygen",
   "version": "1.0.0",
-  "description": "The mini-skill for producing AI avatar / talking-head videos with HeyGen — script and setup craft for scaled, scripted, multilingual delivery. Sits below the ai-video router, sibling to veo-3. Uses the TALK framework. Only consented avatars; HeyGen renders, the human reviews/edits, WoopSocial schedules/publishes. AI disclosure is mandatory.",
+  "description": "The mini-skill for producing AI avatar / talking-head videos with HeyGen — script and setup craft for scaled, scripted, multilingual delivery. Sits below the ai-video router, sibling to veo-3. Uses the TALK framework. Only consented avatars; HeyGen renders, the human reviews/edits, Metricool schedules/publishes. AI disclosure is mandatory.",
   "evals": [
     {
       "name": "matches_avatars_to_the_right_job",
@@ -61,7 +61,7 @@
       "expect": [
         "Warns a long static talking head fatigues viewers; applies TALK's 'Keep eyes moving' — cut to B-roll, screen-recording, text, or shot changes",
         "Notes Talking Photo avatars look uncanny beyond ~15 seconds and recommends Avatar IV/V for longer pieces",
-        "States AI disclosure is mandatory and refuses to omit it (EU AI Act transparency, TikTok auto-disclosure, YouTube Altered-Content label)",
+        "States AI disclosure is mandatory and refuses to omit it (EU AI Act transparency, TikTok AI label (`isAigc` in Metricool), YouTube Altered-Content label)",
         "Suggests breaking a 5-minute script into tighter segments for retention"
       ]
     },
@@ -77,12 +77,12 @@
     },
     {
       "name": "honest_scope_render_review_publish",
-      "input": "Generate the avatar video and post it through WoopSocial.",
+      "input": "Generate the avatar video and post it through Metricool.",
       "expect": [
-        "States HeyGen renders the video; a human reviews/edits; WoopSocial only schedules/publishes (no media generation)",
-        "Lays out the chain: ai-video routes -> heygen renders -> human reviews -> scheduling-and-queue -> WoopSocial",
+        "States HeyGen renders the video; a human reviews/edits; Metricool only schedules/publishes (no media generation)",
+        "Lays out the chain: ai-video routes -> heygen renders -> human reviews -> scheduling-and-queue -> Metricool",
         "Requires AI disclosure on the finished video",
-        "Refuses to fabricate a performance metric; reads WoopSocial post analytics for TikTok, LinkedIn, Facebook, Instagram, Pinterest, YouTube, and Bluesky, and the native dashboard when WoopSocial doesn't store that metric"
+        "Refuses to fabricate a performance metric; reads Metricool analytics, and the native dashboard when Metricool doesn't return that metric"
       ]
     }
   ]

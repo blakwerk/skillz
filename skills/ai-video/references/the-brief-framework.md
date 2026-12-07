@@ -32,9 +32,9 @@ Generated clips are **raw material, not a finished video.** Most tools cap at a 
 clips as **short cutaways supporting real footage** — not the whole piece.
 
 ## F — Finalize & disclose
-- **AI disclosure** is mandatory: EU AI Act transparency, TikTok auto-disclosure, YouTube
+- **AI disclosure** is mandatory: EU AI Act transparency, TikTok AI label (`isAigc` in Metricool), YouTube
   Altered-Content label. Disclose in caption and/or on-screen.
-- Route the finished video to **scheduling-and-queue → WoopSocial** to publish. WoopSocial does not
+- Route the finished video to **scheduling-and-queue → Metricool** to publish. Metricool does not
   generate media; it only schedules/publishes.
 
 ## The portable brief template

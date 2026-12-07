@@ -92,7 +92,7 @@
       "name": "no-analytics-visible-signals",
       "input": "Reverse-engineer our own top post from last month.",
       "expect": [
-        "does not claim WoopSocial provides analytics/performance data",
+        "does not claim performance data Metricool doesn't return",
         "works from visible/native signals the user can see (views, likes, shares, comments) or pasted data",
         "still applies mechanism analysis and flags small-sample caution on a single own-post"
       ]

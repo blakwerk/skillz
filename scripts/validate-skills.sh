@@ -141,15 +141,19 @@ EOF
 hits=$(grep -rn "(forthcoming)" skills/ tools/ --include='*.md' 2>/dev/null | grep -v suno || true)
 [ -z "$hits" ] || { echo "$hits"; err "found a stale (forthcoming) marker"; }
 
-echo "9/9 Fork ground truths (Metricool, auto-publish, never delete) in the migrated skills"
-# These skills have been moved to the fork's ground truths (AGENTS.md). They must not drift back
-# to confirm-before-schedule, delete + recreate, or the language-learning template they came from.
-# Widen MIGRATED as more skills are swept.
+echo "9/9 Fork ground truths (Metricool, auto-publish, never delete)"
+# Every skill follows the fork's ground truths (AGENTS.md): Metricool is the bridge, the request
+# is the approval, nothing is deleted. WoopSocial may be named only where a skill points to it as
+# the alternate bridge (ALT_OK). The process skills must not drift back to the language-learning
+# template they came from.
 python3 - <<'EOF2' || FAIL=1
 import os, re, sys
-MIGRATED = ["weekly-content-batch", "schedule-on-metricool", "review-performance",
-            "scheduling-and-queue", "analytics-and-reporting"]
+MIGRATED = sorted(d for d in os.listdir("skills") if os.path.isdir(f"skills/{d}"))
+ALT_OK = {"scheduling-and-queue", "analytics-and-reporting"}
+PROCESS = {"weekly-content-batch", "schedule-on-metricool", "review-performance"}
+LANG = {"language-account CTA", "language-account hook", "language-account script"}
 BANNED = [
+    (r"WoopSocial", "names WoopSocial (Metricool is the bridge; only ALT_OK skills point to the alternate)"),
     (r"delete\s*\+\s*recreate", "delete + recreate (fix in place; never delete)"),
     (r"without (?:an )?explicit(?:, informed)? (?:user )?confirmation", "confirm-before-schedule"),
     (r"WoopSocial post analytics", "WoopSocial as the analytics source"),
@@ -165,6 +169,8 @@ for s in MIGRATED:
             p = os.path.join(dirpath, f)
             text = re.sub(r"\s+", " ", open(p, encoding="utf-8").read())
             for pat, why in BANNED:
+                if pat == "WoopSocial" and s in ALT_OK: continue
+                if why in LANG and s not in PROCESS: continue
                 if re.search(pat, text, re.I):
                     bad.append(f"  ✗ {p}: {why}")
 if bad: print("\n".join(sorted(set(bad)))); sys.exit(1)

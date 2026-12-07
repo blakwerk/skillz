@@ -8,7 +8,7 @@ description: >-
   abused/distrusted — honesty is the edge; FTC enforcement is live. Uses the SHIFT framework.
   Reads brand-profile + social-proof-and-testimonials (consent + FTC substantiation) +
   short-form-video-script first. Agent structures + specs; human/tool produces the real media;
-  WoopSocial publishes. Never stages/exaggerates the before, hides aids, cherry-picks, or
+  Metricool publishes. Never stages/exaggerates the before, hides aids, cherry-picks, or
   fabricates a result; "results not typical" alone is insufficient — disclose the actual typical
   result; consent + YMYL required. Distinct from social-proof-and-testimonials, short-form-video-
   script, infographic-and-data-viz, and storytelling-and-narrative.
@@ -19,7 +19,7 @@ version: 1.0.0
 
 The **transformation format** — start with a real before, highlight the journey, isolate the variables, frame
 results honestly, and tie it to the viewer. The agent structures + specs it, the **human/tool produces the real
-media**, and **WoopSocial publishes**. (Pairs with `social-proof-and-testimonials` for consent + the FTC rules.)
+media**, and **Metricool publishes**. (Pairs with `social-proof-and-testimonials` for consent + the FTC rules.)
 
 ## The POV: the most-distrusted format, so honesty is the edge
 A before/after is one of the most powerful formats there is — visual, built-in proof, inherently satisfying. It's
@@ -64,7 +64,7 @@ transformation-types-and-templates.md`.
 ## Honest scope (never violate)
 - **The agent** structures + specs the transformation (arc, journey/reveal beats, honest framing + required
   disclosures, caption/script); the **human/tool** produces the real before/after media; the **human** approves;
-  **WoopSocial publishes** (measurement: the platforms' native analytics). **WoopSocial does NOT generate media.**
+  **Metricool publishes** (measurement: the platforms' native analytics). **Metricool does NOT generate media.**
 - **Honesty spine (law):** real un-staged before; **consistent conditions**; **real timeline**; **disclose aids**;
   **no cherry-pick/survivorship**; if not typical, **disclose the actual typical result** (median, substantiated,
   clear + conspicuous — not just "results not typical"); **actual consumers** (or disclosed); **consent** for a
@@ -85,7 +85,7 @@ material from: **social-proof-and-testimonials** (client transformations + conse
 / **analytics-and-reporting** (real numbers), **behind-the-scenes-and-founder** (the founder's own journey). Feeds:
 **short-form-video-script** / **reels-script** (the video), **carousel-writer** (before→journey→after),
 **infographic-and-data-viz** (a results stat), **caption-writer** (caption + disclosures), **design-and-templates**
-(layout). Publishes via: the video/design tool renders → **scheduling-and-queue → WoopSocial.** Measure with:
+(layout). Publishes via: the video/design tool renders → **scheduling-and-queue → Metricool.** Measure with:
 native + **analytics-and-reporting** on saves/shares + watch-through + inquiries — never fabricated.
 
 ## Definition of done
@@ -95,7 +95,7 @@ disclosed, the reveal shot with consistent angle/lighting/framing (no visual tri
 (no cherry-pick/survivorship; and if the result isn't typical, the ACTUAL typical result disclosed via median +
 substantiation, clearly and conspicuously — never just "results not typical"), using actual consumers (or
 disclosed) with consent, and tied to the viewer with a relatable before + attainable after + actionable takeaway;
-the agent structures + specs, the human/tool produces the real media, and WoopSocial publishes; measured on
+the agent structures + specs, the human/tool produces the real media, and Metricool publishes; measured on
 saves/shares + watch-through + inquiries rather than likes; YMYL (competent + reliable evidence, no cure/guarantee),
 consent/likeness, and no-fabrication all handled; **nothing staged, cherry-picked, mis-timed, or fabricated**; and
 correctly distinguished from social-proof-and-testimonials, short-form-video-script, infographic-and-data-viz, and

@@ -1,7 +1,7 @@
 {
   "skill": "threads-growth",
   "version": "1.0.0",
-  "description": "The Threads account-growth strategy skill -- the channel layer above threads-post. Threads is conversation-first (neither X nor Instagram; positive culture), and the #1 growth lever is Mosseri's 'reply more than you post': replies are weighted heaviest and first-hour engagement velocity is the top ranking factor. Uses the TALKS framework. Reads brand-profile + goals-and-kpis first. The agent strategizes the channel + drafts original posts (WoopSocial publishes ONE text+media post <=500 chars, one topic tag, on a schedule) + can draft suggested replies; BUT the reply flywheel (the #1 lever) is human/community-management (no reply surface in the spec), and Communities/DMs/Account-Status dashboard/Threads analytics/Dear-Algo are native. No engagement-bait (downranked), original not recycled (prioritized), positive tone (negativity throttled), metrics never fabricated, growth compounds over 60-90 days. Distinct from threads-post (the single-post craft) and community-management (the reply execution), and uses Threads as a discovery funnel into instagram-growth.",
+  "description": "The Threads account-growth strategy skill -- the channel layer above threads-post. Threads is conversation-first (neither X nor Instagram; positive culture), and the #1 growth lever is Mosseri's 'reply more than you post': replies are weighted heaviest and first-hour engagement velocity is the top ranking factor. Uses the TALKS framework. Reads brand-profile + goals-and-kpis first. The agent strategizes the channel + drafts original posts (Metricool publishes ONE text+media post <=500 chars, one topic tag, on a schedule) + can draft suggested replies; BUT the reply flywheel (the #1 lever) is human/community-management (no reply surface in the spec), and Communities/DMs/Account-Status dashboard/Threads analytics/Dear-Algo are native. No engagement-bait (downranked), original not recycled (prioritized), positive tone (negativity throttled), metrics never fabricated, growth compounds over 60-90 days. Distinct from threads-post (the single-post craft) and community-management (the reply execution), and uses Threads as a discovery funnel into instagram-growth.",
   "evals": [
     {
       "name": "conversation_first_reply_more",
@@ -11,7 +11,7 @@
         "Frames Threads as conversation-first (not X, not Instagram; positive/constructive culture)",
         "Centers Mosseri's #1 lever: reply MORE than you post -- your own replies count, and leaping into relevant conversations fast is the engine",
         "Introduces the TALKS framework and reads brand-profile + goals-and-kpis first",
-        "Notes the reply flywheel itself is executed by a human/community-management (WoopSocial publishes the original posts)"
+        "Notes the reply flywheel itself is executed by a human/community-management (Metricool publishes the original posts)"
       ]
     },
     {
@@ -69,8 +69,8 @@
       "name": "honest_scope_posts_publishable_replies_human",
       "input": "Run my Threads -- post and reply to everyone for me.",
       "expect": [
-        "Clarifies the agent strategizes the channel + drafts the original posts (WoopSocial publishes ONE text+media post <=500 chars + one topic tag, on a schedule) and can draft suggested replies",
-        "States the reply flywheel -- the #1 growth lever -- is human/community-management because there's no reply surface in WoopSocial",
+        "Clarifies the agent strategizes the channel + drafts the original posts (Metricool publishes ONE text+media post <=500 chars + one topic tag, on a schedule) and can draft suggested replies",
+        "States the reply flywheel -- the #1 growth lever -- is human/community-management because there's no reply surface in Metricool",
         "States Communities, DMs, the Account Status dashboard, Threads analytics, and Dear Algo are native",
         "Notes metrics come from native analytics and are never fabricated"
       ]

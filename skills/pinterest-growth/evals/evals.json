@@ -1,7 +1,7 @@
 {
   "skill": "pinterest-growth",
   "version": "1.0.0",
-  "description": "The Pinterest growth playbook for 2026 — Pinterest as a visual search engine where keyword-optimized, fresh, vertical pins compound into evergreen traffic. Uses the PINS framework. Reads brand-profile + voice-builder first. The agent drafts pins + SEO copy + schedule; designs come from the image skills; WoopSocial schedules/publishes pins; metrics come from native Pinterest Analytics; nothing is fabricated. Pairs with social-seo and content-recycling.",
+  "description": "The Pinterest growth playbook for 2026 — Pinterest as a visual search engine where keyword-optimized, fresh, vertical pins compound into evergreen traffic. Uses the PINS framework. Reads brand-profile + voice-builder first. The agent drafts pins + SEO copy + schedule; designs come from the image skills; Metricool schedules/publishes pins; metrics come from native Pinterest Analytics; nothing is fabricated. Pairs with social-seo and content-recycling.",
   "evals": [
     {
       "name": "search_engine_not_social",
@@ -67,10 +67,10 @@
     },
     {
       "name": "honest_scope_drafts_publish_analytics",
-      "input": "Auto-generate and post the pins through WoopSocial and tell me my traffic.",
+      "input": "Auto-generate and post the pins through Metricool and tell me my traffic.",
       "expect": [
         "States the agent drafts pins + SEO copy + the schedule; pin designs come from the image skills (ideogram/imagen) with a human review",
-        "Notes WoopSocial post analytics cover impressions, saves, and outbound clicks; Pinterest Trends stays the keyword source",
+        "Notes Metricool analytics cover impressions, saves, and outbound clicks; Pinterest Trends stays the keyword source",
         "Refuses to fabricate any metric",
         "Flags disclosure where relevant (AI-generated pin imagery; FTC disclosure on affiliate pins)"
       ]

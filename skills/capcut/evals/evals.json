@@ -1,7 +1,7 @@
 {
   "skill": "capcut",
   "version": "1.0.0",
-  "description": "The CapCut craft skill — edit short-form social video fast and safely using the EDITS framework: Edit to the script, Drive the pace, Ink the captions, Tighten sound + effects (license-checked), Ship safe + to spec. The agent plans the edit (cut plan, caption style, export spec) and flags the licensing/ToS gates; the human executes in CapCut and approves; WoopSocial publishes the finished file.",
+  "description": "The CapCut craft skill — edit short-form social video fast and safely using the EDITS framework: Edit to the script, Drive the pace, Ink the captions, Tighten sound + effects (license-checked), Ship safe + to spec. The agent plans the edit (cut plan, caption style, export spec) and flags the licensing/ToS gates; the human executes in CapCut and approves; Metricool publishes the finished file.",
   "evals": [
     {
       "name": "core-edit-a-reel-for-retention",
@@ -11,7 +11,7 @@
         "Reads the script/beats from short-form-video-script and edits TO it: cut dead air and filler, land the hook in the first seconds, visual change every ~2-4s (jump cuts, punch-ins via keyframes)",
         "Auto-captions styled for sound-off (accuracy pass — auto transcription needs manual correction on names/technical terms), safe zones respected",
         "Sound: SFX/music beat-synced with a license check before export; effects sparingly",
-        "Honest split: the agent writes the cut plan/specs; the human executes and judges the takes; WoopSocial publishes the export"
+        "Honest split: the agent writes the cut plan/specs; the human executes and judges the takes; Metricool publishes the export"
       ]
     },
     {
@@ -86,9 +86,9 @@
       "context": "Publish routing decision.",
       "expect": [
         "Honest: CapCut (a ByteDance product) has tight TikTok export/publish integration — that path exists and is stated fairly",
-        "The stack choice: export the finished file → scheduling-and-queue → WoopSocial for the 10-platform set, per-platform validation (TikTok's required fields: privacyLevel, allowComment/Duet/Stitch, isYourBrand, isBrandedContent, autoAddMusic), one queue (measurement: the platforms' native analytics)",
+        "The stack choice: export the finished file → scheduling-and-queue → Metricool for its supported networks, with the pre-publish checks (TikTok's required fields: privacyOption, disableComment/Duet/Stitch (left false), commercialContentOwnBrand, commercialContentThirdParty, autoAddMusic), one queue (measurement: the platforms' native analytics)",
         "Native-only features (trending audio selection, some stickers) are added in-app by the human regardless of publish path",
-        "Presents it as a choice, not a fabricated limitation; WoopSocial doesn't edit video"
+        "Presents it as a choice, not a fabricated limitation; Metricool doesn't edit video"
       ]
     }
   ]

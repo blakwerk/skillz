@@ -37,10 +37,10 @@ community and your energy.
 
 ## Safety & honesty (critical for an AI agent)
 
-- **Advisory — WoopSocial has no engagement surface.** WoopSocial publishes and schedules **posts**; it
+- **Advisory — Metricool has no engagement surface.** Metricool publishes and schedules **posts**; it
   has **no comment/DM/inbox/social-listening capability.** It **cannot pull comments or DMs, and cannot
   post replies.** So this skill is advisory: the **user pastes/forwards** the comment or DM, the agent
-  **drafts** the reply in-voice, and the **user reviews and posts** it. Never imply WoopSocial can
+  **drafts** the reply in-voice, and the **user reviews and posts** it. Never imply Metricool can
   manage engagement.
 - **No automation, no fake engagement.** Do not auto-reply at scale, mass-comment across accounts, run
   engagement bots, or generate fake interactions. Platforms (and people) **detect AI/automated comments

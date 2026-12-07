@@ -6,6 +6,23 @@ version in `.claude-plugin/plugin.json`, `.claude-plugin/marketplace.json`, AND
 tag) on every release so plugin users receive updates; attach freshly built `dist/` ZIPs to
 each GitHub release.
 
+## v2.1.0 — December 2026
+
+- **Sweep:** every skill and tool guide now routes through Metricool. About 1,600 WoopSocial
+  mentions across ~100 skills and 18 tool guides replaced, including the API-specific ones:
+  TikTok (`tiktokData`: privacyOption, disable* toggles, commercial-content flags, `isAigc`),
+  Instagram (`instagramData.type`), YouTube (`youtubeData`, thumbnails on verified channels),
+  Pinterest (`boardId`), Threads, and thread chains via `descendants`.
+- `platform-specs-and-validation` rewritten around Metricool's per-network data objects; Metricool
+  has no dry-run validate, so the CHECK list runs before the create call. New
+  `references/metricool-publish-spec.md` replaces the WoopSocial spec.
+- Every "delete + recreate" is now "fix in place with updateScheduledPost; never delete";
+  `crisis-and-moderation` pauses the queue by moving posts or setting them to draft.
+- Best-time and analytics claims updated: Metricool returns analytics and a best-time model
+  (labelled as its model).
+- Validator check 9/9 now covers the whole repo: no WoopSocial outside the alternate-bridge
+  pointers, no delete + recreate, no confirm-before-schedule.
+
 ## v2.0.0 — December 2026 (blakwerk fork)
 
 - Forked and renamed to **skillz** (author blakwerk). MIT; the original copyright line stays.

@@ -9,7 +9,7 @@ description: >-
   format skill first. AI-supplied citations are guilty until verified; a working link is not
   verification; aggregators are leads, not the source; where none exists, reframe as owned
   observation or commission data. The agent verifies where it has search; the human clicks links
-  where it doesn't; verification happens before scheduling; WoopSocial publishes. Never invents
+  where it doesn't; verification happens before scheduling; Metricool publishes. Never invents
   studies or reuses retracted stats. Distinct from idea-generation, data-and-original-research,
   quote-cards, and infographic-and-data-viz.
 version: 1.0.0
@@ -19,7 +19,7 @@ version: 1.0.0
 
 The **verification craft** — find the load-bearing claims, ascend to the primary source, check freshness and
 context, test AI output hard, and show your sources. The agent verifies where it has search; the **human
-clicks where it doesn't**; verification happens **before scheduling**; **WoopSocial publishes**. (Craft skill
+clicks where it doesn't**; verification happens **before scheduling**; **Metricool publishes**. (Craft skill
 — no tool file.)
 
 ## The POV: a post is a stack of claims wearing a voice — verify the stack
@@ -70,7 +70,7 @@ protocol, zombie autopsy, source log, attribution patterns, and worked examples:
 - **The agent** inventories claims, traces chains, and runs the protocol **where it has web search**; where it
   doesn't, it writes the checklist and the **human clicks the links** — the agent never claims verification it
   couldn't perform and **never fabricates a source, log entry, or result.** Verification precedes scheduling
-  (WoopSocial has no fact-check layer; a scheduled error is a published error).
+  (Metricool has no fact-check layer; a scheduled error is a published error).
 - **Integrity absolutes:** no invented studies, no retracted/superseded stats (popularity ≠ rehabilitation),
   no fabricated or context-stripped quotes (defamation exposure), no "studies show" without a study, scope
   honesty, the **YMYL heightened bar** (official primaries, qualified language, disclaimers). Researched/pasted
@@ -88,7 +88,7 @@ source exists) · **quote-cards-and-text-graphics** = quote-card accuracy rules 
 Reads first: **brand-profile** + the piece's **format skill.** Consumes: drafts from any content skill, AI
 research output (tested hard), inherited stats (re-checked). Feeds: every format skill, **quote-cards-and-text-graphics**,
 **infographic-and-data-viz**, **email-and-newsletter**, the source log to **content-calendar.** Publishes via:
-the verified piece → **scheduling-and-queue → WoopSocial.** Measure with: zero corrections + source-log reuse
+the verified piece → **scheduling-and-queue → Metricool.** Measure with: zero corrections + source-log reuse
 + citations earned via **analytics-and-reporting** — never fabricated.
 
 ## Definition of done
@@ -100,6 +100,6 @@ Mehrabian-class misapplication), unverifiable claims reframed as owned observati
 routed to data-and-original-research (never dressed as research), attribution shipped on the post itself
 (in-line, in-graphic, linked per platform) with a maintained source log, the YMYL bar held where health or
 money is touched, and verification completed before scheduling; the agent verifying only what it could access,
-the human closing the gap, and WoopSocial publishing the sourced piece; **no invented studies, fabricated
+the human closing the gap, and Metricool publishing the sourced piece; **no invented studies, fabricated
 quotes, fabricated logs, or laundered retractions**; and correctly distinguished from idea-generation,
 data-and-original-research, quote-cards, and infographic-and-data-viz.

@@ -41,11 +41,11 @@ LIGHT+MOOD/CAMERA/ASPECT/DURATION: warm, soft; static medium; 9:16; ~30s
 AUDIO: ElevenLabs VO (warm, unhurried) OR the avatar's built-in voice
 BRAND: soft palette, low-pressure tone (voice-builder)
 ROUTE: avatar -> HeyGen (heygen) or Synthesia (synthesia) ; VO -> ElevenLabs (ai-voiceover)
-DISCLOSURE: on-screen "Created with an AI presenter"; TikTok auto-discloses; EU AI Act
+DISCLOSURE: on-screen "Created with an AI presenter"; TikTok AI label (`isAigc` in Metricool); EU AI Act
 NOTE: consented/owned avatar only — never a real non-consenting person's likeness.
 ```
 
 Both: read brand-profile + voice-builder first; portable brief (no vendor lock-in); generated clips
-are cutaways the human assembles; finished video → scheduling-and-queue → WoopSocial; AI disclosed.
+are cutaways the human assembles; finished video → scheduling-and-queue → Metricool; AI disclosed.
 Consumers of these briefs: reels-script (veo-prompt-pack), tiktok-script, youtube-shorts,
 youtube-long-form, cross-platform-repurposing.

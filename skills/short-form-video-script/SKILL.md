@@ -7,7 +7,7 @@ description: >-
   likes, rules short-form; the script's only job is to be un-skippable. Uses the WATCH framework. Reads
   brand-profile + voice-builder first; pulls the 'what' from the content-angle skills and the hook from
   hook-writer. The agent writes the script (spoken lines + on-screen text + beat/shot direction + hook
-  variants + CTA); the human shoots/performs/edits; WoopSocial publishes the finished file. Routes
+  variants + CTA); the human shoots/performs/edits; Metricool publishes the finished file. Routes
   platform specifics to reels-script / tiktok-script / youtube-shorts; pairs with
   talking-head-and-piece-to-camera. NEVER bait-and-switches the hook or fabricates a stat. Distinct
   from hook-writer, captions-and-clipping, and ai-video/veo-3/heygen (which generate the video this
@@ -19,7 +19,7 @@ version: 1.0.0
 
 The **master scripting craft** for short-form vertical video — win the first 3 seconds, arc with open loops, write
 for sound-off *and* sound-on, cash the hook's promise, and hold the loop. The **platform skills** specialize it,
-the **human** shoots it, **WoopSocial publishes** the finished file.
+the **human** shoots it, **Metricool publishes** the finished file.
 
 ## The POV: the script's only job is to be un-skippable
 In short-form the metric that decides everything is **watch-through, not likes** — so a script isn't "words to
@@ -59,7 +59,7 @@ patterns, the cut-test, curve-reading, and two worked examples: `references/scri
 
 ## Honest scope (never violate)
 - **The agent** writes the script (spoken + on-screen text + beat/shot direction + hook variants + CTA); the
-  **human** shoots/performs/edits/decides the take; **WoopSocial publishes** the finished file (measurement: the platforms' native
+  **human** shoots/performs/edits/decides the take; **Metricool publishes** the finished file (measurement: the platforms' native
   analytics). It does **NOT** generate video, add **native trending audio** (native-only — a script can suggest a
   sound; the human adds it in-app), add interactive stickers, or judge a take.
 - **Never** fabricate a metric or guarantee virality; the **hook must be honest** (no bait-and-switch, no
@@ -81,7 +81,7 @@ Reads first: **brand-profile** + **voice-builder.** Pulls the 'what' from the **
 **hook-writer**. Feeds: **reels-script** + **tiktok-script** + **youtube-shorts** (platform specialization),
 **talking-head-and-piece-to-camera** (delivery), **captions-and-clipping** (repurposing), **ai-video** / **heygen**
 (if AI-generated), **design-and-templates** (on-screen text), **caption-writer** (the post caption). Publishes via:
-the platform script skill's output → **scheduling-and-queue → WoopSocial.** Measure with: native +
+the platform script skill's output → **scheduling-and-queue → Metricool.** Measure with: native +
 **analytics-and-reporting** on 3s hold / AVD / replays / saves — never fabricated.
 
 ## Definition of done
@@ -91,7 +91,7 @@ no intro/logo), arced with open loops and a visual change every ~2–4s with eve
 muted-first so on-screen text carries it (captions from word one, tested on mute), paying off exactly what the
 hook promised (no bait-and-switch), and ending on an engineered loop + one fitting ≈2s value CTA (not "like &
 subscribe"); platform specifics routed to reels-script/tiktok-script/youtube-shorts; the human shoots/edits and
-WoopSocial publishes the finished file; measured on 3s hold / AVD / replays / saves rather than likes;
+Metricool publishes the finished file; measured on 3s hold / AVD / replays / saves rather than likes;
 AI-disclosure, likeness/consent, YMYL, and the no-native-trending-audio limit handled; **no fabricated stats, no
 bait-and-switch, no virality guarantee**; and correctly distinguished from the platform script skills, hook-writer,
 captions-and-clipping, and the video-generation tools.

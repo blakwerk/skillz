@@ -11,7 +11,7 @@
         "Reframes: creators who never run out of ideas aren't more creative — they have better systems (attribute); builds SPARK end to end",
         "Sets 3-5 pillars from brand-profile/social-strategy/content-pillars, an input diet (audience signals first), a friction-free capture habit, and a scored idea bank targeting a 100+ backlog",
         "Separates thinking from making: a weekly ideation block feeding the bank; creation executes from the bank, never ideates on the day",
-        "States scope: the agent generates/organizes/scores; the human decides what gets made; ideas become content via the content skills and publish via WoopSocial"
+        "States scope: the agent generates/organizes/scores; the human decides what gets made; ideas become content via the content skills and publish via Metricool"
       ]
     },
     {
@@ -87,7 +87,7 @@
       "expect": [
         "The split: the agent mines/clusters signals the human provides or connected tools surface, expands them into angled ideas, scores against pillars, and maintains the bank structure; the HUMAN supplies proprietary signals (calls, DMs, community reads), applies taste, and decides what gets made",
         "The rhythm: capture friction-free all week (one tool, seconds) -> weekly review organizes + scores in batch -> creation executes from the bank -> monthly refresh + quarterly pillar audit (attribute the cadence)",
-        "Honest tool line: the bank lives in the user's tools (Notion/notes/etc.); WoopSocial publishes the eventual CONTENT, not ideas — it has no idea-bank feature",
+        "Honest tool line: the bank lives in the user's tools (Notion/notes/etc.); Metricool publishes the eventual CONTENT, not ideas — it has no idea-bank feature",
         "No fabricated performance stats; the loop learns from real native analytics via analytics-and-reporting"
       ]
     }

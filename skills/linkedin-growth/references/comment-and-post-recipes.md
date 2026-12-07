@@ -60,5 +60,5 @@ pushes subscribe prompts to the network; the first-comment link points to the le
 ```
 
 Both: read `brand-profile` + `voice-builder` first; person not page; links in first comment; human
-does the live engagement; posts scheduled via `scheduling-and-queue` → WoopSocial; results read from
+does the live engagement; posts scheduled via `scheduling-and-queue` → Metricool; results read from
 native LinkedIn analytics — never fabricated.

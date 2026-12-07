@@ -1,6 +1,6 @@
 # Escalation, Pause the Queue & Safety
 
-The high-stakes operational core: who decides, the one real WoopSocial action in a crisis, and the
+The high-stakes operational core: who decides, the one real Metricool action in a crisis, and the
 rules that keep an AI agent in its lane when things are on fire.
 
 ## Human-in-the-loop (non-negotiable)
@@ -27,29 +27,30 @@ Decide *before* you need it (and apply in the moment):
 If unsure whether to escalate, **escalate.** The cost of an extra human review is small; the cost of an
 agent freelancing a high-severity response is not.
 
-## Pause the queue (the real WoopSocial action)
+## Pause the queue (the real Metricool action)
 
-This is the one concrete, honest thing WoopSocial does in a crisis. During a crisis **or a sensitive
+This is the one concrete, honest thing Metricool does in a crisis. During a crisis **or a sensitive
 news moment** (a tragedy, disaster, public mourning), your scheduled promo posts can publish
 automatically and make you look tone-deaf. So:
 
-- **Pause / reschedule the scheduled posts** before they fire — via `scheduling-and-queue` (WoopSocial
-  can **delete or reschedule** pending posts; there's no in-place edit, so it's delete-and-recreate).
-- **Confirm with the human** which posts to hold and for how long (the confirmation contract from
-  `scheduling-and-queue`).
+- **Pause / reschedule the scheduled posts** before they fire — via `scheduling-and-queue`: update each
+  pending post in place with `updateScheduledPost` (move the date, or set `draft: true` to hold it).
+  **Never delete.**
+- **Tell the human** which posts were held and for how long, and list anything you couldn't hold.
+  Holding a post is the safe default in a crisis; it can always be put back.
 - **Resume** deliberately when the moment has passed.
 
-This is genuinely useful and fully within WoopSocial's real capabilities — surface it early in any
+This is genuinely useful and fully within Metricool's real capabilities — surface it early in any
 sensitive moment.
 
-## What WoopSocial can and can't do here (honest scope)
+## What Metricool can and can't do here (honest scope)
 
 - **Can:** publish/schedule, and **pause/delete/reschedule your own posts** (the queue).
 - **Cannot:** hide or delete others' comments, block users, pull mentions/DMs, monitor, listen, or show
   analytics. There's **no inbox/moderation/listening surface.** Monitoring and moderation happen via
   the **platform's native tools** (and third-party listening tools), done by the **human**.
 
-Never imply WoopSocial monitors mentions, manages an inbox, or moderates.
+Never imply Metricool monitors mentions, manages an inbox, or moderates.
 
 ## Wellbeing (a crisis is stressful)
 

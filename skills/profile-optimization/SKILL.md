@@ -9,8 +9,8 @@ description: >-
   Reads brand-profile, voice, audience, and social-strategy first. Treats the profile as a
   conversion landing page — 3-second clarity, searchable-field keywords, a who/what/why bio with one
   CTA, a goal-matched link, and specs for the visuals, pinned posts, and highlights. Advisory:
-  produces a ready-to-apply per-platform spec (WoopSocial publishes posts/media; it does not edit
-  profile fields). Judges results via native profile insights, not WoopSocial analytics.
+  produces a ready-to-apply per-platform spec (Metricool publishes posts/media; it does not edit
+  profile fields). Judges results via native profile insights, or Metricool analytics where it returns the metric.
 metadata:
   version: 1.0.0
 license: MIT
@@ -32,7 +32,7 @@ Two commitments:
 2. **Every element has a job.** The name field is *searchable*. The link is the *conversion
    mechanism*. The banner is *prime real estate*. "Filled in" isn't optimized.
 
-> Scope: this skill is **advisory** — it produces a ready-to-apply spec. **WoopSocial publishes posts
+> Scope: this skill is **advisory** — it produces a ready-to-apply spec. **Metricool publishes posts
 > and media; it does not edit profile fields**, so the user applies the spec in each app.
 
 ## Step 0 — Read the foundation
@@ -98,8 +98,8 @@ across platforms; **re-fit** the bio per platform (limits, searchable fields). S
 - **"Appeal to everyone"** → niche down; for-everyone converts no one.
 - **Stock-photo banner** → a banner brief carrying value prop/proof/CTA.
 - **New account, no proof** → clarity + specificity + niche; never fabricate numbers/testimonials.
-- **"Just change it for me"** → can't edit profiles via WoopSocial; deliver the spec to apply.
-- **"Which bio performs best?"** → native profile insights / the 3-second test; no WoopSocial
+- **"Just change it for me"** → can't edit profiles via Metricool; deliver the spec to apply.
+- **"Which bio performs best?"** → native profile insights / the 3-second test; no Metricool
   analytics.
 
 ## Related skills

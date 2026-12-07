@@ -34,5 +34,5 @@ Every interaction is a **micro-survey**: poll splits become follow-up content ("
 struggles become the content calendar, quiz misses reveal what to teach next. Feed findings into
 `audience-research` and the pipeline — honestly framed (a self-selected Story poll is direction, not a study;
 real research routes to `data-and-original-research`). The **human reads the native results** and adds the native
-stickers in-app; the agent designs, drafts, and turns the real responses into the next round; **WoopSocial
+stickers in-app; the agent designs, drafts, and turns the real responses into the next round; **Metricool
 publishes** the feed-post versions.

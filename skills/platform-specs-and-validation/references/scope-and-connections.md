@@ -1,42 +1,31 @@
 # Scope, distinctions + connections
 
-platform-specs-and-validation is the **cross-cutting publish-readiness skill** — it makes a post correct on
-**every** target (fields, media rules, limits) and runs the **validate-before-publish** loop. It's the
-**keystone the format skills point to** for the validation step. The agent **maps fields + fixes spec
-violations + validates**; **WoopSocial validates and publishes**; **content craft and human-judgment calls
-stay elsewhere.**
+platform-specs-and-validation is the **cross-cutting publish-readiness skill** — it makes a post
+correct on **every** network (fields, media rules, limits, AI labels) before it goes to
+Metricool. It's the **keystone the format skills point to.**
 
 ## Honest scope (never violate)
-- **This skill ensures publish-READINESS** (required fields hydrated, media rules satisfied, validated) —
-  it **doesn't write or improve the creative** (that's the per-platform format/content skills) and **can't
-  guarantee performance.**
-- **WoopSocial validates + publishes atomically** (`POST /posts/validate` → `POST /posts`); **one failing
-  target fails the whole post.** **No update endpoint** → edit = **delete + recreate** (only while
-  `NOT_STARTED`).
-- **Disclosure/compliance declarations are truthful, not validation knobs** — TikTok `isBrandedContent`/
-  `isYourBrand`, YouTube `madeForKids`. **Never flip a declaration to clear an error**; fix the real field.
-  Privacy intent + disclosure truthfulness stay with the **person**.
-- **Resolve account-specific values** (Pinterest board, TikTok `privacyLevel`) from **platform-inputs** —
-  don't guess. **Never fabricate metrics** — native analytics only. **Re-verify the spec quarterly**
-  (`references/woopsocial-publish-spec.md`).
+- **Publish-readiness only** — it doesn't write or improve the creative and can't guarantee
+  performance.
+- **No dry-run validate in Metricool.** Check before creating; an error on the same input is
+  final, so fix the input before resending.
+- **Never delete.** A wrong scheduled post is fixed with `updateScheduledPost` or flagged for a
+  human.
+- **Declarations are truthful, not knobs** — AI labels, TikTok commercial-content flags, YouTube
+  `madeForKids`. Never flipped to clear an error; they stay with the person.
+- **Don't guess account values.** **Never fabricate metrics.** Re-verify the spec quarterly
+  (`references/metricool-publish-spec.md`).
 
 ## Distinct from its siblings
-- **platform-specs-and-validation (this)** — the **cross-platform field/media/validation layer** that makes
-  a post publish-ready on every target.
-- **the per-platform format skills** (`tiktok-photo-mode`, `tiktok-video-publishing`, `threads-post`,
-  `youtube-publishing-and-metadata`, `carousel-writer`, `reels-script`, …) — **craft one platform's
-  content**; they **point here** for the validate step.
-- **scheduling-and-queue** — **timing/cadence** (when), not correctness (whether it'll publish).
-- `tools/integrations/woopsocial.md` — the **shared integration guide** (endpoints/media/auth); this skill
-  applies its rules at the post level.
+- **platform-specs-and-validation (this)** — the cross-network field/media/check layer.
+- **the per-platform format skills** (`tiktok-photo-mode`, `tiktok-video-publishing`,
+  `threads-post`, `youtube-publishing-and-metadata`, `carousel-writer`, `reels-script`, …) — craft
+  one platform's content; they point here for the check step.
+- **scheduling-and-queue** / **schedule-on-metricool** — getting it on the calendar.
+- `tools/integrations/metricool.md` — the shared bridge guide.
 
 ## Where this connects
-- **Receives from:** every **format skill** (the crafted content + chosen postType) and `content-calendar`
-  (the plan).
-- **Resolves with:** `GET /social-accounts/{id}/platform-inputs` (boards, privacy options), the
-  **integration guide** (`tools/integrations/woopsocial.md`).
-- **Hands to:** `scheduling-and-queue → WoopSocial` (`POST /posts` after `isValid`), then **webhooks/
-  delivery status** for confirmation.
-- **Supports:** `cross-platform-repurposing` (per-target `contentOverride`), `analytics-and-reporting`
-  (native delivery/performance readout), `experimentation-and-ab-testing` (valid variants). **Content craft + truthful
-  declarations stay with the format skills + the person.**
+- **Receives from:** every format skill and `content-calendar`.
+- **Hands to:** `scheduling-and-queue` / `schedule-on-metricool`.
+- **Supports:** `cross-platform-repurposing`, `weekly-content-batch` (Compliance step),
+  `experimentation-and-ab-testing`, `analytics-and-reporting`.

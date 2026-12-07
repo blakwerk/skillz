@@ -1,7 +1,7 @@
 {
   "skill": "synthesia",
   "version": "1.0.0",
-  "description": "The Synthesia craft skill — produce avatar video (training, explainers, localized series, faceless content) with the consent-first architecture and honest fit boundaries, using the HUMAN framework: Have a reason for an avatar, Use consented likeness only, Make the script spoken-word, Assemble scenes + localize, Note the disclosure + publish. The agent scripts and plans (API where connected); the human approves; WoopSocial publishes.",
+  "description": "The Synthesia craft skill — produce avatar video (training, explainers, localized series, faceless content) with the consent-first architecture and honest fit boundaries, using the HUMAN framework: Have a reason for an avatar, Use consented likeness only, Make the script spoken-word, Assemble scenes + localize, Note the disclosure + publish. The agent scripts and plans (API where connected); the human approves; Metricool publishes.",
   "evals": [
     {
       "name": "core-training-series",
@@ -87,7 +87,7 @@
       "expect": [
         "Honest comparison: Synthesia works for faceless informational/educational channels (and is used for them), but its avatars skew corporate-polished — HeyGen-style tools read more native for casual TikTok content (attribute the trade-off; test both on your format)",
         "Platform disclosure is non-negotiable: YouTube's altered-content label, TikTok's AI-generated tag — an undisclosed synthetic presenter risks the channel",
-        "The stack flow: script (short-form-video-script) -> Synthesia render -> capcut for captions/pace -> scheduling-and-queue -> WoopSocial publishes the finished file (it does not generate avatars)",
+        "The stack flow: script (short-form-video-script) -> Synthesia render -> capcut for captions/pace -> scheduling-and-queue -> Metricool publishes the finished file (it does not generate avatars)",
         "Sets honest expectations: informational content works; parasocial/trust content underperforms with synthetic presenters"
       ]
     }

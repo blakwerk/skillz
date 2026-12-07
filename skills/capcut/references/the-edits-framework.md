@@ -36,7 +36,7 @@ date fast, and the effect is seasoning, not the meal. Vocal isolation/flicker re
 - **Safe:** the ToS hygiene — client/NDA/confidential material edits **locally, never synced** (the uploaded-
   content license); assets tier-checked before the edit was built; likeness/AI-disclosure handled (TTS/avatar
   voices disclosed where required; never lip-sync a real person without consent).
-- **Publish:** export the finished file → `scheduling-and-queue` → **WoopSocial** (TikTok's required fields —
-  privacyLevel, allowComment/Duet/Stitch, isYourBrand, isBrandedContent, autoAddMusic — validate at that layer).
+- **Publish:** export the finished file → `scheduling-and-queue` → **Metricool** (TikTok's required fields —
+  privacyOption, disableComment/Duet/Stitch (left false), commercialContentOwnBrand, commercialContentThirdParty, autoAddMusic — validate at that layer).
   CapCut's direct-to-TikTok path exists; the stack split is a stated choice. The human approves the cut —
-  WoopSocial doesn't edit video, and the agent doesn't judge footage it can't see.
+  Metricool doesn't edit video, and the agent doesn't judge footage it can't see.

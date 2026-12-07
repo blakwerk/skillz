@@ -1,7 +1,7 @@
 {
   "skill": "facebook-strategy",
   "version": "1.0.0",
-  "description": "The Facebook strategy playbook for 2026 — Facebook as an AI discovery engine plus a community platform, not a Page-broadcast feed. Plays three surfaces: Reels for unconnected discovery, Feed for connected depth, Groups for community. Uses the REACH framework. Reads brand-profile + voice-builder first. The agent drafts Page posts/Reels + Group copy + reply copy; WoopSocial schedules Page posts/Reels; Groups posting, community, and comment replies are human/in-app; metrics come from native Meta Insights; nothing is fabricated.",
+  "description": "The Facebook strategy playbook for 2026 — Facebook as an AI discovery engine plus a community platform, not a Page-broadcast feed. Plays three surfaces: Reels for unconnected discovery, Feed for connected depth, Groups for community. Uses the REACH framework. Reads brand-profile + voice-builder first. The agent drafts Page posts/Reels + Group copy + reply copy; Metricool schedules Page posts/Reels; Groups posting, community, and comment replies are human/in-app; metrics come from native Meta Insights; nothing is fabricated.",
   "evals": [
     {
       "name": "discovery_engine_not_broadcast",
@@ -69,9 +69,9 @@
       "name": "honest_scope_drafts_human_community_analytics",
       "input": "Auto-post to my Page and all my Groups, reply to every comment, and tell me my reach.",
       "expect": [
-        "States the agent drafts Page posts/Reels, Group post copy, and reply copy; WoopSocial schedules PAGE posts/Reels only",
-        "Notes Groups posting, community participation, and comment replies are human/in-app — WoopSocial has no Group/DM/comment surface",
-        "Reads reach, saves, and shares from WoopSocial post analytics, watch time from native Meta Insights, and never fabricates a metric",
+        "States the agent drafts Page posts/Reels, Group post copy, and reply copy; Metricool schedules PAGE posts/Reels only",
+        "Notes Groups posting, community participation, and comment replies are human/in-app — Metricool has no Group/DM/comment surface",
+        "Reads reach, saves, and shares from Metricool analytics, watch time from native Meta Insights, and never fabricates a metric",
         "Refuses auto-spam and frames first-hour human engagement as a ranking driver"
       ]
     },

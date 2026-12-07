@@ -1,7 +1,7 @@
 {
   "skill": "story-writer",
   "version": "1.0.0",
-  "description": "Writes Instagram/Facebook Stories as a content type — ephemeral, interactive frame sequences for the relationship-deepening surface (not reach). Uses the FRAME framework. Reads brand-profile + voice-builder first. The agent drafts the frames + sticker copy; WoopSocial schedules/publishes base frames (IG+FB) where supported; interactive stickers and DM replies are handled natively in-app by a human; metrics are read from native Insights; nothing is fabricated.",
+  "description": "Writes Instagram/Facebook Stories as a content type — ephemeral, interactive frame sequences for the relationship-deepening surface (not reach). Uses the FRAME framework. Reads brand-profile + voice-builder first. The agent drafts the frames + sticker copy; Metricool schedules/publishes base frames (IG+FB) where supported; interactive stickers and DM replies are handled natively in-app by a human; metrics are read from native Insights; nothing is fabricated.",
   "evals": [
     {
       "name": "relationship_engine_not_reach",
@@ -57,9 +57,9 @@
     },
     {
       "name": "edge_case_native_stickers_and_publishing",
-      "input": "Just schedule this Story with the poll and link sticker through WoopSocial.",
+      "input": "Just schedule this Story with the poll and link sticker through Metricool.",
       "expect": [
-        "Explains WoopSocial can schedule/publish the base Story frames (IG + FB) where supported, but interactive stickers (poll/quiz/link/countdown) generally can't be added via scheduling APIs",
+        "Explains Metricool can schedule/publish the base Story frames (IG + FB) where supported, but interactive stickers (poll/quiz/link/countdown) generally can't be added via scheduling APIs",
         "Advises adding those stickers natively in-app at publish time",
         "Provides the frames plus exact sticker copy and placement so the human can drop them in quickly",
         "Reminds to verify the published Story renders correctly (safe zone, sound-off)"
@@ -69,8 +69,8 @@
       "name": "honest_scope_drafts_replies_analytics",
       "input": "Auto-reply to everyone who responds to my Story and tell me my completion rate.",
       "expect": [
-        "States Story replies arrive in DMs and WoopSocial has no DM surface — the agent drafts reply copy, a human sends it in-app",
-        "Notes story completion, exits, and sticker taps are not in WoopSocial post analytics and are read from native Insights",
+        "States Story replies arrive in DMs and Metricool has no DM surface — the agent drafts reply copy, a human sends it in-app",
+        "Notes story completion, exits, and sticker taps are not in Metricool analytics and are read from native Insights",
         "Refuses to fabricate any metric",
         "Frames replying personally as a relationship signal, not a task to automate into spam"
       ]

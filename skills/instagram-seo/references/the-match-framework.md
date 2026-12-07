@@ -2,7 +2,7 @@
 
 Instagram is a **keyword search engine** now — keywords (not hashtags) drive discovery, and the visual must
 **match** the words. MATCH structures the SEO. The agent **researches + writes the search-first caption +
-specs the on-screen/spoken keyword + advises the profile labels + alt text**; **WoopSocial publishes the
+specs the on-screen/spoken keyword + advises the profile labels + alt text**; **Metricool publishes the
 caption**; **the Name field, handle, bio, alt text, category, and auto-captions are native/advised**, and
 on-screen text/audio come from other tools/the creator.
 
@@ -13,8 +13,8 @@ on-screen text/audio come from other tools/the creator.
 
 ## A — Anchor the caption to search
 - Lead the **first sentence / first ~125 chars** with the **primary keyword** (natural long-tail matching
-  intent); weave the cluster; 3–5 hashtags as **labels.** This is the **publishable** SEO surface (WoopSocial
-  `content.text`).
+  intent); weave the cluster; 3–5 hashtags as **labels.** This is the **publishable** SEO surface (Metricool
+  `text`).
 
 ## T — Tag the profile labels
 - **Name field** = a search label ("Name | Niche"); a keyworded **handle**; an indexable **bio** (niche +
@@ -34,9 +34,9 @@ on-screen text/audio come from other tools/the creator.
 ## The SEO brief a request should fill
 ```
 QUERIES: top-Reel scan + competitor Name fields + Google PAA -> a 3-5 keyword cluster (method only; no fabricated volume)
-CAPTION: primary keyword in the first sentence/125 chars; natural long-tail; cluster woven in; 3-5 hashtag labels (publishable: content.text)
+CAPTION: primary keyword in the first sentence/125 chars; natural long-tail; cluster woven in; 3-5 hashtag labels (publishable: text)
 PROFILE: Name field "Name | Niche" + keyworded handle + indexable bio (advised; native to set)
 VISUAL MATCH: alt text + on-screen text + first-3-sec spoken keyword reinforce + MATCH the caption; auto-captions on; no watermark (-> reels-script + image/video tool)
 HARVEST: search + Explore; saves/shares/watch-time; compounds 90-120 days; no stuffing / irrelevant tags
-PUBLISH (WoopSocial): the caption (POST/REEL/STORY). Profile/alt/on-screen/audio/settings native/advised/other-tools; never fabricate volume.
+PUBLISH (Metricool): the caption (POST/REEL/STORY). Profile/alt/on-screen/audio/settings native/advised/other-tools; never fabricate volume.
 ```

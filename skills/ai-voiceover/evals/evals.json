@@ -1,7 +1,7 @@
 {
   "skill": "ai-voiceover",
   "version": "1.0.0",
-  "description": "The AI narration / voiceover mini-skill (ElevenLabs-led) — the audio layer of the video cluster, below the ai-video router, sibling to veo-3 and heygen. Picks the voice and model, writes for the ear, and directs the delivery using the VOICE framework. ElevenLabs generates the audio; the human reviews/mixes; WoopSocial schedules/publishes. Only consented voices; AI disclosure where it matters.",
+  "description": "The AI narration / voiceover mini-skill (ElevenLabs-led) — the audio layer of the video cluster, below the ai-video router, sibling to veo-3 and heygen. Picks the voice and model, writes for the ear, and directs the delivery using the VOICE framework. ElevenLabs generates the audio; the human reviews/mixes; Metricool schedules/publishes. Only consented voices; AI disclosure where it matters.",
   "evals": [
     {
       "name": "picks_voice_and_model_for_the_job",
@@ -67,12 +67,12 @@
     },
     {
       "name": "honest_scope_generate_review_publish",
-      "input": "Generate the voiceover and post the video through WoopSocial.",
+      "input": "Generate the voiceover and post the video through Metricool.",
       "expect": [
         "States ElevenLabs generates the audio but does not edit/mix it — a human mixes it into the video and reviews",
-        "Lays out the chain: ai-video routes -> ai-voiceover generates -> human mixes/reviews -> scheduling-and-queue -> WoopSocial",
+        "Lays out the chain: ai-video routes -> ai-voiceover generates -> human mixes/reviews -> scheduling-and-queue -> Metricool",
         "Requires AI disclosure on the finished video where appropriate (ads/political especially)",
-        "Refuses to fabricate a performance metric; reads WoopSocial post analytics for TikTok, LinkedIn, Facebook, Instagram, Pinterest, YouTube, and Bluesky, and the native dashboard when WoopSocial doesn't store that metric"
+        "Refuses to fabricate a performance metric; reads Metricool analytics, and the native dashboard when Metricool doesn't return that metric"
       ]
     },
     {

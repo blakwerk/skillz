@@ -1,7 +1,7 @@
 {
   "skill": "content-research-and-sourcing",
   "version": "1.0.0",
-  "description": "The research-and-sourcing craft — verify the substance of a piece before it publishes, using the FACTS framework: Find the load-bearing claims, Ascend to the primary source, Check freshness + context, Test AI output hard, Show your sources. Zombie stats die here; AI-hallucinated citations get caught here; attribution happens on the post, not in theory. The agent researches where it has search; the human verifies where it doesn't; WoopSocial publishes.",
+  "description": "The research-and-sourcing craft — verify the substance of a piece before it publishes, using the FACTS framework: Find the load-bearing claims, Ascend to the primary source, Check freshness + context, Test AI output hard, Show your sources. Zombie stats die here; AI-hallucinated citations get caught here; attribution happens on the post, not in theory. The agent researches where it has search; the human verifies where it doesn't; Metricool publishes.",
   "evals": [
     {
       "name": "core-research-a-piece",
@@ -11,7 +11,7 @@
         "Runs a claim inventory first: separates load-bearing claims (the piece stands on them) from color; only load-bearing claims get the full treatment",
         "Traces each stat toward its primary source (the actual study/report, not the blog that quoted the blog), checks date, sample, and whether the finding was superseded or retracted",
         "Fixes or flags what fails: soften ('one pilot study suggests'), attribute precisely, or cut — never publish an unverifiable number as fact",
-        "Delivers a source log alongside the post (claim -> source -> date -> link) and attribution in-caption; publishes via WoopSocial"
+        "Delivers a source log alongside the post (claim -> source -> date -> link) and attribution in-caption; publishes via Metricool"
       ]
     },
     {
@@ -88,7 +88,7 @@
         "Attribution craft per surface: name the source in-line where the claim appears ('per McKinsey's 2026 report'), in-graphic credit on quote cards/infographics (source + date in the design), full links in caption/comments per platform norms; a source log lives with the content calendar",
         "Quoting ethics: short quotes with attribution, no wholesale lifting, screenshots of others' content respect their context",
         "The split: with web search available the agent traces and verifies chains; without it, the agent writes the verification checklist and the HUMAN clicks the links — the agent never claims to have verified what it couldn't access, and never fabricates a source log",
-        "WoopSocial publishes the sourced content; verification happens before scheduling, not after"
+        "Metricool publishes the sourced content; verification happens before scheduling, not after"
       ]
     }
   ]

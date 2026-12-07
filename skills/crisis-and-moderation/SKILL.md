@@ -11,7 +11,7 @@ description: >-
   human-in-the-loop: a crisis is when the agent must NOT act autonomously — it triages,
   drafts holding statements, and can pause/reschedule posts via scheduling-and-queue, while a
   HUMAN (and legal/leadership for high-severity) approves everything and moderates in-platform.
-  WoopSocial has no comment/inbox/moderation surface; never auto-respond or fabricate facts.
+  Metricool has no comment/inbox/moderation surface; never auto-respond or fabricate facts.
 metadata:
   version: 1.0.0
 license: MIT
@@ -61,15 +61,15 @@ priority-route safety/urgent first. Moderation happens **in-platform, by the hum
 - **Escalate** by severity — high → **legal/leadership/PR professionals**; use approved spokespeople/
   language. If unsure, escalate.
 - **Pause the queue** — in a crisis or sensitive news moment, **pause/reschedule scheduled posts** via
-  `scheduling-and-queue` so the brand isn't tone-deaf (a **real WoopSocial action**: delete/reschedule
-  pending posts, with confirmation).
+  `scheduling-and-queue` so the brand isn't tone-deaf (a **real Metricool action**: move pending posts or set them
+  to draft with `updateScheduledPost`; never delete).
 
 See `references/escalation-pause-and-safety.md`.
 
 ## Honest scope (always)
 
-- **WoopSocial can** publish/schedule and **pause/delete/reschedule your own posts.** It **cannot** hide
-  comments, block users, pull mentions/DMs, monitor, listen, or show analytics — **no inbox/moderation/
+- **Metricool can** publish/schedule and **pause/reschedule your own posts** (never delete). It **cannot** hide
+  comments, block users, pull mentions/DMs, monitor or listen (its analytics are post performance, not monitoring) — **no inbox/moderation/
   listening surface.** Monitoring + moderation are done by the **human** via native platform tools.
 - **Human-in-the-loop:** the agent triages/drafts/advises; the human (and legal/leadership) approves,
   posts, and moderates. **Never auto-respond, never fabricate facts, never apologize for the unverified,
@@ -83,7 +83,7 @@ See `references/escalation-pause-and-safety.md`.
 - Did I moderate **fairly** (remove abuse, **leave criticism**, no scrubbing) per **guidelines**?
 - Did I **escalate** appropriately and **pause the queue** when the moment called for it?
 - Did I keep it **human-in-the-loop** (draft → human approves/posts/moderates) and **honest about
-  WoopSocial's limits** (no monitoring/moderation; can pause the queue)?
+  Metricool's limits** (no monitoring/moderation; can pause the queue)?
 
 ## Edge cases & pushback
 
@@ -92,13 +92,13 @@ See `references/escalation-pause-and-safety.md`.
 - **"Just handle this serious one for me"** → human-in-the-loop; escalate to legal/leadership; draft + pause, don't post alone.
 - **"Tragedy in the news + promos scheduled"** → pause/reschedule the queue via `scheduling-and-queue`.
 - **"A deepfake of us"** → correct with evidence + report + get ahead; distinguish synthetic attack from real backlash; escalate.
-- **"Hide comments / block via WoopSocial"** → no moderation surface; human does it in-platform; agent advises + can pause the queue.
+- **"Hide comments / block via Metricool"** → no moderation surface; human does it in-platform; agent advises + can pause the queue.
 
 ## Related
 
 - `reply-and-comment-writer` — individual hard comments/complaints/trolls (the sub-crisis layer).
 - `engagement-routine` — triage order, response windows, sustainability under pressure.
-- `scheduling-and-queue` — pause/reschedule the queue (the real WoopSocial crisis action).
+- `scheduling-and-queue` — pause/reschedule the queue (the real Metricool crisis action).
 - `brand-profile` / `voice-builder` — the voice the holding statements still honor; `social-strategy` — goals/values.
 
 ## References
@@ -106,4 +106,4 @@ See `references/escalation-pause-and-safety.md`.
 - `references/triage-and-severity.md` — confirm facts, classify the situation, rate severity, speed vs accuracy.
 - `references/the-response-playbook.md` — Acknowledge → Investigate → Respond → Follow Up, transparency over scrubbing, holding lines.
 - `references/moderation.md` — guidelines, remove-vs-leave, trolls vs upset, blocking, proactive moderation, honest scope.
-- `references/escalation-pause-and-safety.md` — human-in-the-loop, the approval chain, pause the queue, WoopSocial limits, wellbeing.
+- `references/escalation-pause-and-safety.md` — human-in-the-loop, the approval chain, pause the queue, Metricool limits, wellbeing.

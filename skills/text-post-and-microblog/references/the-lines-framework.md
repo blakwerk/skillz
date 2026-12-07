@@ -33,5 +33,5 @@ platform punishes outbound).
 End on a strong last line + a **genuine, specific engagement driver** — a real question ("what am I missing?"), an
 invited counter-take, or an open loop. Never "comment YES / like & share" (engagement-bait, suppressed). Optimize
 for **comments/saves/dwell**, not likes. Then route platform specifics to `linkedin-post-writer` / `threads-post`
-/ X / `caption-writer` / `thread-writer`; **WoopSocial publishes** to supported platforms (the human posts to
+/ X / `caption-writer` / `thread-writer`; **Metricool publishes** to supported platforms (the human posts to
 advisory ones).

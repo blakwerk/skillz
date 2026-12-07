@@ -79,7 +79,7 @@ hashtags still pull real weight.
 - Did I avoid **generic mega-tags / #fyp / 30-tag dumps**?
 - Did I add a **branded/campaign tag** where community/UGC applies?
 - Are sets **rotated**, and is the expectation set **honestly** (categorize + search, not reach)?
-- **No analytics claims** WoopSocial can't back?
+- **No analytics claims** Metricool can't back?
 
 ## Edge cases & pushback
 
@@ -89,7 +89,7 @@ hashtags still pull real weight.
   offer niche/mid-tier.
 - **"Same block on every post"** → rotate relevant sets; note copy-paste is low-effort (and frame
   the shadowban claim accurately — unconfirmed, but relevance/rotation still wins).
-- **"Which hashtags perform best for us?"** → no WoopSocial analytics; point to native
+- **"Which hashtags perform best for us?"** → (Metricool analytics where it returns the metric; native otherwise); point to native
   reach-from-hashtags insights or qualitative review.
 - **Wrong platform** → don't tag X like Instagram; match the playbook.
 - **Regulated/sensitive** → avoid tags implying unverifiable claims; carry brand guardrails.

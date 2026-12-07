@@ -2,8 +2,8 @@
 
 Connection + API guide for ElevenLabs (AI voiceover / narration / dubbing). The **connection layer**
 of the three-layer pattern: `tools/integrations/elevenlabs.md` (this file) → `ai-voiceover` mini-skill
-→ `ai-video` router. WoopSocial does **not** generate audio — ElevenLabs renders; the human mixes it
-into the video; the finished file publishes via `scheduling-and-queue → WoopSocial`.
+→ `ai-video` router. Metricool does **not** generate audio — ElevenLabs renders; the human mixes it
+into the video; the finished file publishes via `scheduling-and-queue → Metricool`.
 
 > **Verify before building.** Confirm model IDs, endpoints, and prices against elevenlabs.io/docs at
 > build time. ElevenLabs ships changes frequently.
@@ -49,4 +49,4 @@ Entry in `tools/REGISTRY.md`:
 
 ## Related
 Mini-skill: `ai-voiceover`. Router: `ai-video`. Sibling guides: `tools/integrations/veo.md`,
-`tools/integrations/heygen.md`. Publish bridge: `tools/integrations/woopsocial.md`.
+`tools/integrations/heygen.md`. Publish bridge: `tools/integrations/metricool.md`.

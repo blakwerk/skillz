@@ -8,7 +8,7 @@ description: >-
   structures the arc (setup -> turning point -> payoff; audience = hero, brand = guide), anchors
   concrete specifics, and shapes it to the format. Feeds the format writers (reels-script,
   carousel-writer, linkedin-post-writer, thread-writer, caption-writer) and hook-writer; serialized arcs
-  map into content-calendar; WoopSocial publishes. NOT the IG/FB Stories format (that's story-writer).
+  map into content-calendar; Metricool publishes. NOT the IG/FB Stories format (that's story-writer).
   Never fabricates a customer story or testimonial; never guarantees virality. Distinct from
   story-writer, hook-writer (the opening it pairs with), the format writers, and
   campaign-and-launch-planning.
@@ -18,7 +18,7 @@ version: 1.0.0
 # storytelling-and-narrative
 
 The **narrative-craft layer** — find the real story, structure the arc, anchor it in specifics, land the
-meaning, shape it to the format. A craft layer that **feeds the format writers**; **WoopSocial publishes**;
+meaning, shape it to the format. A craft layer that **feeds the format writers**; **Metricool publishes**;
 serialized arcs map into the **content-calendar.**
 
 ## The POV: people share feeling + meaning, not information
@@ -45,7 +45,7 @@ build it — then handing the format mechanics to the writers.
   carry away + see themselves in; authentic, not a trailer.
 - **S — Shape it to the format + serialize:** compress the arc to the format → the **format writers**; the
   hook is the entry → `hook-writer`; serialize big arcs into the `content-calendar`; **measure saves/shares**;
-  WoopSocial publishes.
+  Metricool publishes.
 
 ## The reality (verify-quarterly)
 Story-driven beats informational on reach + saves; stories ~22× more memorable than facts, ~63% recall stories
@@ -63,7 +63,7 @@ metrics + worked examples: `references/arcs-formats-and-specifics.md`.
 - **The agent** finds the **real story**, structures the **arc**, **anchors specifics**, **tunes
   emotion/meaning**, and **shapes it to the format** — then **routes** mechanics to the **format writers**, the
   opening to `hook-writer`, and the visual to the **image tools**/`design-and-templates`.
-- **WoopSocial publishes**; **serialized arcs map into the `content-calendar`.** It does **NOT** generate
+- **Metricool publishes**; **serialized arcs map into the `content-calendar`.** It does **NOT** generate
   stories or judge resonance.
 - **Never fabricate a story/testimonial** (truth + consent → `social-proof-and-testimonials`/
   `ugc-and-influencer`); **authenticity over polish**; **not every post needs a story**; **metrics =
@@ -83,7 +83,7 @@ Reads first: **brand-profile** + **voice-builder.** Feeds: the **format writers*
 **hook-writer** (the open), **content-calendar** (serialized arcs), **image-prompt**/**design-and-templates**
 (the visual of the beat). Pulls true material from: **social-proof-and-testimonials**, **ugc-and-influencer**,
 **behind-the-scenes-and-founder**, **audience-research**. Publishes via: the format writer's output →
-**scheduling-and-queue → WoopSocial**. Measure with: native + **analytics-and-reporting** on
+**scheduling-and-queue → Metricool**. Measure with: native + **analytics-and-reporting** on
 **saves/shares/comments/profile visits** (never fabricated).
 
 ## Definition of done
@@ -92,6 +92,6 @@ cast as the hero and the brand as the guide, anchored in one or more concrete se
 tell), carrying one clear emotional goal and a point the audience sees themselves in — kept authentic rather
 than a movie-trailer; framed for its platform with a consistent narrative voice and, where it's a big arc,
 serialized into the content-calendar; the format mechanics routed to the right writer, the opening to
-hook-writer, and the visual to the image tools; published via WoopSocial and measured on saves/shares/comments
+hook-writer, and the visual to the image tools; published via Metricool and measured on saves/shares/comments
 rather than likes; nothing fabricated (real stories/testimonials sourced with consent); correctly
 distinguished from story-writer, hook-writer, and the format writers.

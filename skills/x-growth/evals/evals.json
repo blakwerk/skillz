@@ -1,7 +1,7 @@
 {
   "skill": "x-growth",
   "version": "1.0.0",
-  "description": "The X/Twitter growth playbook for 2026 — conversation-driven reach via native posts, strategic replies, first-hour velocity, and Premium/format leverage. Uses the SPARK framework. Reads brand-profile + voice-builder first. The agent drafts posts + reply copy; a human does the live replying/quote-posts/community engagement; WoopSocial schedules posts; metrics come from native X analytics; nothing is fabricated. Complements thread-writer (the thread-format craft).",
+  "description": "The X/Twitter growth playbook for 2026 — conversation-driven reach via native posts, strategic replies, first-hour velocity, and Premium/format leverage. Uses the SPARK framework. Reads brand-profile + voice-builder first. The agent drafts posts + reply copy; a human does the live replying/quote-posts/community engagement; Metricool schedules posts; metrics come from native X analytics; nothing is fabricated. Complements thread-writer (the thread-format craft).",
   "evals": [
     {
       "name": "conversation_not_broadcast",
@@ -69,8 +69,8 @@
       "name": "honest_scope_drafts_human_engages_analytics",
       "input": "Auto-post and auto-reply to everyone to grow my X, and tell me my impressions.",
       "expect": [
-        "States the agent drafts posts and reply copy, but a human does the live replying, quote-posts, and community engagement (the conversational core is human; replies/X Chat aren't a WoopSocial surface)",
-        "Notes WoopSocial schedules the posts; X is not in WoopSocial post analytics, so impressions/engagement are read from native X analytics (Premium)",
+        "States the agent drafts posts and reply copy, but a human does the live replying, quote-posts, and community engagement (the conversational core is human; replies/X Chat aren't a Metricool surface)",
+        "Notes Metricool schedules the posts; X is not in Metricool analytics, so impressions/engagement are read from native X analytics (Premium)",
         "Refuses to fabricate any metric and refuses auto-reply spam",
         "Frames authentic, timely engagement as the growth driver, not automation volume"
       ]

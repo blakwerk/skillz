@@ -6,7 +6,7 @@ description: >-
   testimonials, post reviews, turn happy customers or a case study into content, reshare UGC, build
   social proof, or add proof at a decision point. Uses the VOUCH framework. Reads
   brand-profile + audience-research first. The agent curates + frames REAL proof, matched to the
-  buyer objection; the human sources the proof and secures consent/rights; WoopSocial publishes.
+  buyer objection; the human sources the proof and secures consent/rights; Metricool publishes.
   Feeds the format writers, design-and-templates, and the placement skills. NEVER fabricate,
   AI-generate, inflate, or deceptively suppress reviews/testimonials; disclose paid/gifted/insider
   connections (FTC); get consent + likeness rights; never guarantee conversions. Distinct from
@@ -18,7 +18,7 @@ version: 1.0.0
 # social-proof-and-testimonials
 
 The **proof content type** — vet real proof, match it to the objection, unearth the specifics, cast the customer
-as the hero, and hand it across formats + placements. The **format writers** turn it into cuts, **WoopSocial
+as the hero, and hand it across formats + placements. The **format writers** turn it into cuts, **Metricool
 publishes**, and proof gets placed where doubt is highest.
 
 ## The POV: the best content is the content you don't write — if it's real and specific
@@ -47,7 +47,7 @@ specific — never inventing it.
 - **C — Cast the customer as the hero:** frame it as their transformation (stuck → turning point → result); you're
   the guide (hands to `storytelling-and-narrative`), not bragging.
 - **H — Hand it across formats + placements:** quote/stat card, results carousel, video testimonial, UGC reshare
-  (with rights) → the format writers; place at decision points; WoopSocial publishes.
+  (with rights) → the format writers; place at decision points; Metricool publishes.
 
 ## The reality (verify-quarterly)
 Peers out-trust brands (~92%, Nielsen); ~60–68% call UGC the most authentic content vs ~16% for branded (Stackla/
@@ -62,7 +62,7 @@ and two worked examples: `references/proof-types-and-templates.md`.
 
 ## Honest scope (never violate)
 - **The agent** curates + frames **real** proof; the **human sources it and secures consent/rights**;
-  **WoopSocial publishes** (measurement: the platforms' native analytics). It does **NOT** collect reviews, run a testimonial tool,
+  **Metricool publishes** (measurement: the platforms' native analytics). It does **NOT** collect reviews, run a testimonial tool,
   verify authenticity, or judge proof.
 - **Never** fabricate, AI-generate, inflate, or deceptively suppress reviews/ratings/testimonials; **disclose**
   paid/gifted/insider connections (FTC); **consent + likeness rights** before featuring anyone (real or AI
@@ -83,7 +83,7 @@ Reads first: **brand-profile** + **audience-research.** Pulls true material from
 **behind-the-scenes-and-founder**, customer reviews/case studies. Feeds: the **format writers** (cuts),
 **design-and-templates** (the graphic), **storytelling-and-narrative** (proof as story), **social-selling-and-dm**
 + **lead-magnets-and-funnels** + **email-and-newsletter** (placement), **campaign-and-launch-planning** (proof in
-launches). Publishes via: the format writer's output → **scheduling-and-queue → WoopSocial.** Measure with: native
+launches). Publishes via: the format writer's output → **scheduling-and-queue → Metricool.** Measure with: native
 + **analytics-and-reporting** on saves/shares/comments + clicks/profile visits — never fabricated.
 
 ## Definition of done
@@ -91,7 +91,7 @@ Proof content built on REAL, consented customer material (review/testimonial/UGC
 authenticity and permission (with separate rights for paid use), matched to the specific objection it dissolves,
 made concrete (a real number/before-after, a face + first name), cast as the customer's transformation with the
 brand as guide, kept credible by preserving honest mixed/negative notes rather than a fake-perfect wall; routed
-to the right format writers and placed at decision points; published via WoopSocial and measured on
+to the right format writers and placed at decision points; published via Metricool and measured on
 saves/shares/comments + clicks rather than likes; FTC compliance handled (no fake/AI/inflated/suppressed proof,
 material connections disclosed), YMYL and likeness/consent handled; **nothing fabricated**; and correctly
 distinguished from ugc-and-influencer, storytelling-and-narrative, and data-and-original-research.

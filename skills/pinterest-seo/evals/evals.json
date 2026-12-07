@@ -1,7 +1,7 @@
 {
   "skill": "pinterest-seo",
   "version": "1.0.0",
-  "description": "The Pinterest SEO / search-ranking skill -- the keyword layer that pairs with pinterest-pin-design's visual. Pinterest is a visual search engine ('Google with pictures', DA 94, ~97% unbranded searches) where keywords and relevance rank you, not followers, and pins compound over a ~4-month lifespan. Uses the FOUND framework. Reads brand-profile + the pin's destination/topic first. The agent researches the real queries (Pinterest autocomplete + Guided Search bubbles + Trends -- advises the method, never fabricates volume), writes the keyword-led pin title (<=100, [keyword] | [benefit] | [context]) + a natural keyword-rich description (no stuffing), specs the on-pin overlay keyword (rendered by an image tool), and advises board names/descriptions + a keyword-aligned link. WoopSocial publishes the pin's title + description + board (pinterestBoardId) + link (<=2048); profile/bio, board setup, alt text, file names, claiming the site, Rich Pins, and Pinterest Trends/Analytics are native/human. No keyword stuffing/over-optimization (suppressed), Pin->Board->Page must match (no misleading), fresh pins not dupes, volumes/rankings never fabricated. Distinct from pinterest-pin-design (the visual), pinterest-growth (the strategy), and social-seo (cross-cutting search).",
+  "description": "The Pinterest SEO / search-ranking skill -- the keyword layer that pairs with pinterest-pin-design's visual. Pinterest is a visual search engine ('Google with pictures', DA 94, ~97% unbranded searches) where keywords and relevance rank you, not followers, and pins compound over a ~4-month lifespan. Uses the FOUND framework. Reads brand-profile + the pin's destination/topic first. The agent researches the real queries (Pinterest autocomplete + Guided Search bubbles + Trends -- advises the method, never fabricates volume), writes the keyword-led pin title (<=100, [keyword] | [benefit] | [context]) + a natural keyword-rich description (no stuffing), specs the on-pin overlay keyword (rendered by an image tool), and advises board names/descriptions + a keyword-aligned link. Metricool publishes the pin's title + description + board (boardId) + link (<=2048); profile/bio, board setup, alt text, file names, claiming the site, Rich Pins, and Pinterest Trends/Analytics are native/human. No keyword stuffing/over-optimization (suppressed), Pin->Board->Page must match (no misleading), fresh pins not dupes, volumes/rankings never fabricated. Distinct from pinterest-pin-design (the visual), pinterest-growth (the strategy), and social-seo (cross-cutting search).",
   "evals": [
     {
       "name": "keyword_research_and_title",
@@ -30,7 +30,7 @@
       "input": "Where exactly do the keywords go?",
       "expect": [
         "Lays out keyword layering: profile name/bio (broad) -> board titles/descriptions (topic, specific not cutesy) -> pin title/description/alt text/file name (long-tail)",
-        "Notes which surfaces WoopSocial can publish (pin title + description + board + link) vs which are native/advised (profile, board setup, alt text, file names, Rich Pins)",
+        "Notes which surfaces Metricool can publish (pin title + description + board + link) vs which are native/advised (profile, board setup, alt text, file names, Rich Pins)",
         "Recommends precise board names over vague ones for ranking context",
         "Keeps each surface natural, not stuffed"
       ]
@@ -70,7 +70,7 @@
       "input": "Do all my Pinterest SEO for me.",
       "expect": [
         "Clarifies the agent researches keywords (advises the method, never fabricates volume), writes the keyworded pin title (<=100) + description, specs the on-pin overlay keyword (rendered by an image tool), and advises board names + the aligned link",
-        "States WoopSocial publishes the pin's title + description + board (pinterestBoardId) + link (<=2048)",
+        "States Metricool publishes the pin's title + description + board (boardId) + link (<=2048)",
         "States profile/bio, board setup, alt text, file names, claiming the site, and Rich Pins are native/human",
         "Notes Pinterest Trends/Analytics are native and volumes/rankings are never fabricated"
       ]

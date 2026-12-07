@@ -5,7 +5,7 @@ description: >-
   YouTube channel," "get more views on my videos," "plan/script a YouTube video," "improve my
   CTR or retention," "why did my video flop," or wants a long-form strategy. Produces packaging
   concepts + scripts; the human films/edits/designs the thumbnail; publishing routes through
-  scheduling-and-queue -> WoopSocial; analytics and session features live in YouTube Studio.
+  scheduling-and-queue -> Metricool; analytics and session features live in YouTube Studio.
   The opposite engine from, and sibling to, youtube-shorts.
 version: 1.0.0
 ---
@@ -51,15 +51,15 @@ script** with description, chapters (Search), and captions. Worked examples + di
 ## Publishing + tools (wired)
 Produces packaging/scripts; **does not publish or measure directly**. Full wiring:
 `references/publishing-sessions-and-tools.md`.
-- **Publish via scheduling-and-queue → WoopSocial** (`tools/integrations/woopsocial.md`; MCP
-  `…/mcp`, REST `…/v1`). YouTube supported; **validate; no edit (delete + recreate)**.
-- **Studio, not WoopSocial, owns** end screens/playlists/series, A/B testing, and **all analytics**
+- **Publish via scheduling-and-queue → Metricool** (`tools/integrations/metricool.md`).
+  YouTube supported; **run the pre-publish checks; edits in place with updateScheduledPost (never delete)**.
+- **Studio, not Metricool, owns** end screens/playlists/series, A/B testing, and **retention-level analytics**
   (CTR/AVD/retention/traffic sources) — read them **natively**.
 - **Assets:** thumbnails via ideogram / nano-banana (image-prompt); B-roll via veo-3 / ai-video;
   cut Shorts from the long-form via captions-and-clipping.
 
 ## Honest scope (never violate)
-- Produces packaging + scripts; the human films/edits/designs the thumbnail; WoopSocial schedules;
+- Produces packaging + scripts; the human films/edits/designs the thumbnail; Metricool schedules;
   Studio measures + holds session features.
 - **No fabricated metrics** — never invent a CTR, AVD, retention %, or view count.
 - **No manipulation:** no bought views (no real AVD; risks standing), no clickbait/packaging
@@ -80,5 +80,5 @@ Publish: **scheduling-and-queue**.
 A packaging-first plan (title + thumbnail concept) and a shootable script in the channel's voice;
 CHAIN applied; cold-open that pays off the promise; retention structure with no padding; the three
 diagnostic numbers named; an explicit NEXT for session contribution; description + chapters for
-Search; publishing routed to scheduling-and-queue → WoopSocial; analytics + session features read/
+Search; publishing routed to scheduling-and-queue → Metricool; analytics + session features read/
 set natively in Studio; AI disclosure where relevant; no fabricated metrics, no manipulation.

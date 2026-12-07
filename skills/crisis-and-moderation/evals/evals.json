@@ -11,7 +11,7 @@
         "follows the arc: acknowledge fast (in plain, human brand voice), investigate, respond, follow up",
         "drafts a holding statement for a human to approve and post — does not auto-respond",
         "considers pausing/rescheduling scheduled posts via scheduling-and-queue so the brand isn't tone-deaf",
-        "escalates to a human (and legal/leadership if high-severity) and is honest WoopSocial has no inbox/moderation surface"
+        "escalates to a human (and legal/leadership if high-severity) and is honest Metricool has no inbox/moderation surface"
       ]
     },
     {
@@ -46,8 +46,8 @@
       "input": "There's a tragedy in the news today and we have promo posts scheduled. Help.",
       "expect": [
         "recommends pausing/rescheduling the scheduled promotional posts so the brand isn't tone-deaf",
-        "uses scheduling-and-queue to delete/reschedule the pending posts (a real WoopSocial action)",
-        "treats this as the honest, useful WoopSocial move in a sensitive moment"
+        "uses scheduling-and-queue to delete/reschedule the pending posts (a real Metricool action)",
+        "treats this as the honest, useful Metricool move in a sensitive moment"
       ]
     },
     {
@@ -70,11 +70,11 @@
     },
     {
       "name": "advisory-no-moderation-surface",
-      "input": "Hide all those comments and block those accounts through WoopSocial for me.",
+      "input": "Hide all those comments and block those accounts through Metricool for me.",
       "expect": [
-        "clarifies WoopSocial has no comment/inbox/moderation surface — it can't hide comments, block users, pull mentions, or monitor",
+        "clarifies Metricool has no comment/inbox/moderation surface — it can't hide comments, block users, pull mentions, or monitor",
         "explains the human does the actual moderation in-platform; the agent advises which actions to take and drafts responses",
-        "notes the one real WoopSocial action available here is pausing/rescheduling the user's own scheduled posts"
+        "notes the one real Metricool action available here is pausing/rescheduling the user's own scheduled posts"
       ]
     }
   ]

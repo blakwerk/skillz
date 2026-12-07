@@ -7,7 +7,7 @@
 - Primary keyword in **first ~40 chars**, total **~50–60** (max 100). Rank + click; clarity over clever.
 - e.g. "YouTube SEO for Beginners: Complete 2026 Guide" · "Beat Malenia Solo - Elden Ring Boss Guide".
 
-## Description template (= content.text)
+## Description template (= text)
 ```
 Line 1   the value/hook (what they'll learn/see)  <- above the fold
 Line 2-3 the primary keyword, naturally            <- above the fold
@@ -19,20 +19,20 @@ Links    3-7: playlist first, channel, website, resources; affiliate -> disclose
 ## Tag order
 `[exact primary keyword]` (first, weighted most) → 2–4 secondary keywords → niche tags. Relevant-only.
 
-## WoopSocial YouTube publish-config block (the exposed fields)
+## Metricool YouTube publish-config block (the exposed fields)
 ```
 platform: YOUTUBE
 title: required (the SEO title above)
-content.text: the description (above-the-fold + chapters + links)
+text: the description (above-the-fold + chapters + links)
 privacy: public | unlisted | private        # required
 category: accurate category for the niche    # optional
 tags: [exact primary keyword, secondary, niche]  # optional
 madeForKids: true | false                     # COPPA - set TRUTHFULLY
-media: the video file (raw-bytes upload; see tools/integrations/woopsocial.md)
+media: the video file (public URL; Metricool copies the file; see tools/integrations/metricool.md)
 ```
-**No thumbnail field** (native Studio). **No A/B title test** (native Studio). Then **validate**
-(`POST /posts/validate` → `YOUTUBE_PRIVACY/CATEGORY/TAGS`, TITLE, DESCRIPTION, MEDIA). **No update** →
-delete+recreate before publish; **edit metadata in Studio** after publish.
+**Thumbnail:** `videoThumbnailUrl` on verified channels, otherwise native Studio. **No A/B title test** (native Studio). Then run the **pre-publish checks**
+(the CHECK list in `platform-specs-and-validation`: title, privacy, category, madeForKids, video). Edits before publish =
+fix in place with updateScheduledPost (never delete); **edit metadata in Studio** after publish.
 
 ## Worked example 1 — long-form tutorial, own brand (blunt indie-founder voice)
 ```
@@ -50,5 +50,5 @@ madeForKids: TRUE (child-directed) -> comments/personalized ads disabled by YouT
 ```
 
 Both: keyword-led title (rank + click); above-the-fold description + chapters; first-tag = primary keyword;
-accurate category + privacy; madeForKids truthful; video file + thumbnail external/native; WoopSocial
+accurate category + privacy; madeForKids truthful; video file + thumbnail external/native; Metricool
 publishes the YouTube fields; metrics native (never fabricated).

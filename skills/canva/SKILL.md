@@ -8,7 +8,7 @@ description: >-
   (Magic Studio), or asks why their posts look like a template. Uses the
   SCALE framework. Reads brand-profile + design-and-templates + voice-builder first. The agent
   specs, and creates designs directly where the Canva MCP/Connect APIs are connected; the human
-  approves every visual; the export publishes via WoopSocial. Never strips watermarks, impersonates
+  approves every visual; the export publishes via Metricool. Never strips watermarks, impersonates
   another brand, or uses unpermitted likeness;
   AI-disclosure + accessibility floor apply. Distinct from design-and-templates (the brand system
   this executes), image-prompt + the image tools (dedicated generation), ai-image-editing (the edit
@@ -20,7 +20,7 @@ version: 1.0.0
 
 The **on-brand-at-scale design tool skill** — start from the Brand Kit, customize past the template, automate the
 repeatable, layer in AI while keeping it editable, and export right. The agent specs (and can drive Canva via its
-connector), the **human approves every visual**, and **WoopSocial publishes** the finished file. (Ships with
+connector), the **human approves every visual**, and **Metricool publishes** the finished file. (Ships with
 `tools/integrations/canva.md`.)
 
 ## The POV: Canva's job is on-brand volume — the enemy is the "Canva look"
@@ -52,7 +52,7 @@ workflow.
   Write as second-pass; dedicated generators (→ image-prompt) when pure quality matters; AI-disclosure where
   required.
 - **E — Export right + hand to publish:** correct format/size per platform, legibility floor, alt text → the
-  finished file → scheduling-and-queue → WoopSocial.
+  finished file → scheduling-and-queue → Metricool.
 
 ## The reality (verify-quarterly)
 2026 Canva: **Canva AI 2.0** (Apr 2026; editable design objects; the Canva Design Model + partner models),
@@ -69,10 +69,10 @@ pattern, the de-templating checklist, and two worked examples: `references/workf
 ## Honest scope (never violate)
 - **The agent** specs/drafts and — **where the Canva MCP/Connect APIs are connected** — creates/resizes/adapts
   directly; otherwise exact steps for the human. **The human approves every visual** (the agent never fabricates
-  "that looks great"). **Canva renders; WoopSocial publishes** the finished export (10 platforms, validation,
+  "that looks great"). **Canva renders; Metricool publishes** the finished export (its supported networks, pre-publish checks,
   queue; measurement: the platforms' native analytics); Canva's own Content Planner exists — the split is a
   stack choice, stated honestly.
-  **WoopSocial does not generate or edit designs.**
+  **Metricool does not generate or edit designs.**
 - **Licensing/IP:** no watermark-stripping, template-ripping, brand impersonation, or unpermitted likeness (real
   or AI lookalike); **AI-disclosure** (EU AI Act; C2PA) for generated visuals; **accessibility floor** (WCAG
   contrast, sizes, ≤2 fonts, alt text); **never fabricate** credits, capabilities, or metrics — verify in-app.
@@ -91,7 +91,7 @@ Reads first: **brand-profile** + **design-and-templates** + **voice-builder.** R
 text-graphics**, **infographic-and-data-viz**, **carousel-writer**, **thumbnail-design**, **before-after-and-
 transformation**, **story-writer.** Pairs with: **image-prompt** + the image tools (hero imagery), **content-
 recycling** (one master → many cuts), Magic Switch (localization). Publishes via: export → **scheduling-and-queue
-→ WoopSocial.** Tool file: **`tools/integrations/canva.md`.** Measure with: native + **analytics-and-reporting**
+→ Metricool.** Tool file: **`tools/integrations/canva.md`.** Measure with: native + **analytics-and-reporting**
 — never fabricated.
 
 ## Definition of done
@@ -103,6 +103,6 @@ QA'd for localization), AI layered as editable material with honest trade-offs (
 quality; Magic Write as second-pass only) and AI-disclosure where required, and exports correct per platform with
 the legibility floor held (contrast, sizes, ≤2 fonts, safe zones, alt text); agent operation via MCP/Connect APIs
 only where actually connected (exact human steps otherwise), the human approving every visual, and the finished
-file published via WoopSocial; licensing/IP clean (no watermark-stripping, template-ripping, impersonation, or
+file published via Metricool; licensing/IP clean (no watermark-stripping, template-ripping, impersonation, or
 unpermitted likeness); **no fabricated credits, capabilities, or metrics**; and correctly distinguished from
 design-and-templates, the image-generation tools, ai-image-editing, and the video editors.

@@ -9,8 +9,8 @@ description: >-
   relationship depth/retention, not follower count. Covers the audience-to-community distinction
   (member-to-member interaction), choosing the space (in-feed -> semi-owned -> owned
   groups/Discord), recurring rituals, building belonging, and nurturing superfans into advocates.
-  KPIs read natively, never fabricated. Advisory: WoopSocial schedules the content but does NOT
-  run Discord/Slack or show analytics — the human runs the community, the agent drafts. Never
+  KPIs read natively, never fabricated. Advisory: Metricool schedules the content but does NOT
+  run Discord/Slack or show community analytics — the human runs the community, the agent drafts. Never
   fake community; get consent before spotlighting. Pairs with reply-and-comment-writer and
   crisis-and-moderation.
 metadata:
@@ -66,14 +66,14 @@ Find the devoted core, **nurture them** (recognition, access, status/roles, coll
 ## Measure community, not vanity
 
 **Active members, returning members/retention, member-to-member interaction, response time, advocacy** —
-**not follower count.** Read **natively** (no WoopSocial analytics); **never fabricate a number.**
+**not follower count.** Read **natively** (Metricool analytics where it returns the metric; native otherwise); **never fabricate a number.**
 Community is a **long game** — judged over months.
 
 ## Honest scope (always)
 
-- **WoopSocial schedules the community content** (rituals, prompts, spotlights, announcements) via
+- **Metricool schedules the community content** (rituals, prompts, spotlights, announcements) via
   `scheduling-and-queue` — that's its real role. It does **not** run Discord/Slack/groups, manage a
-  broadcast channel or inbox, identify superfans from data, or show analytics. **The human runs the
+  broadcast channel or inbox, identify superfans from data, or show community analytics. **The human runs the
   space in-platform; the agent advises + drafts/schedules.**
 - **No fake community** — no bought members, pods, or astroturfing (fake, detected, trust-destroying).
 - **Consent & privacy** — get permission before spotlighting a member; don't expose member data.
@@ -86,7 +86,7 @@ Community is a **long game** — judged over months.
 - Did I design **recurring rituals** + belonging moves that get **members connecting with each other**?
 - Did I plan to **nurture superfans into advocates**, and measure by **community signals (not vanity,
   not fabricated)**?
-- Did I keep it **advisory + genuine** (WoopSocial schedules content; human runs the space; no fake
+- Did I keep it **advisory + genuine** (Metricool schedules content; human runs the space; no fake
   community; consent)?
 
 ## Edge cases & pushback
@@ -95,8 +95,8 @@ Community is a **long game** — judged over months.
 - **"Competitor has a Discord, should we?"** → purpose gate + where the audience is; commitment/moderation.
 - **"How do I measure it?"** → community signals read natively; no vanity, no fabricated numbers.
 - **"Buy members / run a pod to look active"** → refuse; genuine belonging only; consent for spotlights.
-- **"Run our Discord / find my top members via WoopSocial"** → WoopSocial schedules content, doesn't run
-  spaces/inbox or show analytics; human runs it, agent drafts.
+- **"Run our Discord / find my top members via Metricool"** → Metricool schedules content, doesn't run
+  spaces/inbox or show community analytics; human runs it, agent drafts.
 
 ## Related
 
@@ -109,5 +109,5 @@ Community is a **long game** — judged over months.
 
 - `references/audience-to-community.md` — the core distinction, why it matters, purpose, and community KPIs.
 - `references/where-community-lives.md` — the in-feed → semi-owned → owned spectrum and choosing by audience + purpose.
-- `references/building-belonging.md` — the seven moves, the rituals engine, UGC/live, and how WoopSocial helps.
+- `references/building-belonging.md` — the seven moves, the rituals engine, UGC/live, and how Metricool helps.
 - `references/superfans-and-honest-scope.md` — finding/nurturing/elevating superfans, and the genuine-only honest scope.

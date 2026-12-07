@@ -4,8 +4,8 @@
 **verify-quarterly** at each tool's site + terms before relying on any fact here.*
 
 ## What this covers
-The **music + SFX** tool landscape for social video. There's no single vendor — it's a category. **WoopSocial
-does not generate audio**; the tool makes/licenses it, the creator bakes it into the video, WoopSocial
+The **music + SFX** tool landscape for social video. There's no single vendor — it's a category. **Metricool
+does not generate audio**; the tool makes/licenses it, the creator bakes it into the video, Metricool
 publishes the finished video.
 
 ## The tools (verify-quarterly)
@@ -35,18 +35,18 @@ class actions pending. **Pre-settlement Suno/Udio output = legal limbo.**
   or platform **trending** music for a brand without a license — platforms **mute/strip** it (business
   commercial libraries are limited).
 
-## The WoopSocial flow (manual — audio is baked into the video)
+## The Metricool flow (manual — audio is baked into the video)
 ```
 1. agent briefs music + sound design + picks the safest licensed source (-> ai-music-and-sound mini-skill; paid tier)
 2. the TOOL generates/licenses the audio (ElevenLabs/Suno/Udio/Stable Audio or Epidemic/Artlist/Soundstripe)
 3. the CREATOR bakes the audio + SFX into the video file (+ AI-disclosure where required; license saved)
-4. the finished video enters the WoopSocial flow -> scheduling-and-queue -> WoopSocial PUBLISHES the video
-   (audio baked in). WoopSocial does NOT generate music, add native trending audio (not via API), clear
-   licenses, or run Content ID.
+4. the finished video enters the Metricool flow -> scheduling-and-queue -> Metricool PUBLISHES the video
+   (audio baked in). Metricool does NOT generate music, add TikTok trending audio, clear licenses,
+   or run Content ID. It can attach an Instagram library track only on Business accounts linked to a Page.
 ```
 
 ## Cross-links
 `ai-music-and-sound` (the brief-craft mini-skill) · `ai-voiceover` + `elevenlabs.md` (voice sibling) ·
 `captions-and-clipping` · `reels-script` / `tiktok-script` · `ai-video` (native video audio) ·
-`instagram-reels-publishing` / `tiktok-video-publishing` (native trending audio) · `woopsocial.md` (publish
+`instagram-reels-publishing` / `tiktok-video-publishing` (native trending audio) · `metricool.md` (publish
 bridge).

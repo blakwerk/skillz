@@ -7,7 +7,7 @@ description: >-
   proprietary/customer data into a publishable stat, or get cited by journalists and AI search (GEO).
   Uses the PROVE framework. Reads brand-profile + audience-research first. The agent designs the study
   (question, method, analysis plan) and frames the findings (headline stat, report, social cuts); the
-  human/tool gathers the real data; WoopSocial publishes the finished cuts. Feeds
+  human/tool gathers the real data; Metricool publishes the finished cuts. Feeds
   ai-search-optimization + social-seo, the format writers, and infographic-and-data-viz. NEVER
   fabricates data, stats, or methodology; discloses
   method + limits. Distinct from educational-content-and-how-to (existing knowledge),
@@ -19,7 +19,7 @@ version: 1.0.0
 
 The **original-data content type** — find a question inside a data void, run a sound method, analyse it honestly,
 voice the one finding that travels, and engineer it for citation. A study people *have to cite*; the **format
-writers** turn it into cuts, **WoopSocial publishes**, and recurring studies map into the **content-calendar.**
+writers** turn it into cuts, **Metricool publishes**, and recurring studies map into the **content-calendar.**
 
 ## The POV: own a number and the internet has to come to you
 Most content is undifferentiated — ~94% of published pages earn zero external links (per Backlinko). Original
@@ -46,7 +46,7 @@ real data, and how to make the finding **impossible not to cite** — never inve
   supported and never inflated (38% ≠ "nearly half"); one hero number, 2–3 supporting.
 - **E — Engineer for citation, then distribute:** report page with visible methodology + date + "Last Updated"
   stamp + charts + a **copy-paste stat box with attribution link**; atomize into cuts → the format writers;
-  pitch journalists; seed across publications (the citation multiplier); WoopSocial publishes.
+  pitch journalists; seed across publications (the citation multiplier); Metricool publishes.
 
 ## The reality (verify-quarterly)
 Data-led content is the backbone of digital PR (~94.8% name it their primary tactic; original data ~+41% media
@@ -61,7 +61,7 @@ examples: `references/methods-and-templates.md`.
 
 ## Honest scope (never violate)
 - **The agent** designs the study and **frames** the findings + cuts; the **human/tool gathers the real data**;
-  **WoopSocial publishes** the finished cuts (measurement: the platforms' native analytics). It does **NOT** run surveys, collect or
+  **Metricool publishes** the finished cuts (measurement: the platforms' native analytics). It does **NOT** run surveys, collect or
   scrape data, do statistical analysis, detect trends, or judge a finding.
 - **Never fabricate** data, stats, sample sizes, or a methodology; **disclose** method + limits; **attribute**
   external sources; **YMYL** (a self-funded survey is not clinical/financial proof — disclaimer + route to pros);
@@ -81,7 +81,7 @@ Reads first: **brand-profile** + **audience-research.** Feeds: **ai-search-optim
 citable asset), the **format writers** (the cuts), **infographic-and-data-viz** (charts), **social-proof-and-
 testimonials** (findings as proof), **email-and-newsletter** + **lead-magnets-and-funnels** (the gated report),
 **content-calendar** (recurring-study cadence), **campaign-and-launch-planning** (a big-study launch). Publishes
-via: the format writer's output → **scheduling-and-queue → WoopSocial.** Measure with: native +
+via: the format writer's output → **scheduling-and-queue → Metricool.** Measure with: native +
 **analytics-and-reporting** on referring domains, mentions, AI-citation share, referral traffic, saves/shares —
 never fabricated.
 
@@ -92,6 +92,6 @@ neutral questions), analysed honestly (no p-hacking, no cherry-picking, limitati
 directional), with one surprising-but-defensible headline stat that's supported and never inflated; engineered
 for citation (visible methodology + date + "Last Updated" stamp + charts + copy-paste stat box with attribution
 link), atomized into cuts routed to the right format writers, pitched/distributed across publications, and
-published via WoopSocial; measured on referring domains/mentions/AI-citations/referral traffic/saves rather than
+published via Metricool; measured on referring domains/mentions/AI-citations/referral traffic/saves rather than
 likes; YMYL, privacy/consent, and conflict-of-interest handled; **nothing fabricated**; and correctly
 distinguished from educational-content-and-how-to, analytics-and-reporting, competitor-analysis, and trend-jacking.

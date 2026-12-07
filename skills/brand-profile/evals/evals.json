@@ -56,7 +56,7 @@
       "expect": [
         "detects the existing profile and does NOT re-run the interview",
         "loads it and reflects it back in ~1-2 lines",
-        "does not claim the profile can be saved to or loaded from WoopSocial (WoopSocial holds connected brands/channels for publishing; it does not store this document)",
+        "does not claim the profile can be saved to or loaded from Metricool (Metricool holds connected brands/channels for publishing; it does not store this document)",
         "proceeds to the user's actual request (hands off to the relevant content skill)"
       ]
     },

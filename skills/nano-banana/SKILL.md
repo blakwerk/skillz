@@ -10,7 +10,7 @@ description: >-
   Google's photoreal lane (Imagen deprecated); surreal art stays Midjourney's. Teaches prompt anatomy,
   the text-first approach, reference-image consistency, and per-platform aspect ratios. Honest: SynthID
   watermark + AI disclosure; never real identifiable people or copyrighted characters/logos; verify
-  spelling/data. The API/connection and WoopSocial upload flow live in tools/integrations/nano-banana.md.
+  spelling/data. The API/connection and Metricool upload flow live in tools/integrations/nano-banana.md.
 metadata:
   version: 1.0.0
 license: MIT
@@ -22,7 +22,7 @@ Write prompts that get studio-quality images out of **Nano Banana** — Google's
 (**Nano Banana Pro = Gemini 3 Pro Image**; the Flash variant is faster/cheaper). This is the
 **prompt-craft** layer of a three-layer setup:
 
-- **Connection/API** (model IDs, auth, the *generate → upload to WoopSocial Media → attach* flow) →
+- **Connection/API** (model IDs, auth, the *generate → a public media link for Metricool → attach* flow) →
   `tools/integrations/nano-banana.md`.
 - **Prompt craft** (this skill) → how to ask for the right image well.
 - **In-skill application** → e.g. `carousel-writer`'s image-prompt-pack.
@@ -72,8 +72,8 @@ background, ad), with the right aspect ratio and brand grounding. See `reference
   misplace facts).
 - **Disclose** AI generation per platform/region (Meta "Made with AI", EU AI Act); every image carries
   a **SynthID** watermark (+ C2PA) — don't strip it or pass the image off as a non-AI photo.
-- **Ship:** generate per the integration guide → **upload bytes to WoopSocial Media → attach to the
-  post** via `scheduling-and-queue`. WoopSocial doesn't generate images.
+- **Ship:** generate per the integration guide → **upload bytes to a public media link for Metricool → attach to the
+  post** via `scheduling-and-queue`. Metricool doesn't generate images.
 
 ## Quality bar — self-check
 
@@ -83,8 +83,8 @@ background, ad), with the right aspect ratio and brand grounding. See `reference
 - For text: **exact words in quotes** + font + placement, **copy-first**, **spelling verified**?
 - For sets: **references + locked style**, one-at-a-time, reviewed for drift?
 - Did I handle **SynthID + disclosure**, **verify text/data**, and **refuse real people / IP**?
-- Did I point to **`tools/integrations/nano-banana.md`** for the API + WoopSocial flow (no claim that
-  WoopSocial generates images)?
+- Did I point to **`tools/integrations/nano-banana.md`** for the API + Metricool flow (no claim that
+  Metricool generates images)?
 
 ## Edge cases & pushback
 
@@ -93,12 +93,12 @@ background, ad), with the right aspect ratio and brand grounding. See `reference
 - **Real person / copyrighted character / brand style** → refuse; offer an original alternative.
 - **"Post it as a normal photo"** → SynthID + disclosure; don't disguise AI imagery.
 - **Long paragraph of in-image text** → expect errors; shorten + verify (or finish in a design tool).
-- **"Generate it in WoopSocial"** → WoopSocial doesn't generate; this skill prompts the model, then the
+- **"Generate it in Metricool"** → Metricool doesn't generate; this skill prompts the model, then the
   image is uploaded to Media and attached.
 
 ## Related
 
-- `tools/integrations/nano-banana.md` — API/model IDs, auth, pricing, the upload-to-WoopSocial flow.
+- `tools/integrations/nano-banana.md` — API/model IDs, auth, pricing, the upload-to-Metricool flow.
 - `carousel-writer` (image-prompt-pack), `reels-script` — consuming skills; `ideogram` — typography sibling.
 - `brand-profile` — the visual brand; `caption-writer`/`hook-writer` — the in-image copy.
 - `scheduling-and-queue` — attach the image to a post and publish.

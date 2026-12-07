@@ -7,7 +7,7 @@ description: >-
   myth-buster, build authority content, or earn saves. Uses the TEACH framework. Reads
   brand-profile + audience-research + content-pillars first. Feeds the format writers
   (carousel-writer, reels-script, tiktok-script, thread-writer, caption-writer), hook-writer, the
-  design/image tools, and lead-magnets/social-selling-and-dm; WoopSocial publishes +
+  design/image tools, and lead-magnets/social-selling-and-dm; Metricool publishes +
   schedules the series. Accuracy is non-negotiable: cite sources, stay within real expertise, YMYL
   care, never fabricate steps or stats; measure saves/sends, not likes. Distinct from
   carousel-writer (the format it pairs with), reels-script/tiktok-script/thread-writer (other
@@ -19,7 +19,7 @@ version: 1.0.0
 
 The **teach-to-grow content type** — pick a useful topic, teach **one thing completely + accurately**,
 structure it, and route it to the right format. The agent **teaches**; the **format writers build it**;
-**WoopSocial publishes + serializes.**
+**Metricool publishes + serializes.**
 
 ## The POV: teach one thing completely, accurately
 Teaching is the **highest-trust, highest-save authority builder** — **saves + sends are top-weighted 2026
@@ -61,14 +61,14 @@ tutorial video / thread / post — same lesson, route to the writer. CTAs: save 
 lead-magnets). Serialize + evergreen → repurpose; **measure saves/sends, not likes.** **Accuracy gate:** cite
 sources, stay within expertise, YMYL disclaimer + extra care, never fabricate: `references/educational-content-
 2026-reality.md`. The teaching structures, the format-spread table, the accuracy/YMYL checklist, the CTA
-library, the WoopSocial flow + worked examples: `references/structures-formats-and-accuracy.md`.
+library, the Metricool flow + worked examples: `references/structures-formats-and-accuracy.md`.
 
 ## Honest scope (never violate)
 - **The agent** picks the **topic**, structures the **lesson**, writes the **teaching copy + CTA**, and
   **ensures accuracy + sourcing + YMYL care** — then **routes** the build to the **format writers**, the cover
   to `hook-writer`, the visual to `design-and-templates`/the image tools, and lead-gen CTAs to
   `lead-magnets-and-funnels`.
-- **WoopSocial publishes + schedules the series.** It does **NOT** verify accuracy, generate the asset, or
+- **Metricool publishes + schedules the series.** It does **NOT** verify accuracy, generate the asset, or
   teach.
 - **Accuracy is non-negotiable** (wrong info destroys authority); **cite sources**; **stay within expertise**;
   **YMYL → not-professional-advice disclaimer + point to a pro**; **never fabricate steps/stats** or pad;
@@ -88,7 +88,7 @@ lesson → the carousel/video/thread/post), **hook-writer** (the cover), **conte
 **design-and-templates**/**image-prompt** (the visuals). Pairs with: **data-and-original-research** (teach with
 original data), **social-seo**/**ai-search-optimization** (how-to is highly indexable + citable in search/AI
 answers), **lead-magnets-and-funnels** (the comment-GUIDE CTA). Publishes via: the format writer's output →
-**scheduling-and-queue → WoopSocial**. Measure with: native + **analytics-and-reporting** on **saves/sends/
+**scheduling-and-queue → Metricool**. Measure with: native + **analytics-and-reporting** on **saves/sends/
 completion** (never fabricated). Accuracy stays with the human/expert.
 
 ## Definition of done
@@ -98,6 +98,6 @@ expertise, structured as hook/cover (is-this-for-me + a specific payoff) → con
 myth-bust / data) at 8–12 units where every unit earns its place; accurate and sourced, within genuine
 expertise, with a not-professional-advice disclaimer + a pointer to a qualified pro for any YMYL topic and
 nothing fabricated; carried to the right format via the format writer, the cover to hook-writer and visuals to
-the design tools; serialized into a series in the content-calendar and published via WoopSocial; measured on
+the design tools; serialized into a series in the content-calendar and published via Metricool; measured on
 saves/sends, not likes; correctly distinguished from carousel-writer, the other format writers, and
 storytelling-and-narrative.

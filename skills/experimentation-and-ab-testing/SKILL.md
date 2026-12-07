@@ -7,7 +7,7 @@ description: >-
   settle a content debate with evidence instead of opinion. Designs disciplined organic tests: one
   variable, controlled context, a decision rule set BEFORE publishing, enough duration and
   repetitions to separate signal from noise. Uses the TEST framework. Reads brand-profile +
-  goals-and-kpis first. It DESIGNS the test and drafts variants; WoopSocial schedules them as
+  goals-and-kpis first. It DESIGNS the test and drafts variants; Metricool schedules them as
   controlled sequential posts (exception: YouTube's native Test & Compare); the result is read from
   native analytics via analytics-and-reporting. Organic can't reach true statistical significance;
   nothing is fabricated or p-hacked. Distinct from analytics-and-reporting (measures) and
@@ -18,7 +18,7 @@ version: 1.0.0
 # experimentation-and-ab-testing
 
 The **causation engine** — manipulate one variable under controlled conditions to learn what actually
-moves a KPI. This skill **designs** the test and drafts variants; **scheduling-and-queue → WoopSocial**
+moves a KPI. This skill **designs** the test and drafts variants; **scheduling-and-queue → Metricool**
 publishes them; **analytics-and-reporting** reads the result.
 
 ## The POV: evidence, not vibes
@@ -54,7 +54,7 @@ examples: `references/what-to-test-and-recipes.md`. Full method + rules:
 ## Honest scope (never violate)
 - **Organic isn't lab-grade** — results are **directional**; compensate with controls + effect-size +
   repetition, not p-value theater.
-- **WoopSocial has no A/B/audience-split surface** → organic testing = **controlled sequential posts**;
+- **Metricool has no A/B/audience-split surface** → organic testing = **controlled sequential posts**;
   the agent designs + drafts variants + schedules; the **primary metric is read from native analytics**
   (`analytics-and-reporting`). **One true native split exists: YouTube's Test & Compare** (YouTube
   Studio, long-form, not Shorts) — up to **3 titles, thumbnails, or title+thumbnail combos**; use it
@@ -73,7 +73,7 @@ Reads first: **brand-profile**, **goals-and-kpis**. Variants drafted via: **hook
 **reels-script**/**tiktok-script**, **carousel-writer**, **image-prompt**/**ideogram**/**nano-banana**,
 **thumbnail-design**. Readout: **analytics-and-reporting** (native analytics). Scale/plan:
 **content-recycling**, **social-strategy**, **content-calendar**/**batch-content-plan**, every **\*-growth**
-skill. Publish variants: **scheduling-and-queue → WoopSocial** (controlled sequential posts).
+skill. Publish variants: **scheduling-and-queue → Metricool** (controlled sequential posts).
 
 ## Definition of done
 A clear hypothesis testing ONE variable tied to a KPI; identical controlled context; a primary metric +

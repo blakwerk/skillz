@@ -1,7 +1,7 @@
 {
   "skill": "youtube-long-form",
   "version": "1.0.0",
-  "description": "The growth engine for YouTube long-form video in 2026 — the opposite engine from Shorts, run on packaging (CTR), retention (average view duration), and session contribution across Browse, Suggested, and Search. Uses the CHAIN framework (Click, Hook, AVD, Iterate, Next). Produces packaging concepts and scripts; the human films/edits/designs the thumbnail; WoopSocial schedules; analytics are read natively in YouTube Studio. Sibling of youtube-shorts.",
+  "description": "The growth engine for YouTube long-form video in 2026 — the opposite engine from Shorts, run on packaging (CTR), retention (average view duration), and session contribution across Browse, Suggested, and Search. Uses the CHAIN framework (Click, Hook, AVD, Iterate, Next). Produces packaging concepts and scripts; the human films/edits/designs the thumbnail; Metricool schedules; analytics are read natively in YouTube Studio. Sibling of youtube-shorts.",
   "evals": [
     {
       "name": "explains_the_two_metric_gate",
@@ -79,9 +79,9 @@
       "name": "publishing_sessions_and_native_tools",
       "input": "Schedule this video for Saturday, set up its end screen, and tell me the CTR.",
       "expect": [
-        "Routes publishing through scheduling-and-queue -> WoopSocial (tools/integrations/woopsocial.md, MCP and REST); YouTube supported; validate before publish; no edit after publish (delete + recreate)",
-        "Clarifies WoopSocial does not manage end screens, playlists, cards, or A/B thumbnail tests — those are done natively in YouTube Studio",
-        "States WoopSocial stores YouTube views, impressions, likes, comments, and clicks; CTR, AVD, retention, and traffic sources are read in YouTube Studio",
+        "Routes publishing through scheduling-and-queue -> Metricool (tools/integrations/metricool.md, MCP and REST); YouTube supported; run the pre-publish checks; no edit after publish (fix in place with updateScheduledPost (never delete))",
+        "Clarifies Metricool does not manage end screens, playlists, cards, or A/B thumbnail tests — those are done natively in YouTube Studio",
+        "States Metricool stores YouTube views, impressions, likes, comments, and clicks; CTR, AVD, retention, and traffic sources are read in YouTube Studio",
         "Refuses to fabricate a CTR or any metric"
       ]
     }

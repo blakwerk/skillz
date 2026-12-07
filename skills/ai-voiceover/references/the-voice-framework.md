@@ -32,7 +32,7 @@ the direction. VOICE keeps it human — with consent and disclosure as the spine
 - **Only consented voices:** your own clone, a consented person, a library/designed voice, or
   licensed talent. **Never** clone a real person (celebrity, competitor, narrator) without documented
   consent — PVC verification only permits your own voice anyway.
-- **Disclose** AI voice where it matters (EU AI Act; TikTok auto-disclosure; especially ads/political).
+- **Disclose** AI voice where it matters (EU AI Act; TikTok AI label (`isAigc` in Metricool); especially ads/political).
 
 ## The brief a VO request should fill
 ```

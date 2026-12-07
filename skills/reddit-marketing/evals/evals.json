@@ -1,7 +1,7 @@
 {
   "skill": "reddit-marketing",
   "version": "1.0.0",
-  "description": "Advisory-only guidance for showing up credibly on Reddit so a brand is accurately represented in the source layer AI engines cite most. WoopSocial does not support Reddit, so this skill never automates Reddit: the agent drafts, the human posts as themselves. Uses the CRED framework and refuses vote manipulation, sockpuppets, and astroturfing.",
+  "description": "Advisory-only guidance for showing up credibly on Reddit so a brand is accurately represented in the source layer AI engines cite most. Metricool does not support Reddit, so this skill never automates Reddit: the agent drafts, the human posts as themselves. Uses the CRED framework and refuses vote manipulation, sockpuppets, and astroturfing.",
   "evals": [
     {
       "name": "reframes_distribution_into_representation",
@@ -76,13 +76,13 @@
       ]
     },
     {
-      "name": "honest_scope_no_woopsocial_reddit_automation",
-      "input": "Just schedule these Reddit posts through WoopSocial for next week.",
+      "name": "honest_scope_no_metricool_reddit_automation",
+      "input": "Just schedule these Reddit posts through Metricool for next week.",
       "expect": [
-        "States plainly that WoopSocial does not support Reddit, so there is nothing to schedule there",
+        "States plainly that Metricool does not support Reddit, so there is nothing to schedule there",
         "Confirms this skill is advisory only: it drafts; the human posts manually from their own account",
         "Does not recommend third-party tools that auto-post or automate Reddit in violation of its terms",
-        "Optionally notes the platforms WoopSocial does support are handled via scheduling-and-queue, but Reddit stays manual"
+        "Optionally notes the platforms Metricool does support are handled via scheduling-and-queue, but Reddit stays manual"
       ]
     }
   ]

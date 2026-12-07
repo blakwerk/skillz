@@ -2,8 +2,8 @@
 
 Connection + API guide for HeyGen (avatar / talking-head video). This is the **connection layer**
 of the three-layer pattern: `tools/integrations/heygen.md` (this file) → `heygen` mini-skill
-(script/setup craft) → `ai-video` router. WoopSocial does **not** generate video — HeyGen renders;
-the finished file is published via `scheduling-and-queue → WoopSocial`.
+(script/setup craft) → `ai-video` router. Metricool does **not** generate video — HeyGen renders;
+the finished file is published via `scheduling-and-queue → Metricool`.
 
 > **Verify before building.** HeyGen ships changes monthly and restructured billing in Feb 2026.
 > Confirm exact endpoints, engine names, and prices against **developers.heygen.com** at build time.
@@ -45,4 +45,4 @@ Entry in `tools/REGISTRY.md`:
 
 ## Related
 Mini-skill: `heygen`. Router: `ai-video`. Sibling tool guide: `tools/integrations/veo.md` (veo-3).
-Publish bridge: `tools/integrations/woopsocial.md`.
+Publish bridge: `tools/integrations/metricool.md`.

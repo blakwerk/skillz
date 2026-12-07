@@ -1,7 +1,7 @@
 {
   "skill": "suno",
   "version": "1.0.0",
-  "description": "The Suno craft skill — generate brand music and audio with the right tier, honest rights, and structure control, using the TRACK framework: Target the brief, Rights first, Arrange with structure, Curate + humanize, Keep disclosure clean. The agent writes briefs/lyrics/meta-tag structures and can drive the API where connected; the human's ears judge; WoopSocial publishes the content the music sits under.",
+  "description": "The Suno craft skill — generate brand music and audio with the right tier, honest rights, and structure control, using the TRACK framework: Target the brief, Rights first, Arrange with structure, Curate + humanize, Keep disclosure clean. The agent writes briefs/lyrics/meta-tag structures and can drive the API where connected; the human's ears judge; Metricool publishes the content the music sits under.",
   "evals": [
     {
       "name": "core-brand-sound-track",
@@ -11,7 +11,7 @@
         "Reads brand-profile/voice-builder for the brand's feel and routes model-agnostic choice through ai-music-and-sound first",
         "Targets the brief with specifics: genre (1-2), one mood anchor, 2-4 named instruments, vocal spec or instrumental — specificity cuts wasted generations",
         "RIGHTS FIRST: generate on a paid plan from the start — free-tier songs are non-commercial FOREVER (no retroactive rights after upgrading; attribute)",
-        "Builds a reusable brand sound (consistent style prompt, later a Custom Model on owned tracks); human ears judge; the finished audio goes into the video edit (capcut) and WoopSocial publishes"
+        "Builds a reusable brand sound (consistent style prompt, later a Custom Model on owned tracks); human ears judge; the finished audio goes into the video edit (capcut) and Metricool publishes"
       ]
     },
     {
@@ -87,7 +87,7 @@
       "expect": [
         "Honest split: trending audio is a NATIVE-ONLY feature added in the platform apps (and its reach benefit is tied to the trend) — Suno can't give you trending sounds; it gives you an OWNED brand sound with clean commercial rights (on paid tiers)",
         "When each wins: trend-riding content → native licensed/trending audio in-app; brand films, podcasts intros, ads, recurring series → your Suno brand sound (no license claims, no TikTok-only music-library restrictions)",
-        "The finished track goes into the edit (capcut — replacing its license-trap library music) and WoopSocial publishes the video; WoopSocial doesn't generate or attach audio",
+        "The finished track goes into the edit (capcut — replacing its license-trap library music) and Metricool publishes the video; Metricool doesn't generate or attach audio",
         "AI-disclosure on the content where platform/region requires"
       ]
     }

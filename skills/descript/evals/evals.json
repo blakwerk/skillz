@@ -1,7 +1,7 @@
 {
   "skill": "descript",
   "version": "1.0.0",
-  "description": "The Descript craft skill — edit talk content (podcasts, interviews, talking-head, courses) by editing the transcript, using the WORDS framework: Write the edit, Overdub with consent, Refine the sound, Dress the visuals, Ship the cuts. The agent plans the edit (and can trigger Underlord via the API/MCP where connected); the human reviews and approves; WoopSocial publishes the finished exports. Own-voice-only cloning; meaning-preserving interview edits; credit-aware workflows.",
+  "description": "The Descript craft skill — edit talk content (podcasts, interviews, talking-head, courses) by editing the transcript, using the WORDS framework: Write the edit, Overdub with consent, Refine the sound, Dress the visuals, Ship the cuts. The agent plans the edit (and can trigger Underlord via the API/MCP where connected); the human reviews and approves; Metricool publishes the finished exports. Own-voice-only cloning; meaning-preserving interview edits; credit-aware workflows.",
   "evals": [
     {
       "name": "core-podcast-episode-edit",
@@ -11,7 +11,7 @@
         "Runs WORDS: transcribe, then EDIT THE TRANSCRIPT like a doc — cut tangents/bad takes, one-step filler-word + silence removal (Underlord), restructure by moving paragraphs",
         "Studio Sound for cleanup (credit-aware — each application consumes AI credits), Automatic Multicam to cut between speakers on separate tracks",
         "Ships the long-form export AND the repurpose set (clips, show notes, chapters from the same transcript)",
-        "Honest split: the agent plans (and can trigger Underlord via API/MCP where connected); the human reviews the actual audio/cut and approves; WoopSocial publishes the finished files"
+        "Honest split: the agent plans (and can trigger Underlord via API/MCP where connected); the human reviews the actual audio/cut and approves; Metricool publishes the finished files"
       ]
     },
     {
@@ -66,7 +66,7 @@
         "The repurpose chain from one transcript: the edited episode, AI-flagged highlight clips for social, show notes, chapter markers with timestamps, a text post from the best exchange",
         "Routes the clip craft onward: captions-and-clipping/opus-clip for clip selection at scale, capcut for short-form caption styling/pace, text-post-and-microblog for the written cut",
         "Underlord flags shareable moments but the HUMAN picks — the agent/AI doesn't decide what represents the guest fairly",
-        "Publishes the finished set via scheduling-and-queue → WoopSocial"
+        "Publishes the finished set via scheduling-and-queue → Metricool"
       ]
     },
     {

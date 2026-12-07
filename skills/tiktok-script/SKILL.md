@@ -78,12 +78,12 @@ three). Use keyword + niche hashtags, not generic high-volume ones. Hand the cap
 Default to **native filming** for faces/voices (it out-trusts AI on TikTok). For **faceless niches,
 b-roll, or unfilmable concepts**, use the bundled Veo prompt pack
 (`references/veo-prompt-pack.md`; API layer in `tools/integrations/veo.md`) — generated
-"native/handheld," not glossy. **AI-disclosure** is auto on TikTok via WoopSocial.
+"native/handheld," not glossy. **AI-disclosure** is auto on TikTok via Metricool.
 
 ## Step 8 — Hand off
 
 - **Caption →** `caption-writer`.
-- **Schedule →** `scheduling-and-queue` (upload the video to WoopSocial Media, then schedule).
+- **Schedule →** `scheduling-and-queue` (upload the video to a public media link for Metricool, then schedule).
 
 ## Quality bar — self-check
 

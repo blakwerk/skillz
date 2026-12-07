@@ -7,7 +7,7 @@ description: >-
   tiny share of feed reach, so the page is a credibility hub + paid launchpad (Ads + Thought Leader
   Ads), NOT the reach engine -- the growth lever is employee advocacy (people, not logos). Uses the
   HUMAN framework. Reads brand-profile + goals-and-kpis first. The agent strategizes, designs the
-  advocacy program, and drafts page posts + advocacy content; WoopSocial publishes the page's own posts
+  advocacy program, and drafts page posts + advocacy content; Metricool publishes the page's own posts
   on a schedule; employees post from their OWN profiles (routes to linkedin-growth); first-hour
   engagement, Ads, and analytics stay human/native. No bait, pods, or bought followers; never fabricates
   metrics. Distinct from linkedin-growth (personal profile) and linkedin-post-writer (the post craft).
@@ -18,7 +18,7 @@ version: 1.0.0
 
 The **company-page (LINKEDIN_PAGES) strategy** — treat the page as a **credibility hub + paid launchpad** and
 build the real organic engine, **employee advocacy.** The agent **strategizes + designs the advocacy program
-+ drafts page posts + drafts shareable content**; **WoopSocial publishes the page's own posts**; **employees
++ drafts page posts + drafts shareable content**; **Metricool publishes the page's own posts**; **employees
 post from their own profiles, and the first-hour engagement, paid, and native features are human/native.**
 
 ## The POV: a credibility hub + paid launchpad, not the reach engine
@@ -27,7 +27,7 @@ profiles ~65%) and **page organic reach fell 60–66% since 2024.** So the page'
 the official record, recruitment, and the paid launchpad** (LinkedIn Ads + **Thought Leader Ads** run
 exclusively from it) — **not** organic reach. **People connect with people, not logos:** the algorithm trusts
 individuals over brands, so the organic growth engine is **employee advocacy** (employees have ~10× the
-connections; ~3% who share drive ~30% of engagement; employee leads convert ~7×). WoopSocial publishes the
+connections; ~3% who share drive ~30% of engagement; employee leads convert ~7×). Metricool publishes the
 page's **own** posts; the **advocacy runs through employees' personal profiles.**
 
 ## Read these first
@@ -64,9 +64,9 @@ advocacy program blueprint, page content-type table, content-assignment matrix +
 ## Honest scope (never violate)
 - **The agent** strategizes the page, **designs the advocacy program**, **drafts page posts**, and **drafts
   shareable advocacy content + commentary.**
-- **WoopSocial publishes** the **company page's OWN posts** (`LINKEDIN_PAGES`: text + media + optional `link`;
+- **Metricool publishes** the **company page's OWN posts** (`LINKEDIN_PAGES`: text + media + optional `link`;
   **no native document/carousel/poll field**) on a **schedule**.
-- **WoopSocial does NOT:** post from **employees' personal profiles** (the growth engine — **human**, →
+- **Metricool does NOT:** post from **employees' personal profiles** (the growth engine — **human**, →
   `linkedin-growth`), do the **first-hour engagement** (human), run **Ads / Thought Leader Ads** (native
   paid), build **native document/carousel** posts (native), or run **Notify Employees / Showcase / Events /
   Newsletters / Page analytics** (native).
@@ -86,7 +86,7 @@ Reads first: **brand-profile**, **goals-and-kpis**. Routes craft to: **linkedin-
 profile advocacy — the engine), **caption-writer** (lines). Pairs with: **social-selling-and-dm** (pipeline),
 **lead-magnets-and-funnels**/**email-and-newsletter** (the gated assets the page links to via comments),
 **campaign-and-launch-planning** (launches), **analytics-and-reporting** (page + advocacy UTM readout).
-Publishes via: **scheduling-and-queue → WoopSocial** (the page's own posts) + **platform-specs-and-validation**.
+Publishes via: **scheduling-and-queue → Metricool** (the page's own posts) + **platform-specs-and-validation**.
 Employee posting, the first-hour engagement, paid, and native features stay human/native.
 
 ## Definition of done
@@ -96,6 +96,6 @@ kit, personalized-not-identical commentary, Notify Employees, a pilot, first-hou
 employees' personal-profile craft routed to linkedin-growth; page-appropriate content (carousel/document,
 short video, custom images — never text-only; links in comments; questions/frameworks) routed to
 linkedin-post-writer and the image tools; a weekly+ cadence and metrics defined (followers, reach, engagement,
-advocacy UTM conversions); the page's own posts published via WoopSocial while employee posting, first-hour
+advocacy UTM conversions); the page's own posts published via Metricool while employee posting, first-hour
 engagement, paid, and native features stay human/native; no bait/pods/forced-identical/bought followers,
 nothing fabricated; correctly distinguished from linkedin-growth and linkedin-post-writer.

@@ -7,7 +7,7 @@ description: >-
   avatar/digital twin, localize one video into many languages, build training/L&D video at scale,
   or asks whether an avatar should replace them on camera. Uses the HUMAN framework. Reads the
   content skill + brand-profile + voice-builder first. The agent scripts and plans (API where
-  connected); the HUMAN approves every video; WoopSocial publishes. Spines: the fit test (avatars
+  connected); the HUMAN approves every video; Metricool publishes. Spines: the fit test (avatars
   win at scale/localization/training, lose to a real face for trust-led content); consent-first
   likeness; the script is most of avatar quality — lock copy before generating. Never impersonate,
   fake endorsements, or skip AI-disclosure. Distinct from heygen, talking-head-and-piece-to-camera,
@@ -19,7 +19,7 @@ version: 1.0.0
 
 The **avatar-video tool skill** — have a reason for an avatar, use consented likeness only, make the script
 spoken-word, assemble + localize, note the disclosure. The agent scripts and plans; the **human approves every
-video**; **WoopSocial publishes**. (Ships with `tools/integrations/synthesia.md`.)
+video**; **Metricool publishes**. (Ships with `tools/integrations/synthesia.md`.)
 
 ## The POV: the presenter is synthetic — the standards stay human
 Synthesia is the enterprise avatar category leader: one locked script becomes a consistent presenter in 140+
@@ -51,7 +51,7 @@ synthetic-media obligations make undisclosed avatars a channel-level risk.
   lane — OpenAI ends the Sora API Sept 24 2026, so the Sora 2 lane is dying);
   1-click translation/dubbing → **native-speaker QA per language**; one master, tracked variants.
 - **N — Note the disclosure + publish:** platform AI labels + EU AI Act + C2PA; human approves; export →
-  capcut if needed → scheduling-and-queue → WoopSocial.
+  capcut if needed → scheduling-and-queue → Metricool.
 
 ## The reality (verify-quarterly)
 Synthesia 3.0 (Oct 2025): **Express-2** engine (full-body, gestures, micro-expressions, 1080p/30fps, no length
@@ -71,7 +71,7 @@ and worked examples: `references/fit-and-templates.md`.
 ## Honest scope (never violate)
 - **The agent** runs the fit test, writes locked spoken-word scripts, plans scenes/localization/QA, and drives
   the API **where connected** (exact human steps otherwise; no unreviewed auto-publish); the **human approves
-  every video** (no fabricated "that looks natural"; native-speaker QA per language); **WoopSocial publishes**
+  every video** (no fabricated "that looks natural"; native-speaker QA per language); **Metricool publishes**
   the exports — it does **not** generate avatars; LMS/SCORM distribution is the human's.
 - **Consent spine:** no avatar of anyone without verified consent; no celebrities/competitors; no fake
   endorsements. **Disclosure always** (platform labels; EU AI Act; C2PA). **YMYL:** avatar delivery doesn't
@@ -88,7 +88,7 @@ presenter (the AI Playground embeds two of them for B-roll) · **ai-voiceover / 
 ## Where this connects
 Reads first: the **content skill** + **brand-profile** + **voice-builder** + **design-and-templates.** Feeds:
 **capcut**, the **platform publishing skills**, **email-and-newsletter** (embedded explainers),
-**lead-magnets-and-funnels** (course video). Publishes via: export → **scheduling-and-queue → WoopSocial**
+**lead-magnets-and-funnels** (course video). Publishes via: export → **scheduling-and-queue → Metricool**
 (social); the LMS (training — human). Tool file: **`tools/integrations/synthesia.md`.** Measure with: native +
 **analytics-and-reporting** on completion/watch-through — never fabricated.
 
@@ -99,7 +99,7 @@ only (stock actors or the owner's live-consent personal avatar; no impersonation
 as locked spoken-word (short sentences, SSML, read aloud, signed off before a single render — no re-render
 burn), assembled on the brand kit with honest B-roll and localized through the chain (master → 1-click
 translation/dubbing → native-speaker QA per language → tracked variants), and published disclosed (platform AI
-labels; EU AI Act; C2PA) via WoopSocial after human approval, with plan math done honestly (minute caps, no
+labels; EU AI Act; C2PA) via Metricool after human approval, with plan math done honestly (minute caps, no
 rollover, Enterprise gates, $1,000/yr custom avatars, moderation-review buffer for regulated topics); **no
 undisclosed synthetic presenters, no unconsented likeness, no fabricated tiers/capabilities**; and correctly
 distinguished from heygen, talking-head-and-piece-to-camera, ai-video/luma, ai-voiceover, and descript.

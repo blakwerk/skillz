@@ -11,7 +11,7 @@
         "diagnoses which stage of the growth loop is stuck (reach / follow-conversion / retention / sends)",
         "centers Reels as the primary non-follower reach engine and watch time + sends as the key signals",
         "routes the fixes to the right skills (reels-script, profile-optimization, content-calendar, etc.) instead of generic tips",
-        "ties cadence to sustainable capacity and judges progress via native Insights, not WoopSocial analytics"
+        "ties cadence to sustainable capacity and judges progress via native Insights, or Metricool analytics where it returns the metric"
       ]
     },
     {
@@ -73,7 +73,7 @@
       "input": "How often should I post and how do I know it's working?",
       "expect": [
         "recommends a sustainable cadence matched to capacity (consistency over volume) and routes to content-calendar",
-        "does not claim WoopSocial provides analytics",
+        "does not claim metrics Metricool doesn't return",
         "points to native Instagram Insights (sends-per-reach, saves, watch time, profile visits, follower vs non-follower reach) or qualitative review"
       ]
     }

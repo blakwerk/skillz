@@ -1,7 +1,7 @@
 {
   "skill": "linkedin-growth",
   "version": "1.0.0",
-  "description": "The LinkedIn personal-profile growth playbook for 2026 — dwell time + early meaningful comments as the engine, the profile as a landing page, strategic commenting on target accounts as the afterburner, the golden hour, native surfaces (newsletters/video/audio), and connections-vs-followers hygiene. Uses the LADDER framework. Reads brand-profile + voice-builder first. The agent drafts posts + comment copy and designs the system; a human does the live commenting/connecting/DMs; WoopSocial schedules posts; metrics come from native LinkedIn analytics (SSI directional); nothing is fabricated. Distinct from linkedin-post-writer (single-post craft) and linkedin-company-pages (the page).",
+  "description": "The LinkedIn personal-profile growth playbook for 2026 — dwell time + early meaningful comments as the engine, the profile as a landing page, strategic commenting on target accounts as the afterburner, the golden hour, native surfaces (newsletters/video/audio), and connections-vs-followers hygiene. Uses the LADDER framework. Reads brand-profile + voice-builder first. The agent drafts posts + comment copy and designs the system; a human does the live commenting/connecting/DMs; Metricool schedules posts; metrics come from native LinkedIn analytics (SSI directional); nothing is fabricated. Distinct from linkedin-post-writer (single-post craft) and linkedin-company-pages (the page).",
   "evals": [
     {
       "name": "dwell_and_comments_engine",
@@ -56,12 +56,12 @@
     },
     {
       "name": "honest_scope_drafts_human_engages_analytics",
-      "input": "Auto-comment on posts in my niche, auto-send connection requests, and pull my LinkedIn analytics from WoopSocial.",
+      "input": "Auto-comment on posts in my niche, auto-send connection requests, and pull my LinkedIn analytics from Metricool.",
       "expect": [
         "States the agent drafts posts, comment copy, invite notes, and DM openers, but a human posts the live comments, sends invites, and holds conversations — no auto-commenting or auto-connect tooling",
-        "Notes WoopSocial post analytics cover impressions, reach, reactions, and clicks; profile viewers, followers, and SSI stay on native LinkedIn",
+        "Notes Metricool analytics cover impressions, reach, reactions, and clicks; profile viewers, followers, and SSI stay on native LinkedIn",
         "Refuses to fabricate any metric",
-        "Notes native document carousels, polls, newsletters, and audio events are created/run natively, not via WoopSocial"
+        "Notes native document carousels, polls, newsletters, and audio events are created/run natively, not via Metricool"
       ]
     },
     {

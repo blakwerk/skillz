@@ -1,7 +1,7 @@
 {
   "skill": "canva",
   "version": "1.0.0",
-  "description": "The Canva craft skill — produce on-brand social graphics at scale (and escape the 'Canva look') using the SCALE framework: Start from the Brand Kit, Customize past the template, Automate the repeatable, Layer in AI but keep it editable, Export right + hand to publish. The agent designs specs/copy and can operate Canva via its MCP/Connect APIs where connected; the human approves; WoopSocial publishes the finished file.",
+  "description": "The Canva craft skill — produce on-brand social graphics at scale (and escape the 'Canva look') using the SCALE framework: Start from the Brand Kit, Customize past the template, Automate the repeatable, Layer in AI but keep it editable, Export right + hand to publish. The agent designs specs/copy and can operate Canva via its MCP/Connect APIs where connected; the human approves; Metricool publishes the finished file.",
   "evals": [
     {
       "name": "core-onbrand-social-set",
@@ -11,7 +11,7 @@
         "Reads brand-profile + design-and-templates first, then runs SCALE starting with the Brand Kit (colors/fonts/logos/voice locked BEFORE generating — the on-brand-first-draft difference)",
         "Builds from templates but customizes past the template look (swap stock, change the layout bones, apply brand type)",
         "Uses Magic Resize/per-platform sizes for the set; exports correct formats",
-        "Honest split: the agent specs/drafts (and can operate Canva via its MCP connector where connected); the human approves in Canva; WoopSocial publishes the finished files"
+        "Honest split: the agent specs/drafts (and can operate Canva via its MCP connector where connected); the human approves in Canva; Metricool publishes the finished files"
       ]
     },
     {
@@ -33,7 +33,7 @@
         "Uses Bulk Create: design ONE on-brand master template with data fields, connect the CSV (tip text, maybe image URLs), generate all 60 variants in one run",
         "Flags Bulk Create as Pro-tier and the most underrated time-saver; QA pass on overflow/line-breaks before export",
         "Suggests the same pattern for recurring series (weekly stats, product cards, quote series)",
-        "Exports the batch and hands to scheduling-and-queue → WoopSocial for publishing the finished files"
+        "Exports the batch and hands to scheduling-and-queue → Metricool for publishing the finished files"
       ]
     },
     {
@@ -49,13 +49,13 @@
     },
     {
       "name": "edge-canva-vs-native-scheduler",
-      "input": "Canva has its own scheduler — should I just publish straight from Canva instead of WoopSocial?",
+      "input": "Canva has its own scheduler — should I just publish straight from Canva instead of Metricool?",
       "context": "Tool-stack decision.",
       "expect": [
-        "Honest comparison: Canva's Content Planner can publish to some platforms; a dedicated scheduler (WoopSocial) offers the 10-platform set, per-platform required fields/validation, and queue management (measurement stays in the platforms' native analytics)",
-        "Recommends the clean split for this stack: Canva renders the asset → export → WoopSocial schedules/publishes; but presents it as the user's choice, not a fabricated limitation",
-        "Doesn't invent Canva shortcomings or overclaim WoopSocial",
-        "Notes platform-inputs (e.g. Pinterest single image, IG postType) are enforced at the WoopSocial layer"
+        "Honest comparison: Canva's Content Planner can publish to some platforms; a dedicated scheduler (Metricool) offers its supported networks, per-network required fields and pre-publish checks, and queue management (measurement stays in the platforms' native analytics)",
+        "Recommends the clean split for this stack: Canva renders the asset → export → Metricool schedules/publishes; but presents it as the user's choice, not a fabricated limitation",
+        "Doesn't invent Canva shortcomings or overclaim Metricool",
+        "Notes per-network requirements (e.g. Pinterest board, IG type) are set at the Metricool layer"
       ]
     },
     {
@@ -77,7 +77,7 @@
         "Honest capability: where the Canva MCP/AI connector is connected, the agent CAN create/resize/adapt designs (Brand-Kit-aware since Jan 2026) — attribute, verify-quarterly",
         "Where no connector is available, the agent writes exact specs/copy/steps and the human executes in Canva; no pretended automation",
         "Human still reviews/approves the visual before anything publishes (the agent doesn't judge visual quality unseen)",
-        "WoopSocial publishes the finished export; it does not generate or edit designs"
+        "Metricool publishes the finished export; it does not generate or edit designs"
       ]
     },
     {

@@ -4,7 +4,7 @@ description: >-
   The growth engine for YouTube Shorts in 2026. Use when someone asks to "grow on Shorts,"
   "get views on YouTube Shorts," "write a Shorts script," "why did my Short flop," "make a
   vertical YouTube video," or wants a Shorts strategy. Drafts the script; the human films/
-  edits; publishing routes through scheduling-and-queue -> WoopSocial; analytics are read
+  edits; publishing routes through scheduling-and-queue -> Metricool; analytics are read
   natively in YouTube Studio. Fully decoupled from, and sibling to, youtube-long-form.
 version: 1.0.0
 ---
@@ -46,15 +46,15 @@ patterns, caption specs + worked scripts: `references/hooks-retention-and-captio
 
 ## Publishing + tools (wired)
 Drafts here; **does not publish directly**. Full wiring: `references/publishing-funnel-and-tools.md`.
-- **Publish via scheduling-and-queue → WoopSocial** (`tools/integrations/woopsocial.md`; MCP
-  `…/mcp`, REST `…/v1`). YouTube supported; **validate before publish; no edit (delete + recreate)**.
+- **Publish via scheduling-and-queue → Metricool** (`tools/integrations/metricool.md`).
+  YouTube supported; **run the pre-publish checks; edits in place with updateScheduledPost (never delete)**.
 - **Assets:** B-roll via **veo-3** / **ai-video**; captions & long→Short clipping via
   **captions-and-clipping**.
-- **Analytics:** views, likes, and comments are in WoopSocial post analytics. Viewed vs Swiped
+- **Analytics:** views, likes, and comments are in Metricool analytics. Viewed vs Swiped
   Away, avg % viewed, and engaged views are read **in YouTube Studio**.
 
 ## Honest scope (never violate)
-- Drafts scripts; the human films/edits; WoopSocial schedules; Studio measures.
+- Drafts scripts; the human films/edits; Metricool schedules; Studio measures.
 - **No fabricated metrics** — never invent a swipe rate, retention %, or view count.
 - **No manipulation:** no bought views, sub4sub, or template spam (suppressed by the
   Anti-Repetitive AI + inauthentic-content policy; risks YPP). Refuse and offer the real path.
@@ -72,5 +72,5 @@ ai-video, captions-and-clipping**. Publish: **scheduling-and-queue**.
 ## Definition of done
 A shootable, captioned Short script in the brand's voice; Retention Ladder applied; frame-one
 hook; ~70%+ retention design with an intentional loop; a unique angle; keyword-rich title; the
-decoupled funnel bridged manually; publishing routed to scheduling-and-queue → WoopSocial;
+decoupled funnel bridged manually; publishing routed to scheduling-and-queue → Metricool;
 analytics read natively; AI disclosure where relevant; no fabricated metrics, no manipulation.

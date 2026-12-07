@@ -6,8 +6,8 @@ description: >-
   freebie/opt-in," "make a quiz/calculator/template to grow my list," or turn social traffic into
   qualified leads and customers. Designs the magnet the capture paths deliver PLUS the whole
   social->capture->nurture funnel, using the MAGNET framework. Reads brand-profile + goals-and-kpis
-  first. WoopSocial has no landing/form/email/quiz builder: the agent designs the magnet + funnel
-  and drafts the nurture and promo posts; WoopSocial publishes the promo posts;
+  first. Metricool has no landing/form/email/quiz builder: the agent designs the magnet + funnel
+  and drafts the nurture and promo posts; Metricool publishes the promo posts;
   capture/delivery/nurture run in external tools; metrics from those + GA4, never fabricated; no
   dark patterns. Distinct from link-in-bio-and-traffic / social-selling-and-dm (the capture paths)
   and email-and-newsletter (the owned channel).
@@ -18,7 +18,7 @@ version: 1.0.0
 
 The **offer-design layer** of the monetization cluster — design the magnet the capture paths deliver and
 the whole **social→capture→nurture** funnel that ties the cluster together. The agent designs + drafts;
-**WoopSocial has no landing/form/email/quiz builder** — it publishes the **promo posts**; capture/delivery/
+**Metricool has no landing/form/email/quiz builder** — it publishes the **promo posts**; capture/delivery/
 nurture run in **external tools**.
 
 ## The POV: a faster, more personal win — and the whole funnel
@@ -53,9 +53,9 @@ lead-magnet economics + tools: `references/lead-magnets-2026-reality.md`. Stage-
 architecture, nurture template + worked examples: `references/magnet-menu-and-recipes.md`.
 
 ## Honest scope (never violate)
-- **WoopSocial has no landing/form/quiz/email-automation builder** — those run in **external tools**
+- **Metricool has no landing/form/quiz/email-automation builder** — those run in **external tools**
   (builders + an ESP), human-set-up. The agent **designs the magnet + funnel** and **drafts** the nurture,
-  landing copy, and promo posts; **WoopSocial publishes the promo/trigger posts.**
+  landing copy, and promo posts; **Metricool publishes the promo/trigger posts.**
 - **Metrics from the external tools + GA4** — **never fabricate** numbers or social proof.
 - **Real value, no dark patterns** — no bait-and-switch, **no fake/resetting urgency**, **visible
   unsubscribe**, **clear consent** (**GDPR/CAN-SPAM/FTC**); value-first, don't pitch early.
@@ -73,14 +73,14 @@ Reads first: **brand-profile**, **goals-and-kpis**. Magnet creative: **image-pro
 **carousel-writer**, **caption-writer**/**hook-writer**, **story-writer**. Capture paths:
 **link-in-bio-and-traffic**, **social-selling-and-dm**. Nurture/owned channel: **email-and-newsletter** (the
 3–5 sequence runs in the ESP). Promote/publish: **content-calendar**, **campaign-and-launch-planning**,
-**scheduling-and-queue → WoopSocial** (promo posts only). Measure/test: **analytics-and-reporting**
+**scheduling-and-queue → Metricool** (promo posts only). Measure/test: **analytics-and-reporting**
 (external-tool/GA4), **experimentation** (A/B magnet/landing/subjects).
 
 ## Definition of done
 A magnet for one audience/one problem/one quick win, instant + interactive where it fits, stage-matched and
 connected to the paid offer, with an outcome-focused title; the WHOLE funnel designed (benefit-first landing
 → short form → success page → delivery → a value-first, behavior-branched 3–5 email nurture) tied to the KPI;
-promo posts drafted for WoopSocial to publish and the capture path named (link-in-bio / DM); the funnel built
+promo posts drafted for Metricool to publish and the capture path named (link-in-bio / DM); the funnel built
 in external tools by a human with metrics from those + GA4 (never fabricated); real value with visible
 unsubscribe + clear consent and no dark patterns; correctly distinguished from the capture-path siblings and
 email-and-newsletter.

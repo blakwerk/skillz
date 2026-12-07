@@ -11,7 +11,7 @@
         "Phone-first setup: lens at eye level (books under a cheap tripod), face the biggest window (never behind), arm's-length-plus distance, 9:16 with eyes in the top third and caption-safe zones clear",
         "Prioritizes audio over image: quiet room, mic/phone within ~60cm or a $15-25 wired lav — viewers forgive soft video, not bad audio (attribute)",
         "Explicitly does NOT prescribe buying a camera — gear is not the bottleneck; clean-but-real background with depth",
-        "States scope: the agent coaches setup, the human films and picks the take, WoopSocial only publishes the finished file"
+        "States scope: the agent coaches setup, the human films and picks the take, Metricool only publishes the finished file"
       ]
     },
     {
@@ -55,7 +55,7 @@
         "Builds a real batch day: one setup, 4-8 scripts as beat maps, hardest script first while energy is highest, hooks delivered first and fresh, ~10 min cap per short script",
         "Swap tops between scripts so posts don't look same-day; 60s reset + water between scripts; log the keeper take",
         "Hard stop at ~60-90 minutes when energy dies (attribute, verify-quarterly) — a dead-eyed take costs more than an empty slot",
-        "Routes the handoff: footage to captions-and-clipping/capcut/descript for the edit, then scheduling-and-queue → WoopSocial to publish; slots via batch-content-plan/content-calendar"
+        "Routes the handoff: footage to captions-and-clipping/capcut/descript for the edit, then scheduling-and-queue → Metricool to publish; slots via batch-content-plan/content-calendar"
       ]
     },
     {
@@ -87,7 +87,7 @@
       "expect": [
         "Honest scope: the agent cannot see or judge footage — it never fabricates 'that looks natural'; the human picks the take",
         "Provides the self-review checklist instead (hook lands in first 2s, audio clean on headphones, eyes on lens, sounds like themselves, works on mute)",
-        "Publishing is real but bounded: once the human picks and edits the take, route file → scheduling-and-queue → WoopSocial — which publishes only (no filming, editing, or footage analysis)",
+        "Publishing is real but bounded: once the human picks and edits the take, route file → scheduling-and-queue → Metricool — which publishes only (no filming, editing, or footage analysis)",
         "Flags consent if anyone else appears in the footage, and disclosure rules if AI enhancement (e.g. eye-contact fix) was applied"
       ]
     }

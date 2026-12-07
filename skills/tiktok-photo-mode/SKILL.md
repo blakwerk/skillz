@@ -3,12 +3,12 @@ name: tiktok-photo-mode
 description: >-
   The TikTok Photo Mode format-execution skill. Use when someone wants a "TikTok photo carousel,"
   "photo mode," "TikTok slideshow," "swipeable TikTok post," or to publish a multi-image TikTok post
-  via WoopSocial (postType PHOTO). Builds a TikTok-native carousel that wins on completion rate —
+  via Metricool (a TikTok photo post (images in `media`, `tiktokData`)). Builds a TikTok-native carousel that wins on completion rate —
   hook slide 1, progressive reveal with cliffhangers, reward + one CTA — AND sets the exact
-  WoopSocial PHOTO publish config (privacy, comments, music, truthful disclosure flags). Uses the
+  Metricool PHOTO publish config (privacy, comments, music, truthful disclosure flags). Uses the
   SWIPE framework. Reads brand-profile + goals-and-kpis first. The agent writes the slide plan +
-  overlay copy + caption + config; the IMAGES are made by a human/image skill, not WoopSocial;
-  WoopSocial publishes the native PHOTO post; metrics never fabricated and photo mode is never
+  overlay copy + caption + config; the IMAGES are made by a human/image skill, not Metricool;
+  Metricool publishes the native PHOTO post; metrics never fabricated and photo mode is never
   promised as a reach hack. Distinct from tiktok-script (VIDEO) and carousel-writer (cross-platform
   copy).
 version: 1.0.0
@@ -17,8 +17,8 @@ version: 1.0.0
 # tiktok-photo-mode
 
 A **format-execution skill** — produce a TikTok-native Photo Mode carousel (craft for completion) **and**
-the exact WoopSocial PHOTO publish config. The agent writes the **plan + overlay copy + caption + config**;
-the **images are made by a human or an image skill**; **WoopSocial publishes the native PHOTO post**.
+the exact Metricool PHOTO publish config. The agent writes the **plan + overlay copy + caption + config**;
+the **images are made by a human or an image skill**; **Metricool publishes the native PHOTO post**.
 
 ## The POV: win completion, don't chase a reach hack
 TikTok treats Photo Mode **like video** and ranks it on **completion rate** — what % swipe to slide 2+ and
@@ -42,9 +42,9 @@ square, and publish it as a **native PHOTO post** (not an MP4 slideshow).
 - **I — Itemize for completion:** one idea per slide, progressive reveal, cliffhangers; 5–7 slides (max
   35); 9:16 1080×1920, content centred in the safe zone.
 - **P — Pay off + prompt:** reward on the final slide + one CTA; question in the caption; don't beg for likes.
-- **E — Equip the publish config:** `postType=PHOTO`, `privacyLevel` (from platform-inputs), `allowComment`,
-  `autoAddMusic` (applies to PHOTO), truthful `isYourBrand`/`isBrandedContent`, `DIRECT_POST` vs
-  `MEDIA_UPLOAD`; 1–2 hashtags + overlay keywords (TikTok SEO); **validate before publish.**
+- **E — Equip the publish config:** a TikTok photo post (images in `media`, `tiktokData`), `privacyOption`, `disableComment (false)`,
+  `autoAddMusic` (applies to PHOTO), truthful `commercialContentOwnBrand`/`commercialContentThirdParty`, `autoPublish: true` vs
+  `autoPublish: false`; 1–2 hashtags + overlay keywords (TikTok SEO); **run the pre-publish checks.**
 
 ## The reality (verify-quarterly)
 The honest performance tension (high-ceiling vs video-dominance + declining averages); completion rate as
@@ -55,25 +55,24 @@ the full PHOTO publish-config block + worked examples: `references/carousel-reci
 
 ## Honest scope (never violate)
 - **The agent writes the slide plan + overlay copy + caption + publish config.** The **images are produced
-  by a human or an image skill** (`image-prompt`/`ideogram`/`nano-banana`) — **WoopSocial doesn't generate
+  by a human or an image skill** (`image-prompt`/`ideogram`/`nano-banana`) — **Metricool doesn't generate
   images.**
-- **WoopSocial publishes the native PHOTO post** (`postType=PHOTO`, raw-bytes upload) and **auto-discloses
-  AI on TikTok.** **No update endpoint** → edit = delete + recreate (only while `NOT_STARTED`).
-- **Disclosure flags set truthfully** (`isBrandedContent` when paid/gifted; `isYourBrand` for own-brand
+- **Metricool publishes the native PHOTO post** (a TikTok photo post (images in `media`, `tiktokData`), (public media URL; Metricool copies the file) and **sets TikTok's AI label (`isAigc`).** **Edit = fix in place** with `updateScheduledPost` while it's scheduled; never delete.
+- **Disclosure flags set truthfully** (`commercialContentThirdParty` when paid/gifted; `commercialContentOwnBrand` for own-brand
   promo) — never falsely "organic." **Never promise virality / a "5×"; never fabricate metrics** (native
   analytics only). (Scope, distinctions + connections: `references/scope-and-connections.md`.)
 
 ## Distinct from its siblings (route correctly)
-**tiktok-photo-mode (this)** = the TikTok-native PHOTO carousel (completion craft + the WoopSocial PHOTO
+**tiktok-photo-mode (this)** = the TikTok-native PHOTO carousel (completion craft + the Metricool PHOTO
 publish config) · **tiktok-script** = the TikTok VIDEO script (duet/stitch/cover live there) ·
 **carousel-writer** = cross-platform carousel copy craft · **reels-script**/**youtube-shorts** = video ·
 **caption-writer**/**hook-writer** = the caption + overlay lines this skill arranges.
 
 ## Where this connects
 Reads first: **brand-profile**, **goals-and-kpis**. Copy: **hook-writer**, **caption-writer**. Images
-(external to WoopSocial): **image-prompt**/**ideogram**/**nano-banana**, **carousel-writer** (adapt down to
-9:16). Publish: **scheduling-and-queue → WoopSocial** (native PHOTO), **platform-specs-and-validation**
-(validate + postType/field rules), **content-calendar**. Reuse/measure: **content-recycling** (→ IG/
+(external to Metricool): **image-prompt**/**ideogram**/**nano-banana**, **carousel-writer** (adapt down to
+9:16). Publish: **scheduling-and-queue → Metricool** (native PHOTO), **platform-specs-and-validation**
+(validate + type/field rules), **content-calendar**. Reuse/measure: **content-recycling** (→ IG/
 Pinterest), **analytics-and-reporting** (completion/saves), **experimentation-and-ab-testing** (A/B the first slide).
 Images stay external.
 
@@ -81,8 +80,8 @@ Images stay external.
 A swipeable content type matched to the niche and goal; a slide-1 hook that promises a payoff; a 5–7 slide
 progressive reveal with cliffhangers, one idea per slide, designed 9:16 1080×1920 with content in the safe
 zone; a final-slide reward + one CTA and a caption question (not a like-beg); 1–2 hashtags + overlay
-keywords for TikTok SEO; the complete WoopSocial PHOTO publish config (postType PHOTO, privacyLevel,
-allowComment, autoAddMusic, truthful isYourBrand/isBrandedContent, postMode) validated before publish;
-images produced externally, WoopSocial publishing the native PHOTO post with AI auto-disclosure, edits via
-delete+recreate, nothing fabricated and no promised virality; correctly distinguished from tiktok-script
+keywords for TikTok SEO; the complete Metricool PHOTO publish config (a TikTok photo post (images in `media`, `tiktokData`), privacyOption,
+disableComment (false), autoAddMusic, truthful commercialContentOwnBrand/commercialContentThirdParty, autoPublish) checked before scheduling;
+images produced externally, Metricool publishing the native PHOTO post with the `isAigc` AI label set, edits via
+fix in place with updateScheduledPost (never delete), nothing fabricated and no promised virality; correctly distinguished from tiktok-script
 and carousel-writer.

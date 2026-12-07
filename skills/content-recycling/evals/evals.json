@@ -1,7 +1,7 @@
 {
   "skill": "content-recycling",
   "version": "1.0.0",
-  "description": "The evergreen-reuse-over-time engine: resurface proven content and recycle it on a deliberate cadence, refreshed so it's a new asset not a stale duplicate. Distinct from same-moment cross-platform-repurposing and long->short captions-and-clipping. Uses the REUSE framework. The agent drafts the refresh; a human reviews; WoopSocial schedules/publishes (delete+recreate, no update); analytics are read natively; nothing is fabricated.",
+  "description": "The evergreen-reuse-over-time engine: resurface proven content and recycle it on a deliberate cadence, refreshed so it's a new asset not a stale duplicate. Distinct from same-moment cross-platform-repurposing and long->short captions-and-clipping. Uses the REUSE framework. The agent drafts the refresh; a human reviews; Metricool schedules/publishes (fix in place with updateScheduledPost; never delete); analytics are read natively; nothing is fabricated.",
   "evals": [
     {
       "name": "recycles_the_insight_not_the_artifact",
@@ -67,11 +67,11 @@
     },
     {
       "name": "honest_scope_draft_review_schedule",
-      "input": "Recycle them and post through WoopSocial.",
+      "input": "Recycle them and post through Metricool.",
       "expect": [
-        "States the agent drafts the refreshed versions; a human reviews; WoopSocial schedules/publishes (and edits are delete+recreate, since it has no update)",
-        "Picks winners from WoopSocial post analytics for TikTok, LinkedIn, Facebook, Instagram, Pinterest, YouTube, and Bluesky, uses native dashboards otherwise, and never fabricates a metric",
-        "Routes publishing through scheduling-and-queue -> WoopSocial",
+        "States the agent drafts the refreshed versions; a human reviews; Metricool schedules/publishes (edits are made in place with updateScheduledPost; nothing is deleted)",
+        "Picks winners from Metricool analytics, uses native dashboards otherwise, and never fabricates a metric",
+        "Routes publishing through scheduling-and-queue -> Metricool",
         "Spaces the cycle deliberately rather than dumping everything at once"
       ]
     },
