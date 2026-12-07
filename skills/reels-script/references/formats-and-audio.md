@@ -41,9 +41,10 @@ viewers never unmute; see `reels-mechanics.md`).
 
 Instagram's licensed music library is **only attachable in-app**. The script **names the audio
 direction** ("trending upbeat track, cuts on the beat" or a specific sound if one is known); the
-**human adds the track natively** when publishing or reviewing the scheduled post. WoopSocial
-publishes the video, caption, and cover — it cannot attach IG library audio, and this skill never
-claims it can. (Publish mechanics → `instagram-reels-publishing`.)
+**human adds the track natively** when publishing or reviewing the scheduled post. Metricool can
+attach an IG library track through `audioConfiguration` only on Instagram Business accounts linked
+to a Facebook Page (it resolves the track by search or id); anywhere else, never claim the bridge
+attaches audio. (Publish mechanics → `instagram-reels-publishing`.)
 
 ### The fit test — don't force a trend
 

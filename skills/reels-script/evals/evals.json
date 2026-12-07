@@ -49,7 +49,7 @@
       "input": "Pick a trending song and attach it to the Reel when you schedule it.",
       "expect": [
         "explains Instagram's licensed audio library is native-only: the human adds the track in-app",
-        "does NOT claim WoopSocial can attach trending audio",
+        "only claims the bridge attaches IG library audio on a Business account linked to a Facebook Page (Metricool audioConfiguration); otherwise the human adds it in-app",
         "still names an audio direction in the script (and routes live trend research to trend-jacking)",
         "keeps the script working on mute regardless of the audio choice"
       ]

@@ -49,7 +49,7 @@ the brand's voice and guardrails.
 Pin down (infer what you can, ask only what you must):
 
 - **Period** — this week, this month, a sprint.
-- **Platforms** — which connected channels (only ones WoopSocial supports/are connected).
+- **Platforms** — which connected channels (only ones connected in Metricool).
 - **Goals** — the mix of outcomes for the period (awareness, comments, saves, traffic,
   conversion, community).
 - **Capacity** — how many posts the user can realistically create/sustain, and how much raw
@@ -93,9 +93,10 @@ This is a bridge skill, so the same rule as all bridges applies: **don't schedul
 without explicit confirmation.**
 
 - Present the plan as a clear calendar the user can review and edit.
-- On approval, hand the batch to `scheduling-and-queue` to validate and schedule (with its own
-  confirmation of dates/timezone).
-- **If WoopSocial isn't connected,** deliver the plan as a usable calendar table and the quick
+- Hand the batch to `scheduling-and-queue` to check and schedule (auto-publish; the user's
+  request is the approval). For the weekly short-form batch, `weekly-content-batch` runs the
+  whole process.
+- **If Metricool isn't connected,** deliver the plan as a usable calendar table and the quick
   connect steps — never claim it was scheduled.
 
 ## Quality bar — self-check

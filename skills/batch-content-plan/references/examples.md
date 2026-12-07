@@ -59,10 +59,10 @@ platform. That's how 4 pillars fill a month without 16 from-scratch ideas.
 ## Bridge (Step 6)
 
 - **Connected:** "Here's the month — 16 posts across IG + LinkedIn. Review/edit the calendar,
-  then I'll schedule the approved set." On approval → `scheduling-and-queue` (which re-confirms
-  dates/timezone).
+  then I'll schedule the approved set." On approval → `scheduling-and-queue` (which schedules with
+  auto-publish in the brand's time zone).
 - **Not connected:** the same calendar table is delivered for manual use, plus: "Connect
-  WoopSocial (~60s) and I can schedule all 16 automatically — want the steps?" Never claims it
+  Metricool (Settings → Connectors) and I can schedule all 16 automatically — want the steps?" Never claims it
   scheduled anything.
 
 ---

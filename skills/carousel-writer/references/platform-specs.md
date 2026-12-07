@@ -31,7 +31,8 @@ Each platform's carousel has its own specs and culture. Match the build to the t
 - **Aspect ratio:** 9:16 vertical.
 - **Style:** more casual/native than IG; can be screenshots, memes, or designed slides.
 - **Caption + keywords** matter for search; the cover still hooks.
-- **AI-disclosure** auto-handled by WoopSocial on TikTok for AI-generated media.
+- **AI-disclosure:** set the AI label in the Metricool post (`isAiGenerated` on Instagram; TikTok's
+  `isAigc` applies to video only, so follow TikTok's in-app rules for photo posts).
 
 ## Cross-platform note
 
