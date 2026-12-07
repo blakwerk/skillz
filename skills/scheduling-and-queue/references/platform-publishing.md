@@ -1,26 +1,26 @@
 # Platform Publishing Constraints
 
 What each platform requires *at publish time* — media, formats, and rules that cause a schedule
-to fail or a post to look wrong. WoopSocial handles per-platform field formatting and MIME
-automatically, but the **content and media still have to be valid for the platform**, so check
-these before scheduling and lean on WoopSocial's validate step.
+to fail or a post to look wrong. Metricool needs a `<network>Data` object per provider and
+rejects posts that miss required fields, but the **content and media still have to be valid for
+the platform**, so check these before scheduling.
 
-> Specs change. Treat these as the durable shape and re-verify exact numbers via WoopSocial's
-> validate response and the platforms' current docs.
+> Specs change. Treat these as the durable shape and re-verify exact numbers against the
+> Metricool tool descriptions, its error messages, and the platforms' current docs.
 
 ## Across all platforms
 
-- **AI-generated media must be disclosed.** WoopSocial adds the disclosure automatically on
-  **TikTok**; for others, follow the brand's compliance guardrails and platform rules. (EU AI
-  Act transparency obligations apply broadly — keep disclosure on.)
-- **Media:** uploaded as raw bytes; WoopSocial detects MIME. Still ensure resolution/aspect/
-  length fit the target platform.
-- **Validate first** — let WoopSocial catch unsupported media, length, or missing fields before
-  you commit.
+- **AI-generated media must be disclosed.** Set the flags in the Metricool post:
+  `isAiGenerated` (Instagram), `isAigc` (TikTok video), `isAiGeneratedContent` (YouTube, for
+  realistic synthetic people or events), `isAiGenerated` (Pinterest). Follow the brand's rules
+  elsewhere. (EU AI Act transparency obligations apply broadly — keep disclosure on.)
+- **Media:** public URLs (Drive, Dropbox, export links); Metricool copies the file. Still
+  ensure resolution/aspect/length fit the target platform.
 
 ## Instagram
 
-- Formats: single image, carousel (multiple images/videos), Reels (video).
+- Formats: single image or carousel (`POST`), Reels (`REEL`), Trial Reels (`TRIAL_REEL`, shown
+  to non-followers first), Stories (`STORY`).
 - Aspect ratios: 1:1, 4:5 (portrait feed), 9:16 (Reels). Avoid odd crops.
 - Caption ~2,200 chars; hashtags categorize, not boost — keep to a handful.
 - **No clickable links in captions** → use "link in bio." Don't schedule a clickable-link CTA.
@@ -29,7 +29,7 @@ these before scheduling and lean on WoopSocial's validate step.
 ## TikTok
 
 - Video, 9:16 vertical.
-- **AI-disclosure required — handled automatically by WoopSocial.**
+- **AI-disclosure required** — set `isAigc` on video posts.
 - Keywords in the caption aid search; the video carries the message.
 - Some native features (trending sounds) aren't settable via API — don't promise them.
 
@@ -43,8 +43,8 @@ these before scheduling and lean on WoopSocial's validate step.
 ## X / Twitter
 
 - 280 chars free (longer with Premium); media supported.
-- **Monthly post cap on lower WoopSocial tiers (e.g., ~200/mo)** — count batch posts against it
-  and warn before exceeding.
+- One post per call; never split into a thread. Length limits depend on the account's X
+  subscription — Metricool returns the error; relay it without rewriting the text.
 - Keep hashtags minimal (0–2).
 
 ## Facebook
@@ -75,7 +75,7 @@ these before scheduling and lean on WoopSocial's validate step.
 
 - Text (~300 chars) with optional media; links clickable.
 - Casual, community-forward register — lead with the point (see `text-post-and-microblog`).
-- Newer publish target — run WoopSocial's validate step and re-verify limits before batches.
+- Metricool enforces the 300-character limit; don't retry an over-length post unchanged.
 
 ## Pre-schedule checklist
 
@@ -83,5 +83,5 @@ these before scheduling and lean on WoopSocial's validate step.
 - [ ] Caption within the platform's limit; links handled correctly (bio vs clickable).
 - [ ] Required account type connected (e.g., IG Business).
 - [ ] AI media disclosure on where required.
-- [ ] Batch fits plan limits (esp. X monthly cap).
-- [ ] WoopSocial validate passed for every post.
+- [ ] Required `<network>Data` fields present (YouTube title + madeForKids, Pinterest board).
+- [ ] Batch fits plan and network limits.

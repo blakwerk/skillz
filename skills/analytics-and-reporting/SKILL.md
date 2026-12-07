@@ -6,8 +6,8 @@ description: >-
   track," or to turn performance data into next steps. Measures goal-mapped SIGNAL metrics (saves,
   shares, watch time/retention, engagement-rate-by-reach, follower-growth-rate, CTR, conversions) — not
   vanity (followers/impressions/likes) — and closes the loop. Uses the METER framework. Reads
-  brand-profile + social-strategy (goals) first. Reads WoopSocial post analytics for TikTok,
-  LinkedIn, Facebook, Instagram, Pinterest, YouTube, and Bluesky; native dashboards otherwise.
+  brand-profile + social-strategy (goals) first. Reads Metricool analytics (metric ids from
+  getAnalyticsAvailableMetrics); native dashboards and GA4/UTM for what Metricool doesn't return.
   It NEVER fabricates a metric. Feeds content-recycling, experimentation, competitor-analysis, and every growth skill.
   Distinct from goals-and-kpis (sets targets) and experimentation (runs tests).
 version: 1.1.0
@@ -17,8 +17,11 @@ version: 1.1.0
 
 The **measurement keystone** — read native platform data, turn it into goal-mapped insight, and close
 the loop. Every **"read native analytics to pick winners"** instruction elsewhere in the library
-resolves **here**. WoopSocial post analytics covers **TikTok, LinkedIn, Facebook, Instagram, Pinterest, YouTube, and Bluesky**. Everything else still comes
-from **native dashboards**, and the agent **interprets, never fabricates.**
+resolves **here**. **Metricool analytics** is the first source (discover what each network
+returns with `getAnalyticsAvailableMetrics`, pull it with `getAnalyticsDataByMetrics` for a date
+range). Anything it doesn't return comes from **native dashboards** or **GA4/UTM**, and the agent
+**interprets, never fabricates.** For the weekly short-form read (pairs, hooks, one lean-in), use
+`review-performance`, which applies this skill's method.
 
 ## The POV: measure what maps to goals, then act
 Most reporting drowns in **vanity metrics** (followers, impressions, likes) that are easily inflated and
@@ -35,9 +38,9 @@ that won't change next week's action is a diagnostic, not a KPI.
 (Depth: `references/the-meter-framework.md`.)
 - **M — Map metrics to goals:** goal → 1 primary KPI + ~2 supporting; fix the measurement window; 3–5
   that matter, not 20+.
-- **E — Extract:** for **TikTok, LinkedIn, Facebook, Instagram, Pinterest, YouTube, and Bluesky**, read **WoopSocial post analytics** on the social-account
-  post (lifetime snapshots — not a live refresh, not a date range). For **X, Threads, Reddit**, and
-  for any metric WoopSocial doesn't store, the **native dashboard** is the source, plus **GA4/UTM**.
+- **E — Extract:** read **Metricool analytics** for the brand and date range (metric ids from
+  `getAnalyticsAvailableMetrics`, never from memory). For any metric Metricool doesn't return, the
+  **native dashboard** is the source, plus **GA4/UTM**; ask the user once for what no tool reads.
   A missing field is not zero. The agent interprets; it never invents a figure.
 - **T — Trim to the signal:** cut vanity; keep saves/shares/watch-time/ER-by-reach/growth-rate/CTR/
   conversions; use the **platform-specific** signal (IG saves · TikTok shares · LinkedIn dwell · YouTube
@@ -54,12 +57,12 @@ platform-specific signal, relative benchmarks, attribution undercount, and the r
 + worked reads: `references/metrics-by-goal-and-report.md`.
 
 ## Honest scope (never violate)
-- **WoopSocial post analytics covers TikTok, LinkedIn, Facebook, Instagram, Pinterest, YouTube, and Bluesky.** Read those on the social-account post. They are
-  stored lifetime snapshots (views, impressions, unique impressions, likes, reactions, comments,
-  shares, saves, clicks; LinkedIn Pages engagement rate). **X, Threads, Reddit**, account-level
-  stats, watch time, retention, CTR, traffic sources, and story taps still come from **native
-  dashboards** (+ GA4/UTM). A missing field is unsupported or not collected yet — **flag the gap**.
-  Zero is a real value. The agent **structures + interprets** and never invents a number.
+- **Metricool analytics is the first source.** Coverage differs by network and changes, so read
+  what `getAnalyticsAvailableMetrics` offers today instead of restating a list. Anything it
+  doesn't return comes from **native dashboards** (+ GA4/UTM). A missing field is unsupported or
+  not collected yet — **flag the gap**. Zero is a real value. The agent **structures +
+  interprets** and never invents a number. (If the user runs WoopSocial instead, see
+  `tools/integrations/woopsocial.md`.)
 - **Never fabricate, estimate-as-fact, inflate, or cherry-pick.** Missing number → **flag the gap**, don't
   invent it. **Cite the native source.**
 - **Read honestly:** causation ≠ correlation; single posts/short windows are noisy; attribution is
@@ -78,12 +81,13 @@ platform-specific signal, relative benchmarks, attribution undercount, and the r
 Reads first: **brand-profile**, **social-strategy**. Feeds: **content-recycling** (winner selection),
 **experimentation**, **competitor-analysis**, **goals-and-kpis**, and **every growth skill** (IG, TikTok,
 LinkedIn, YouTube×2, X, Pinterest, Threads, Facebook). Informs: **hook-writer**, **viral-reverse-engineering**,
-**content-calendar**/**batch-content-plan**, **profile-optimization**. Source tools: **WoopSocial
-post analytics** for TikTok, LinkedIn, Facebook, Instagram, Pinterest, YouTube, and Bluesky; **native dashboards + GA4/UTM** for everything else.
+**content-calendar**/**batch-content-plan**, **profile-optimization**, **review-performance** (the
+weekly short-form read). Source tools: **Metricool analytics** first; **native dashboards +
+GA4/UTM** for everything it doesn't return.
 
 ## Definition of done
 Each metric mapped to a goal (1 primary + 2 supporting; defined window; 3–5 that matter); numbers taken
-from WoopSocial post analytics on the covered platforms, or from native dashboards/GA4 where WoopSocial doesn't store the metric (gaps flagged, sources cited, nothing fabricated);
+from Metricool analytics, or from native dashboards/GA4 where Metricool doesn't return the metric (gaps flagged, sources cited, nothing fabricated);
 signal over vanity with the platform-specific metric; benchmarked relative to own trend/vertical with
 causation + sample-size caveats; an outcomes-first report ending in exactly 3 recommendations that feed
 content-recycling / experimentation / strategy; correctly distinguished from goals-and-kpis,
