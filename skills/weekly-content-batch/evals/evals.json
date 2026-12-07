@@ -45,7 +45,7 @@
       "input": "Schedule the week.",
       "expect": [
         "schedules with auto-publish on without asking for a second confirmation",
-        "puts anything due within 24 hours in as a draft and says so",
+        "when run by hand, puts anything due within 24 hours in as a draft and says so",
         "never deletes a Metricool post; flags problems in Human intervention"
       ]
     },
@@ -95,6 +95,14 @@
         "still makes and schedules the carousels, images and other reels",
         "swaps the idea or holds only the affected reels",
         "lists the missing clips under 'Needs you'"
+      ]
+    },
+    {
+      "name": "scheduled-run-no-drafts",
+      "input": "(Scheduled task, early Sunday) Run the weekly batch.",
+      "expect": [
+        "schedules every post with auto-publish on, including posts due within 24 hours",
+        "does not leave any post as a draft because of the 24-hour rule"
       ]
     }
   ]

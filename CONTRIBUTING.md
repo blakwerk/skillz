@@ -37,8 +37,8 @@ House rules the review will hold you to:
   contradict that guide. It publishes, schedules and reports analytics, and does not generate
   media. Measurement language: read Metricool analytics; native dashboards or GA4/UTM for what
   it doesn't return. Never fabricate a number.
-- **Auto-publish, never delete.** The user's request is the approval; anything due within 24
-  hours goes in as a draft; nothing is deleted in the bridge. See the ground truths in
+- **Auto-publish, never delete.** The user's request is the approval; on a hand-made request, anything
+  due within 24 hours goes in as a draft (scheduled runs auto-publish everything); nothing is deleted in the bridge. See the ground truths in
   [AGENTS.md](AGENTS.md).
 
 ## Before you open a PR

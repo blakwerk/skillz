@@ -47,8 +47,7 @@ because that is when the Claude credits reset.
   nothing is scheduled. So a Saturday run that starts tomorrow covers Sunday through Sunday
   (8 days, both Sundays included).
 - Fill every free slot in that window; never stop short of the end Sunday.
-- Slots inside the next 24 hours still go in as drafts (Timing rule below) and the notification
-  lists them first.
+- Slots inside the next 24 hours: see the Timing rule below.
 
 ## Never block on a question
 
@@ -87,8 +86,10 @@ can. A question must never hold up the batch.
   that need it (see "Never block on a question"). Never post a reel without music unless the
   user approves; a reel without licensed music waits as a draft.
 - **Never reveal anything private** in posts, video or visuals.
-- **Timing:** anything due within 24 hours of the request goes in as a Metricool draft;
-  everything else is scheduled with auto-publish on.
+- **Timing:** when the batch runs as a **scheduled task** (unattended, for example early
+  Sunday), everything is scheduled with auto-publish on, including posts due within 24 hours.
+  When the user starts the batch by hand, anything due within 24 hours goes in as a Metricool
+  draft and the notification lists those first.
 - **Footage:** b-roll comes from the clip library named in the profile. If a reel needs b-roll
   that doesn't exist there, swap the idea for one the library covers, or hold that reel and
   list the missing clips under "Needs you".

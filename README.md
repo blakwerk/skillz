@@ -2,7 +2,7 @@
 
 > **blakwerk's fork** of the MIT-licensed Social Media Skills library. Differences from upstream:
 > **Metricool** is the default scheduling bridge (WoopSocial kept as an alternate); scheduling
-> **auto-publishes** (the request is the approval; anything due within 24 hours goes in as a
+> **auto-publishes** (the request is the approval; on hand-made requests anything due within 24 hours goes in as a
 > draft) and **never deletes**; brand and voice live in **project memory**; and three process
 > skills run the weekly short-form batch end to end: `weekly-content-batch`,
 > `schedule-on-metricool` and `review-performance`. See [AGENTS.md](AGENTS.md) for the ground truths.

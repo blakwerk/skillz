@@ -11,7 +11,8 @@ each GitHub release.
 - Forked and renamed to **skillz** (author blakwerk). MIT; the original copyright line stays.
 - **Metricool is the default bridge:** new `tools/integrations/metricool.md`; WoopSocial kept as
   an alternate. `scheduling-and-queue` and `analytics-and-reporting` rebuilt around it.
-- **New ground truths:** auto-publish (the request is the approval; 24-hour draft rule), never
+- **New ground truths:** auto-publish (the request is the approval; 24-hour draft rule for hand-made requests only;
+  scheduled runs auto-publish everything), never
   delete, brand facts in project memory.
 - **Three process skills:** `weekly-content-batch` (mixed formats, reel pairs, always through
   Sunday, never blocks on a question), `schedule-on-metricool`, `review-performance`.

@@ -6,7 +6,7 @@ The order of operations for getting finished posts onto the calendar without a m
 
 - **Scheduled, auto-publish** (`autoPublish: true`, `draft: false`) — the default. Goes out at
   the exact datetime in the brand's time zone.
-- **Draft** (`draft: true`) — saved, not scheduled. Used for anything due within 24 hours of
+- **Draft** (`draft: true`) — saved, not scheduled. Used, on hand-made requests, for anything due within 24 hours of
   the request, so a human sees it before it goes out.
 - **Manual via app** (`autoPublish: false`) — Metricool sends a push to the mobile app and a
   human posts it. Use only when a network or feature needs a hand (for example a trending sound

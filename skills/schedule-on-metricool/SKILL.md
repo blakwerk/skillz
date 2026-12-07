@@ -59,8 +59,9 @@ The bridge contract (fields, delivery modes, update behaviour) is in
    (Instagram) and `isAigc: true` (TikTok, video only). YouTube `isAiGeneratedContent` stays
    false unless the content shows realistic synthetic people or events.
 8. Schedule **one** post first and check the response. Then the rest in parallel batches.
-9. A post due less than 24 hours after the user's request goes in with `draft: true` (that one
-   only). Say so in the notification.
+9. When a person asked by hand, a post due less than 24 hours after the request goes in with
+   `draft: true` (that one only); say so in the notification. In a **scheduled (unattended)
+   run**, such as the Sunday weekly batch, skip this rule: everything auto-publishes.
 10. Record each post id and the planner link in the week plan.
 
 Payload examples per format: `references/payloads.md`.

@@ -81,7 +81,8 @@ post that already exists.
 
 - `createScheduledPost` with `autoPublish: true`, `draft: false`, a `<network>Data` object for
   every provider. Details: `references/scheduling-workflow.md`.
-- A post due **within 24 hours** of the request goes in with `draft: true`; say so.
+- A post due **within 24 hours** of a hand-made request goes in with `draft: true`; say so.
+  Scheduled (unattended) runs skip this rule and auto-publish everything.
 - For a batch, create **one** post first and read the response, then the rest.
 - **Publish now** isn't a Metricool mode: schedule for the next minutes, which is still subject
   to the 24-hour draft rule unless the user explicitly asks for it to go out now.

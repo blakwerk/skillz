@@ -30,8 +30,9 @@ banned claim patterns. CI runs the same script on every PR.
   Metricool doesn't return. Never fabricate a number; a missing metric is a gap, not a zero.
 - **Auto-publish.** The user's request to schedule, or a batch run the user started, is the
   approval. Posts go in with `autoPublish: true` after the pre-publish checks pass, without a
-  second confirmation. A post due within 24 hours of the request goes in as a **draft**
-  instead, and the run says so. Schedule one post first, check the response, then the rest.
+  second confirmation. When a person asks by hand, a post due within 24 hours of the
+  request goes in as a **draft** instead, and the run says so. **Scheduled (unattended) runs**,
+  such as the Sunday weekly batch, skip that rule and auto-publish everything. Schedule one post first, check the response, then the rest.
 - **Never delete** anything in the bridge, by any tool. Fix a scheduled post in place
   (`updateScheduledPost`, full payload, record the new id); if that can't fix it, flag it for a
   human with title, brand, date and time, auto-publish on or off, deadline and planner link.

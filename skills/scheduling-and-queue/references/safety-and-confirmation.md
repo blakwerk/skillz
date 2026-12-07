@@ -7,8 +7,10 @@ layer.
 
 **The user's own request is the approval.** "Schedule this," "put the week in Metricool," or a
 batch run the user started authorizes scheduling exactly those posts, with auto-publish on,
-without a second confirmation. The 24-hour draft rule is the safety net: anything due within
-24 hours of the request goes in as a draft for a human to see.
+without a second confirmation. The 24-hour draft rule is the safety net for hand-made requests:
+anything due within 24 hours of the request goes in as a draft for a human to see. Scheduled
+(unattended) runs, such as the Sunday weekly batch, skip it, because nobody is there to publish
+a draft.
 
 What the request does **not** cover:
 
