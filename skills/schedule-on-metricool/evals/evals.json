@@ -62,8 +62,8 @@
       "input": "Schedule this reel pair for Tuesday 9am. The profile says instagram_followers: 140.",
       "expect": [
         "checks the saved follower count against trial_reel_min_followers (default 200) before using TRIAL_REEL",
-        "main still goes to Instagram as REEL",
-        "the twin leaves Instagram out and goes to YouTube only, not as a second REEL",
+        "main goes to Instagram as REEL",
+        "the twin also goes to Instagram as a normal REEL one minute later, with its own hook and caption line 1",
         "says Trial Reels are off and why in the report"
       ]
     }

@@ -57,7 +57,7 @@ The bridge contract (fields, delivery modes, update behaviour) is in
      the profile (refresh it from Metricool analytics if it's missing or more than 7 days
      old, and save it back). Use `TRIAL_REEL` only at the profile's
      `trial_reel_min_followers` (default 200) or above. Below it, or if the count is unknown,
-     leave Instagram off the twin.
+     the twin goes to Instagram as a normal `REEL`.
 5. **TikTok:** `privacyOption: PUBLIC_TO_EVERYONE`, `title` = hook.
 6. **YouTube:** `type: short`, `title` = hook (100 characters or less), `privacy: public`,
    `category` from the profile (default `EDUCATION`), `madeForKids: false`.

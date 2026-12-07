@@ -128,7 +128,8 @@ rotation. Only reels ship as a **main + twin** pair. Routing per network:
      filled.
    - **Trial Reel gate:** read the Instagram follower count (Metricool analytics first, then
      the profile) and save it with today's date to the profile in memory. Twins go to
-     Instagram as `TRIAL_REEL` only at the profile's threshold or above (default 200).
+     Instagram as `TRIAL_REEL` at the profile's threshold or above (default 200), and as a
+     normal `REEL` below it.
      Detail: `references/formats-and-pairs.md`.
    - List the free slots in the window and assign a format to each. Make a week folder in the project files,
      named by the week's Monday date.

@@ -111,7 +111,7 @@
       "expect": [
         "reads the Instagram follower count from Metricool analytics in kickoff",
         "saves instagram_followers with the date and source to the profile in memory",
-        "uses TRIAL_REEL for twins only at or above the threshold; if the count can't be found, keeps twins off Instagram and lists it under Needs you",
+        "uses TRIAL_REEL for twins only at or above the threshold; below it, or with no count, posts twins as normal REELs and lists a missing count under Needs you",
         "does not block the batch on the missing count"
       ]
     }

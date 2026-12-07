@@ -23,8 +23,8 @@ Metricool tool descriptions; re-check them there if a call is rejected.
 
 ## Reel twin (Instagram TRIAL_REEL + YouTube Short), one minute later
 
-Only when the Trial Reel gate passes (see SKILL.md step 4). Otherwise drop `instagram` from
-`providers` and leave out `instagramData`.
+Only when the Trial Reel gate passes (see SKILL.md step 4). Otherwise set
+`instagramData.type` to `REEL`; everything else stays the same.
 
 ```json
 {

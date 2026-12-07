@@ -12,8 +12,8 @@ each GitHub release.
   check whether an account can post Trial Reels, so an ineligible account just fails at publish
   time. Kickoff now reads the Instagram follower count (Metricool analytics first, then the
   profile) and saves it to memory as `instagram_followers` with a date and source. Twins go out
-  as `TRIAL_REEL` only at the profile's `trial_reel_min_followers` (default 200) or above. Below
-  it, or with no count, the twin skips Instagram (YouTube only) and the main stays a `REEL`.
+  as `TRIAL_REEL` at the profile's `trial_reel_min_followers` (default 200) or above. Below it,
+  or with no count, the twin goes to Instagram as a normal `REEL`.
   New evals cover both skills.
 
 ## v2.1.0 — December 2026
