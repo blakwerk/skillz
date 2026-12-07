@@ -32,15 +32,14 @@ House rules the review will hold you to:
 - **Opinionated, current, honest.** Teach how top practitioners actually do the job now — not
   generic best-practice lists. No fabricated stats; attribute volatile figures and tag them
   verify-quarterly. No engagement-bait tactics, ever.
-- **Publishing ground truth:** skills hand finished content to a scheduling bridge whose
-  capability surface is documented in
-  [tools/integrations/woopsocial.md](tools/integrations/woopsocial.md) — don't contradict that
-  guide. Notably: it publishes and schedules, stores lifetime post analytics for TikTok,
-  LinkedIn, Facebook, Instagram, Pinterest, YouTube, and Bluesky, and does not generate media.
-  Measurement language: read WoopSocial post analytics for those networks; native dashboards
-  for everything else. Never fabricate a number.
-- **Nothing posts without explicit user confirmation.** Side-effect skills keep the safety
-  contract intact.
+- **The bridge is Metricool by default** (WoopSocial is an alternate). Its capability surface is
+  documented in [tools/integrations/metricool.md](tools/integrations/metricool.md) — don't
+  contradict that guide. It publishes, schedules and reports analytics, and does not generate
+  media. Measurement language: read Metricool analytics; native dashboards or GA4/UTM for what
+  it doesn't return. Never fabricate a number.
+- **Auto-publish, never delete.** The user's request is the approval; anything due within 24
+  hours goes in as a draft; nothing is deleted in the bridge. See the ground truths in
+  [AGENTS.md](AGENTS.md).
 
 ## Before you open a PR
 

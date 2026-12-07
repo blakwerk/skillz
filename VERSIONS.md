@@ -6,6 +6,20 @@ version in `.claude-plugin/plugin.json`, `.claude-plugin/marketplace.json`, AND
 tag) on every release so plugin users receive updates; attach freshly built `dist/` ZIPs to
 each GitHub release.
 
+## v2.0.0 — December 2026 (blakwerk fork)
+
+- Forked and renamed to **skillz** (author blakwerk). MIT; the original copyright line stays.
+- **Metricool is the default bridge:** new `tools/integrations/metricool.md`; WoopSocial kept as
+  an alternate. `scheduling-and-queue` and `analytics-and-reporting` rebuilt around it.
+- **New ground truths:** auto-publish (the request is the approval; 24-hour draft rule), never
+  delete, brand facts in project memory.
+- **Three process skills:** `weekly-content-batch` (mixed formats, reel pairs, always through
+  Sunday, never blocks on a question), `schedule-on-metricool`, `review-performance`.
+- Craft skills on the weekly path (`hook-writer`, `carousel-writer`, `caption-writer`,
+  `reels-script`, `batch-content-plan`, `brand-profile`, `voice-builder`) read and write project
+  memory. New `weekly-short-form` pack.
+- Not yet swept: ~95 other skills still mention WoopSocial in passing (next release).
+
 ## v1.0.1 — July 2026
 
 - **Fixed: 70 of 106 skill descriptions exceeded the Agent Skills spec's 1024-character limit**,

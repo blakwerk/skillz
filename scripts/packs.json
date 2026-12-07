@@ -1,6 +1,28 @@
 {
-  "_comment": "Topic pack definitions. Every pack includes brand-profile (foundation) and scheduling-and-queue (the publishing bridge, which pulls in the WoopSocial guide); packs that produce written or spoken content also include voice-builder. Overlap between packs is intentional \u2014 each pack is a complete kit for its use case. Relevant tools/integrations guides are embedded automatically at build time. Skills must match directory names under skills/.",
+  "_comment": "Topic pack definitions. Every pack includes brand-profile (foundation) and scheduling-and-queue (the publishing bridge, which pulls in the WoopSocial guide); packs that produce written or spoken content also include voice-builder. Overlap between packs is intentional — each pack is a complete kit for its use case. Relevant tools/integrations guides are embedded automatically at build time. Skills must match directory names under skills/.",
   "packs": [
+    {
+      "name": "weekly-short-form",
+      "title": "Weekly Short-Form Batch",
+      "description": "The weekly process: plan, write, make, check and auto-publish a week of reels, carousels and images through Metricool, then review what worked.",
+      "skills": [
+        "weekly-content-batch",
+        "schedule-on-metricool",
+        "review-performance",
+        "scheduling-and-queue",
+        "analytics-and-reporting",
+        "brand-profile",
+        "voice-builder",
+        "content-pillars",
+        "idea-generation-and-ideation",
+        "hook-writer",
+        "reels-script",
+        "carousel-writer",
+        "caption-writer",
+        "platform-specs-and-validation"
+      ],
+      "tagline": "Batch day, end to end"
+    },
     {
       "name": "starter",
       "title": "Social Media Starter Kit",
@@ -279,7 +301,7 @@
       "name": "ai-voice-and-music",
       "title": "AI Voice & Music",
       "tagline": "Owned sound: voiceover, music, and stings",
-      "description": "Give your content a voice and a sound: AI voiceover and narration, plus owned brand music, themes, and stings \u2014 with the licensing caveats spelled out.",
+      "description": "Give your content a voice and a sound: AI voiceover and narration, plus owned brand music, themes, and stings — with the licensing caveats spelled out.",
       "skills": [
         "brand-profile",
         "voice-builder",

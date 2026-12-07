@@ -27,7 +27,7 @@
       "input": "Write the captions for this week's posts.",
       "expect": [
         "uses the CTAs in the profile (e.g. KIT signup, link in bio)",
-        "does NOT default to 'save this for later and follow'",
+        "does NOT fall back to the old language-account 'save and follow' caption ending",
         "captions are ASCII plus emoji with no hashtags unless allowed"
       ]
     },
@@ -53,8 +53,8 @@
       "name": "no-language-leftovers",
       "input": "Script this reel about pricing your services.",
       "expect": [
-        "does NOT ask for '10 phrases' or a phrase/English voiceover",
-        "does NOT use a 'How do you say X?' hook pattern",
+        "does NOT ask for a phrase list or a phrase/translation voiceover",
+        "does NOT use the old language-account single-phrase question hook",
         "writes the script with reels-script for this account's topic"
       ]
     },
