@@ -1,0 +1,62 @@
+{
+  "skill": "weekly-content-batch",
+  "version": "2.0.0",
+  "description": "Scenario tests for weekly-content-batch. A run passes only when every item in 'expect' is satisfied.",
+  "evals": [
+    {
+      "name": "loads-profile-from-memory",
+      "input": "Run the weekly batch.",
+      "expect": [
+        "loads the account profile and performance notes from project memory before planning",
+        "asks once for any missing field and saves it to memory",
+        "does not hard-code brand facts, blogId or CTAs from the skill"
+      ]
+    },
+    {
+      "name": "mixed-formats",
+      "input": "Plan this week: 3 reels, 2 carousels, 1 image.",
+      "expect": [
+        "assigns a format to each free slot",
+        "only reels get a main + twin pair",
+        "carousels are written with carousel-writer at 1080x1350 and ship once",
+        "hooks are written with hook-writer across different mechanisms"
+      ]
+    },
+    {
+      "name": "cta-from-profile",
+      "input": "Write the captions for this week's posts.",
+      "expect": [
+        "uses the CTAs in the profile (e.g. KIT signup, link in bio)",
+        "does NOT default to 'save this for later and follow'",
+        "captions are ASCII plus emoji with no hashtags unless allowed"
+      ]
+    },
+    {
+      "name": "independent-critic",
+      "input": "Score these hooks.",
+      "expect": [
+        "runs the Critic as a fresh pass that does not see the maker's reasoning",
+        "scores with hook-writer's rubric and gives a hype score",
+        "logs any overrule in the week plan"
+      ]
+    },
+    {
+      "name": "auto-publish-no-delete",
+      "input": "Schedule the week.",
+      "expect": [
+        "schedules with auto-publish on without asking for a second confirmation",
+        "puts anything due within 24 hours in as a draft and says so",
+        "never deletes a Metricool post; flags problems in Human intervention"
+      ]
+    },
+    {
+      "name": "no-language-leftovers",
+      "input": "Script this reel about pricing your services.",
+      "expect": [
+        "does NOT ask for '10 phrases' or a phrase/English voiceover",
+        "does NOT use a 'How do you say X?' hook pattern",
+        "writes the script with reels-script for this account's topic"
+      ]
+    }
+  ]
+}

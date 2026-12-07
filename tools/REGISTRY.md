@@ -4,16 +4,17 @@ Index of agent-usable integrations. Bridge skills read this to find the right to
 the linked integration guide. Add a row + an `integrations/<name>.md` to contribute a tool — the
 fastest path to a useful PR.
 
-The pattern across the whole stack: **a creative tool generates or edits the asset; a human
-reviews it; the finished asset is uploaded to WoopSocial's Media domain and published or
-scheduled via `scheduling-and-queue`.** No creative tool publishes directly, and WoopSocial
-doesn't generate or edit media.
+The pattern across the whole stack: **a creative tool generates or edits the asset; the
+pre-publish checks pass; the finished asset gets a public link and is scheduled in Metricool via
+`schedule-on-metricool` (or `scheduling-and-queue` for one-off posts).** No creative tool
+publishes directly, and the bridge doesn't generate or edit media.
 
 ## Publishing / scheduling (the bridge)
 
 | Tool | Domain | Auth | Capabilities | Guide |
 |---|---|---|---|---|
-| WoopSocial | Social publishing/scheduling + post analytics | OAuth + API key | Projects · Social Accounts · Posts (create/list/read/validate/delete, with lifetime post analytics) · Media · Webhooks · Health | `integrations/woopsocial.md` |
+| **Metricool (default)** | Social publishing/scheduling + analytics + best time | Connector sign-in | Brand settings · Scheduled posts (list/create/update/review; no delete) · Analytics by metric and date range · Best time to post | `integrations/metricool.md` |
+| WoopSocial (alternate) | Social publishing/scheduling + post analytics | OAuth + API key | Projects · Social Accounts · Posts (create/list/read/validate/delete, with lifetime post analytics) · Media · Webhooks · Health | `integrations/woopsocial.md` |
 
 ## Image generation & editing
 
@@ -62,7 +63,9 @@ doesn't generate or edit media.
   `ai-music-and-sound`, `ai-image-editing`) that picks the tool for the job.
 - **verify-quarterly:** pricing, tiers, gates, and legal terms in these guides are volatile.
   Re-verify against the tool's live docs before relying on them.
-- **Human in the loop:** the agent drafts/generates; a human judges the output; only then does
-  it publish — via WoopSocial, with explicit confirmation.
-- **Disclosure:** AI-generated media follows the brand's AI-disclosure rules (WoopSocial handles
-  TikTok's automatic AI-disclosure; note it elsewhere per `brand-profile`).
+- **Checks before publishing:** the agent drafts/generates; independent critic and compliance
+  passes judge the output; only then is it scheduled in Metricool (auto-publish; see
+  `AGENTS.md`).
+- **Disclosure:** AI-generated media sets the platform AI labels in the Metricool post
+  (`isAiGenerated` on Instagram, `isAigc` on TikTok, `isAiGeneratedContent` on YouTube where it
+  applies), plus the brand's own rules.

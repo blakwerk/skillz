@@ -1,7 +1,9 @@
-# WoopSocial — integration guide
+# WoopSocial — integration guide (alternate bridge)
 
-The canonical reference for any skill that publishes or schedules through WoopSocial. Shared
-infrastructure: bridge skills point here instead of hardcoding API details.
+The reference for any skill that publishes or schedules through WoopSocial. In this fork the
+**default bridge is Metricool** (`integrations/metricool.md`); this guide is kept for users who
+run WoopSocial instead. Where the two differ, the fork's ground truths in `AGENTS.md` win: posts
+the user asked for are scheduled without a second confirmation, and nothing is deleted.
 
 > Exact request/response field schemas live in WoopSocial's live docs — always treat those as
 > the source of truth: docs index `https://docs.woopsocial.com/llms.txt`, plus the OpenAPI
@@ -119,9 +121,11 @@ YouTube, Threads, Bluesky.
    degrade gracefully (don't fake success).
 2. Upload any **Media** (raw bytes).
 3. **Validate** each post before committing.
-4. After explicit user confirmation, **create** the scheduled/published Post(s).
+4. **Create** the scheduled Post(s) the user asked for (the request is the approval; see
+   `AGENTS.md`).
 5. Read back IDs; optionally register a **Webhook** for delivery status.
-6. To change a scheduled post: **delete** + recreate (confirm). Never double-create.
+6. To change a scheduled post the core tools need delete + recreate. This fork never deletes on
+   its own: flag the post for a human to fix instead. Never double-create.
 
 ## Pointers
 
