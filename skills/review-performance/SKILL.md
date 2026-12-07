@@ -36,8 +36,9 @@ At small follower counts, view totals are mostly noise. The useful signals are:
    saves, shares, follows, comments, profile visits and link clicks.
 3. If the account is connected in vidIQ, cross-check retention and skip rate there.
 4. Funnel, only if the profile has one (for example KIT signups from link in bio): count
-   trigger-word comments and read link clicks. Ask the user once for anything no connector
-   reads (signups, DMs, sales).
+   trigger-word comments and read link clicks. Don't wait on the user for anything no connector
+   reads (signups, DMs, sales): mark it "not available", add it to the "Needs you" list, and
+   carry on.
 5. Join each post to its hook-log entry: mechanism, pillar, format, lane, hype score, CTA, pair
    id.
 6. Read every pair: which copy won on each platform at 24 hours and at 7 days, and what

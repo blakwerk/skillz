@@ -36,7 +36,7 @@ how viewers respond — not by follower count. But Reels are not TikToks with a 
 
 ## Step 0 — Read the foundation first
 
-Load `brand-profile.md` and `voice.md`. Voice carries into the spoken script, on-screen text, and
+Load the brand profile and voice from project memory (fall back to `brand-profile.md` and `voice.md` files only if memory has none). Voice carries into the spoken script, on-screen text, and
 caption. Carry guardrails and compliance rules.
 
 ## Step 1 — Lock the concept, goal, and length tier

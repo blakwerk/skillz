@@ -34,7 +34,7 @@ Three principles:
 
 ## Step 0 — Read the foundation first
 
-Load `brand-profile.md` and `voice.md`. Voice applies to every slide (concise) and to the caption.
+Load the brand profile and voice from project memory (fall back to `brand-profile.md` and `voice.md` files only if memory has none). Voice applies to every slide (concise) and to the caption.
 Carry guardrails and any compliance/disclosure rules.
 
 ## Step 1 — Lock the idea, goal, and platform

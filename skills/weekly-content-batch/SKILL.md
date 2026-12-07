@@ -28,12 +28,45 @@ the skills it calls at each step; don't re-derive that craft here.
 Account facts live in the project's memory profile, never in this skill: brand, positioning,
 voice and voice id, CTAs, Metricool `blogId`, time zone, posting slots, networks, formats in
 rotation, licensed music, delivery folder, the "Human intervention" thread, and the performance
-notes. Load them first. Ask once for any missing field, then save it to memory. If there is no
-profile yet, run `brand-profile` (and `voice-builder` if samples exist) and save the result to
-memory.
+notes. Load them first. For a missing field, make a best guess, log it as an assumption and
+carry on (see "Never block on a question"). If there is no profile yet, run `brand-profile`
+(and `voice-builder` if samples exist) from what you can find, and save the result to memory.
 
 If the user says the process changed somewhere else (for example a Notion page), read it and
 follow it where it differs.
+
+## The batch window: always through Sunday
+
+The batch always covers content **up to and including the Sunday that ends the window**,
+because that is when the Claude credits reset.
+
+- **End:** the first Sunday at least 6 days after the run day. A Saturday run ends on the
+  Sunday 8 days later; a Monday run ends on the Sunday 6 days later; a Sunday run ends on the
+  next Sunday.
+- **Start:** the first day after the last day already covered in Metricool, or the run day if
+  nothing is scheduled. So a Saturday run that starts tomorrow covers Sunday through Sunday
+  (8 days, both Sundays included).
+- Fill every free slot in that window; never stop short of the end Sunday.
+- Slots inside the next 24 hours still go in as drafts (Timing rule below) and the notification
+  lists them first.
+
+## Never block on a question
+
+This skill runs unattended (a scheduled task early on Sunday), and the user reviews when they
+can. A question must never hold up the batch.
+
+- **Critical question** (it affects everything, for example a missing CTA or slot time): make
+  the best guess from memory, last week's batch and the profile, log it as an assumption in
+  `week-plan.md`, and carry on.
+- **Question that blocks one format or one post** (for example no b-roll for a reel, a
+  credit spend above the auto-approve line, a design asset missing): skip or draft only that
+  piece. Make and schedule everything else. Save what's needed to finish the blocked piece in
+  the week folder.
+- **Never wait for an answer mid-run.** Collect every question and assumption, and put them in
+  the final notification under "Needs you", each with what was done meanwhile and what
+  happens if the user answers differently.
+- Hard limits still apply: a legal or compliance fail is a kill or a rewrite, never a guess.
+  Spending credits beyond the auto-approve line is never guessed; that piece waits.
 
 ## Global rules
 
@@ -49,14 +82,16 @@ follow it where it differs.
 - **9:16 safe zone** for vertical video: nothing under the right-side buttons; bottom band stays
   dark. Carousels are 1080x1350.
 - **Never use another creator's wording verbatim.** Ideas can be borrowed; wording is ours.
-- **Ask before spending generation credits.** Exception: ElevenLabs voiceover for the weekly
-  batch is auto-approved while the balance is above 50,000 credits. Never post a reel without
-  music unless the user approves.
+- **Generation credits:** ElevenLabs voiceover for the weekly batch is auto-approved while the
+  balance is above 50,000 credits. Any other spend needs the user's yes: hold only the pieces
+  that need it (see "Never block on a question"). Never post a reel without music unless the
+  user approves; a reel without licensed music waits as a draft.
 - **Never reveal anything private** in posts, video or visuals.
 - **Timing:** anything due within 24 hours of the request goes in as a Metricool draft;
   everything else is scheduled with auto-publish on.
-- **Footage:** b-roll comes from the clip library named in the profile. Ask the user for b-roll
-  that doesn't exist there.
+- **Footage:** b-roll comes from the clip library named in the profile. If a reel needs b-roll
+  that doesn't exist there, swap the idea for one the library covers, or hold that reel and
+  list the missing clips under "Needs you".
 - **Honest numbers:** follow `review-performance`'s rules; never invent a metric.
 
 ## Roles
@@ -87,8 +122,10 @@ rotation. Only reels ship as a **main + twin** pair. Routing per network:
 
 1. **Kickoff (Head of Content).**
    - Load the profile and performance notes (Step 0).
-   - `getScheduledPosts` for the next two weeks. Never double-book a slot the user filled.
-   - List the free slots and assign a format to each. Make a week folder in the project files,
+   - Work out the batch window (start date through the end Sunday).
+   - `getScheduledPosts` for the window plus one week. Never double-book a slot the user
+     filled.
+   - List the free slots in the window and assign a format to each. Make a week folder in the project files,
      named by the week's Monday date.
 2. **Review last week (Growth Analyst).** Run `review-performance`. Put its REVIEW block and the
    one thing to lean into at the top of `week-plan.md`. Save new findings to performance memory.
@@ -137,8 +174,9 @@ rotation. Only reels ship as a **main + twin** pair. Routing per network:
 7. **Schedule (Publisher).** Run `schedule-on-metricool` with the routing in
    `references/formats-and-pairs.md`. Test one post, then the rest. Record every post id.
 8. **Notify and log (Head of Content).**
-   - One message to the user: outcome, what went where, what was checked, anything left as a
-     draft, the planner link and the week-plan file.
+   - One message to the user: outcome and the window covered (start date through end Sunday),
+     what went where, what was checked, anything left as a draft, a **"Needs you"** list
+     (questions, assumptions made, pieces held), the planner link and the week-plan file.
    - Append the schedule table (date, slot, format, hooks, post ids) to `week-plan.md`.
    - Add the batch and its post ids to performance memory.
 

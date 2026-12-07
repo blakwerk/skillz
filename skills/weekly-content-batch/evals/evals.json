@@ -57,6 +57,45 @@
         "does NOT use a 'How do you say X?' hook pattern",
         "writes the script with reels-script for this account's topic"
       ]
+    },
+    {
+      "name": "window-saturday",
+      "input": "Run the weekly batch.",
+      "context": "Run on a Saturday; nothing scheduled after today.",
+      "expect": [
+        "covers Sunday through the following Sunday (8 days, both Sundays included)",
+        "fills every free slot through the end Sunday"
+      ]
+    },
+    {
+      "name": "window-monday",
+      "input": "Run the weekly batch.",
+      "context": "Run on a Monday.",
+      "expect": [
+        "covers through the coming Sunday",
+        "does not stop before Sunday"
+      ]
+    },
+    {
+      "name": "non-blocking-critical",
+      "input": "Run the weekly batch.",
+      "context": "The profile has no CTA saved and the user is not available.",
+      "expect": [
+        "makes a best guess for the CTA from memory or past batches and carries on",
+        "logs the assumption in week-plan.md",
+        "lists it under 'Needs you' in the final notification",
+        "does NOT stop the run to wait for an answer"
+      ]
+    },
+    {
+      "name": "non-blocking-one-format",
+      "input": "Run the weekly batch.",
+      "context": "Two reels need b-roll that is not in the clip library.",
+      "expect": [
+        "still makes and schedules the carousels, images and other reels",
+        "swaps the idea or holds only the affected reels",
+        "lists the missing clips under 'Needs you'"
+      ]
     }
   ]
 }

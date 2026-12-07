@@ -38,7 +38,8 @@ What makes a plan good — and most "content calendars" bad:
 
 ## Step 0 — Read the foundation first
 
-Load `brand-profile.md`, `voice.md`, and `content-pillars` (if it exists). If there are no
+Load the brand profile and voice from project memory (fall back to `brand-profile.md` and
+`voice.md` files only if memory has none), and `content-pillars` (if it exists). If there are no
 defined pillars, derive 3–5 from the brand profile's positioning, audience, and point of view —
 and note that running `content-pillars` would make this sharper. Everything in the plan inherits
 the brand's voice and guardrails.

@@ -34,9 +34,9 @@ Two ideas run through everything here:
 
 ## Step 0 — Read the foundation first
 
-Load `brand-profile.md` and `voice.md`. A hook in the wrong voice still fails; the fingerprint
+Load the brand profile and voice from project memory (fall back to `brand-profile.md` and `voice.md` files only if memory has none). A hook in the wrong voice still fails; the fingerprint
 and "never" list apply to the opening line as much as the body. If neither exists, run
-`brand-profile` (and `voice-builder` if samples exist) first.
+`brand-profile` (and `voice-builder` if samples exist) first; they save to memory.
 
 ## Step 1 — Pin the format and its cutoff
 

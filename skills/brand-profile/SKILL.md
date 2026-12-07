@@ -42,8 +42,8 @@ offer, or entered a new market since it was written.
 
 ## Step 1 — Check for an existing profile first
 
-Before asking anything, look for an existing profile (`brand-profile.md` in the user's
-workspace, or context the user already gave). If one exists:
+Before asking anything, look for an existing profile: the brand profile in project memory
+first, then a `brand-profile.md` in the user's workspace, or context the user already gave. If one exists:
 
 1. Load it and hold it in working memory for the rest of the session.
 2. Reflect it back in ~2 lines ("Loaded your profile — B2B payroll tool, dry-witty expert
@@ -115,9 +115,12 @@ Produce `brand-profile.md` using the structure in
 every task, so signal over prose. Then:
 
 - Confirm it back to the user in a short summary and ask for one round of edits.
-- Store `brand-profile.md` with the user's project files — it is the source of truth, and
-  every skill reads it from there. **WoopSocial holds your connected brands and channels for
-  publishing; it does not store this document** — don't claim or attempt to save it there.
+- Save it to **project memory** as the brand profile document — it is the source of truth, and
+  every skill reads it from there. Where there is no project memory, store `brand-profile.md`
+  with the user's project files instead. Account facts the process skills need (Metricool
+  `blogId`, time zone, slots, networks, CTAs, delivery folder) go in the same profile.
+  **Metricool holds the connected brands and channels for publishing; it does not store this
+  document** — don't claim or attempt to save it there.
 
 ## What "great" looks like (self-check before you finish)
 

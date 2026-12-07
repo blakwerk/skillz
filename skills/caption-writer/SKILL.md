@@ -31,7 +31,7 @@ Two principles run through everything here:
 
 ## Step 0 — Read the foundation first (required)
 
-Load `brand-profile.md` and `voice.md` before writing a word. The voice fingerprint, the
+Load the brand profile and voice from project memory (fall back to `brand-profile.md` and `voice.md` files only if memory has none) before writing a word. The voice fingerprint, the
 "never" list, and the brand guardrails are non-negotiable. A caption that doesn't sound like
 them is a failure even if it's clever. If neither exists, run `brand-profile` (and
 `voice-builder` if samples exist) first.
@@ -118,7 +118,7 @@ If the first line is weak, rewrite it before anything else. It's 80% of the resu
 - `linkedin-post-writer`, `thread-writer` — specialized long-form / thread copy.
 - `hashtag-strategy` — for a fuller hashtag system.
 - `cross-platform-repurposing` — adapt one caption across many platforms.
-- `scheduling-and-queue` — push the finished caption to WoopSocial to schedule.
+- `scheduling-and-queue` — schedule the finished caption in Metricool (`schedule-on-metricool` in the weekly batch).
 
 ## References
 
