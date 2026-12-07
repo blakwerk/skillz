@@ -1,7 +1,7 @@
 # AI image editing — integration & engine guide
 
 **What it is:** the edit-routing layer of the stack — inpainting, background removal, upscaling, expand,
-restoration — mapped task-first to the right engine. **The engines edit; the human judges at 100%; WoopSocial
+restoration — mapped task-first to the right engine. **The engines edit; the human judges at 100%; Metricool
 publishes.** Skill: `skills/ai-image-editing/`. Engines shift per release — **verify-quarterly**; test on your
 own images, not benchmarks.
 
@@ -20,8 +20,8 @@ own images, not benchmarks.
 ## The canonical chain (order matters)
 Best source (reshoot beats repair) → repairs/inpainting at native res (upscale FIRST if the source is low-res)
 → background/object edits → **then** upscale (faithful for real photos; creative for art) → master as
-**PNG/TIFF** → platform derivatives → `scheduling-and-queue` → **WoopSocial** (upload media → attach → validate → create post — see `woopsocial.md`).
-WoopSocial does not edit, upscale, or remove backgrounds.
+**PNG/TIFF** → platform derivatives → `scheduling-and-queue` → **Metricool** (public media link → pre-publish checks → createScheduledPost — see `metricool.md`).
+Metricool does not edit, upscale, or remove backgrounds.
 
 ## The honesty gates (the reason this file exists)
 - **The upscaler split:** creative/diffusion upscalers **invent detail that wasn't in the original** — a
@@ -44,4 +44,4 @@ applied.
 Human judges every result · task defines the tool · faithful upscaling for accuracy-critical images · no
 defect concealment, undisclosed body retouching, watermark removal, or provenance stripping · conservative
 face work on real people (the person who knew them judges likeness) · never state an engine capability or term
-as fact without verification · WoopSocial does not edit images.
+as fact without verification · Metricool does not edit images.

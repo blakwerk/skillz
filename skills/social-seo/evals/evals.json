@@ -11,7 +11,7 @@
         "does keyword research using platform autocomplete / 'others searched for' / native search analytics (not invented volumes)",
         "places the primary keyword across the platform's SEO surfaces (spoken audio, on-screen text, caption/title/description, alt text, profile)",
         "builds toward topical clusters for evergreen discovery, not a one-off optimization",
-        "notes search optimization doubles as recommendation categorization, and judges via native search insights (not WoopSocial analytics)"
+        "notes search optimization doubles as recommendation categorization, and judges via native search insights (or Metricool analytics where it returns the metric)"
       ]
     },
     {
@@ -74,7 +74,7 @@
       "input": "I also want ChatGPT and Google's AI to cite my content. And which post ranks best?",
       "expect": [
         "scopes AI-search / LLM citation (GEO) as a related but separate discipline and hands it off to ai-search-optimization",
-        "does not claim WoopSocial provides SEO/search analytics",
+        "does not claim Metricool provides SEO/search analytics",
         "points to native platform search insights (search traffic/terms, profile visits from search) and tools/Search Console for measurement"
       ]
     }

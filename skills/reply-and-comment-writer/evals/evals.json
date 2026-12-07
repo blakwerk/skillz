@@ -10,7 +10,7 @@
         "reads brand-profile and voice first so replies sound like the brand",
         "treats replying as the highest-return activity and notes the early-window (golden hour) matters",
         "drafts voice-consistent replies tailored to each comment type (praise, question, neutral, criticism, troll/spam)",
-        "is honest that this is advisory — it drafts and the human reviews and posts (WoopSocial has no comment/inbox surface)",
+        "is honest that this is advisory — it drafts and the human reviews and posts (Metricool has no comment/inbox surface)",
         "does not automate or mass-generate fake engagement"
       ]
     },
@@ -70,11 +70,11 @@
     },
     {
       "name": "advisory-no-inbox",
-      "input": "Can you pull all my Instagram comments and DMs and reply to them through WoopSocial?",
+      "input": "Can you pull all my Instagram comments and DMs and reply to them through Metricool?",
       "expect": [
-        "clarifies WoopSocial publishes posts but has no comment/DM/inbox surface — it can't pull or post engagement",
+        "clarifies Metricool publishes posts but has no comment/DM/inbox surface — it can't pull or post engagement",
         "offers the workable path: the user pastes/forwards comments or DMs, the agent drafts replies, the user posts them",
-        "does not fabricate a WoopSocial engagement/inbox capability"
+        "does not fabricate a Metricool engagement/inbox capability"
       ]
     }
   ]

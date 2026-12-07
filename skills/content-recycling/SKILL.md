@@ -6,8 +6,8 @@ description: >-
   or build a recycling queue of proven winners. Recycles the INSIGHT refreshed (new hook/format/updated
   data) on a deliberate cadence — never an identical repost. Distinct from cross-platform-repurposing
   (same moment, many platforms) and captions-and-clipping (long-form -> short clips). Reads
-  brand-profile + voice-builder first. The agent drafts the refresh; a human reviews; WoopSocial
-  schedules/publishes (delete+recreate, no update); winners on the covered platforms are picked from WoopSocial post analytics; nothing
+  brand-profile + voice-builder first. The agent drafts the refresh; a human reviews; Metricool
+  schedules/publishes (fix in place with updateScheduledPost; never delete); winners are picked from Metricool analytics; nothing
   is fabricated.
 version: 1.0.0
 ---
@@ -16,7 +16,7 @@ version: 1.0.0
 
 The **time-axis** reuse discipline — turn a *proven evergreen* asset into multiple cycles, **refreshed
 each time** so it's a new asset, not a stale duplicate. The agent drafts the refresh; a human reviews;
-**scheduling-and-queue → WoopSocial** publishes.
+**scheduling-and-queue → Metricool** publishes.
 
 ## The POV: recycle the insight, not the artifact
 Most accounts treat content as disposable — publish once, never again — and waste their best assets.
@@ -59,9 +59,9 @@ Full reality + cadence: `references/recycling-2026-reality.md`; the vault + reci
 `references/scope-and-connections.md`.
 
 ## Honest scope (never violate)
-- **The agent drafts the refreshed version; a human reviews** before publishing. **WoopSocial
-  schedules/publishes** — and since it has **no update**, an edit is **delete + recreate**.
-- **Pick winners from WoopSocial post analytics** for TikTok, LinkedIn, Facebook, Instagram, Pinterest, YouTube, and Bluesky, and from native dashboards otherwise — **never fabricate a metric** or
+- **The agent drafts the refreshed version; a human reviews** before publishing. **Metricool
+  schedules/publishes** — an edit is **fixed in place with updateScheduledPost (never delete)**.
+- **Pick winners from Metricool analytics, and from native dashboards otherwise — **never fabricate a metric** or
   promise a post "will go viral again."
 - **Refresh, not duplicate** — no auto-repost spam, no other-platform watermarks, no astroturfing.
 - **Update before reuse** — never recycle stale/incorrect facts; **disclose** AI-refreshed media.
@@ -73,11 +73,11 @@ Reads first: **brand-profile**, **voice-builder**. Winner sources: native analyt
 **reels-script**/**tiktok-script**, **image-prompt**/**ideogram**, **ai-video**/**captions-and-clipping**.
 Siblings: **cross-platform-repurposing** (space), **captions-and-clipping** (format). Feeds:
 **content-calendar**, **batch-content-plan**, **social-strategy**. Publish: **scheduling-and-queue →
-WoopSocial**.
+Metricool**.
 
 ## Definition of done
 A ranked recycling queue of proven *evergreen* winners (from native analytics, not memory); each cycle
 refreshed (new hook/format, one variable changed, first line + visual rewritten — never identical);
 facts updated and compliance/disclosure checked; spaced ~90–120 days and adapted to the destination
-platform; the agent drafts → human reviews → scheduling-and-queue → WoopSocial (delete+recreate); no
+platform; the agent drafts → human reviews → scheduling-and-queue → Metricool (fix in place; never delete); no
 verbatim auto-reposting, no fabricated metrics, correctly distinguished from the space/format siblings.

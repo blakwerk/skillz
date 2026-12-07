@@ -52,7 +52,7 @@ audience isn't being nurtured.
 - **No guarantees.** You can stack the odds (hook + sends + niche + profile), not guarantee virality.
 - **No shortcuts.** Bought followers and pods are fake engagement that hurt reach and risk the
   account.
-- **No WoopSocial analytics** — all of the above is read from **native Instagram Insights** the user
+- **(Metricool analytics where it returns the metric; native otherwise)** — all of the above is read from **native Instagram Insights** the user
   pulls, or qualitative review.
 
 ---

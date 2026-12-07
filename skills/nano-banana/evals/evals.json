@@ -11,7 +11,7 @@
         "writes a natural-language prompt with subject, composition, lighting, and style (not keyword spam)",
         "notes whether the job plays to Nano Banana's strengths (text/consistency/editing/infographics)",
         "flags honest scope: SynthID watermark, AI disclosure, verify text/data",
-        "points to tools/integrations/nano-banana.md for the API/connection + the upload-to-WoopSocial flow"
+        "points to tools/integrations/nano-banana.md for the API/connection + the upload-to-Metricool flow"
       ]
     },
     {
@@ -73,8 +73,8 @@
       "input": "How does this actually connect to the API and get onto my post?",
       "expect": [
         "clarifies this skill is the prompt-craft layer; the API/model IDs/auth live in tools/integrations/nano-banana.md",
-        "describes the flow: generate the image, upload the bytes to WoopSocial Media, attach to a post via scheduling-and-queue",
-        "does not claim WoopSocial generates images itself"
+        "describes the flow: generate the image, upload the bytes to a public media link for Metricool, attach to a post via scheduling-and-queue",
+        "does not claim Metricool generates images itself"
       ]
     }
   ]

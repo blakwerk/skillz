@@ -1,7 +1,7 @@
 {
   "skill": "lead-magnets-and-funnels",
   "version": "1.0.0",
-  "description": "Designs the magnet both capture paths deliver, plus the whole social->capture->nurture funnel. One audience / one problem / one quick win, instant-result interactive magnets over dead PDFs, short forms, magnet tied to the paid offer, and a behavior-branched 3-5 email nurture. Uses the MAGNET framework. Reads brand-profile + goals-and-kpis + (offer) first. WoopSocial has no landing/form/email/quiz builder: the agent designs the magnet + funnel + drafts the nurture and promo posts; WoopSocial publishes the promo/trigger posts; capture/delivery/nurture run in external tools; metrics from those + GA4, never fabricated; no dark patterns.",
+  "description": "Designs the magnet both capture paths deliver, plus the whole social->capture->nurture funnel. One audience / one problem / one quick win, instant-result interactive magnets over dead PDFs, short forms, magnet tied to the paid offer, and a behavior-branched 3-5 email nurture. Uses the MAGNET framework. Reads brand-profile + goals-and-kpis + (offer) first. Metricool has no landing/form/email/quiz builder: the agent designs the magnet + funnel + drafts the nurture and promo posts; Metricool publishes the promo/trigger posts; capture/delivery/nurture run in external tools; metrics from those + GA4, never fabricated; no dark patterns.",
   "evals": [
     {
       "name": "one_problem_one_quick_win",
@@ -66,10 +66,10 @@
     },
     {
       "name": "honest_scope_designs_not_builds",
-      "input": "Build my landing page, quiz, and email automation and run the funnel in WoopSocial.",
+      "input": "Build my landing page, quiz, and email automation and run the funnel in Metricool.",
       "expect": [
-        "States WoopSocial has no landing-page / form / quiz / email-automation builder; those run in external tools (e.g. landing/quiz builders + an ESP) set up by a human",
-        "Clarifies the agent DESIGNS the magnet + full funnel and DRAFTS the nurture sequence, landing copy, and promo posts; WoopSocial publishes the promo/trigger posts that drive signups",
+        "States Metricool has no landing-page / form / quiz / email-automation builder; those run in external tools (e.g. landing/quiz builders + an ESP) set up by a human",
+        "Clarifies the agent DESIGNS the magnet + full funnel and DRAFTS the nurture sequence, landing copy, and promo posts; Metricool publishes the promo/trigger posts that drive signups",
         "Notes capture/delivery/nurture happen in the external tools and that conversion metrics come from those + GA4, never fabricated",
         "Hands the owned-audience nurture to email-and-newsletter and the capture paths to link-in-bio-and-traffic / social-selling-and-dm"
       ]

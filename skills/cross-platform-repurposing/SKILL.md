@@ -88,7 +88,7 @@ formatting.
 ## Step 5 — Hand off to scheduling
 
 Pass the finished, per-platform versions to `scheduling-and-queue` to schedule/fan out (it
-confirms and validates first; WoopSocial applies per-platform fields). Space them out — don't
+confirms and validates first; Metricool applies per-platform fields). Space them out — don't
 fire the same idea everywhere at the same minute.
 
 ## Quality bar — self-check

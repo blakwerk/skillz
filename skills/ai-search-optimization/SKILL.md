@@ -83,7 +83,7 @@ NAP; a corroborated "the X for Y" position.
 
 Re-run the **audit monthly** (expect a multi-week lag; judge over quarters), optionally add a GEO
 tracking tool, and watch **AI referral traffic** (chatgpt/perplexity referrers). **Never fabricate a
-"share of voice" or citation %.** **No WoopSocial analytics.** Sibling boundary: `social-seo` =
+"share of voice" or citation %.** **(Metricool analytics where it returns the metric; native otherwise).** Sibling boundary: `social-seo` =
 found in platform + Google search; **this** = cited by AI answer engines.
 
 ## Orchestration map
@@ -103,7 +103,7 @@ mentions) · `viral-reverse-engineering` (what gets cited/shared) · `scheduling
 - Did I keep it **authentic** (refuse astroturfing/fake reviews) and **never fabricate** share-of-voice
   numbers?
 - Did I hand the **search/retrieval foundation to `social-seo`**, note GEO **spans the web too**, and
-  use **audit/tools/referral** measurement (no WoopSocial analytics)?
+  use **audit/tools/referral** measurement (Metricool analytics where it returns the metric; native otherwise)?
 
 ## Edge cases & pushback
 
@@ -114,7 +114,7 @@ mentions) · `viral-reverse-engineering` (what gets cited/shared) · `scheduling
 - **"Optimize for AI search" (one thing)** → engines differ (ChatGPT≠Perplexity≠AI Overviews); pick the
   field.
 - **"Is this my TikTok/Google SEO?"** → related but distinct → `social-seo` owns platform/Google search.
-- **"Does WoopSocial track this?"** → no; measure via audit + GEO tools + referral analytics.
+- **"Does Metricool track this?"** → no; measure via audit + GEO tools + referral analytics.
 - **AI-generated content dump** → AI down-weights low-quality AI content; needs human judgment + sources.
 
 ## Related skills

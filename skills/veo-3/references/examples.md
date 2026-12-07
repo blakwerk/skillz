@@ -47,13 +47,13 @@ high-contrast, 9:16." (→ `reels-script` writes the rest of the script around i
 - **8-second clips** — plan short; stitch/scene-extend for longer; hook in the first second.
 - **Async + costly** — iterate at low-res/Fast, finalize the keeper at 4K; off-prompt gens still cost.
 - **Audio = draft** — for branded work, record real VO / license music for the final; verify lip-sync.
-- **SynthID + disclosure** — every clip is watermarked; disclose AI video (EU AI Act, TikTok
-  auto-disclosure); never pass it off as real footage.
+- **SynthID + disclosure** — every clip is watermarked; disclose AI video (EU AI Act, TikTok and Instagram
+  AI labels set in Metricool); never pass it off as real footage.
 - **No real people / no IP** — no real identifiable individuals, copyrighted characters, or brand
   styles you don't own.
 - **Verify** every clip for artifacts before publishing.
-- **Prompt craft only** — API/model IDs/async flow + the *generate → upload to WoopSocial Media →
-  attach* path live in `tools/integrations/veo.md`; WoopSocial doesn't generate video.
+- **Prompt craft only** — API/model IDs/async flow + the *generate → a public media link for Metricool →
+  attach* path live in `tools/integrations/veo.md`; Metricool doesn't generate video.
 
 ---
 

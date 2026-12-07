@@ -2,7 +2,7 @@
 
 The action moved to the inbox (88–90% open rates), but DMs only work as a **response to intent**, never
 as cold outreach. WARMS is the consent-first funnel: earn the trigger, reply warm and fast, deliver value,
-move to an owned channel, stay compliant. The agent designs + drafts; **WoopSocial has no DM surface** —
+move to an owned channel, stay compliant. The agent designs + drafts; **Metricool has no DM surface** —
 it publishes the trigger posts; the DM step is an external official-API tool or a human.
 
 ## W — Wait for the trigger (consent-first)
@@ -31,7 +31,7 @@ it publishes the trigger posts; the DM step is an external official-API tool or 
 
 ## The DM-funnel brief a request should fill
 ```
-TRIGGER: the opt-in CTA ("comment KEYWORD") + the post that carries it (WoopSocial publishes this)
+TRIGGER: the opt-in CTA ("comment KEYWORD") + the post that carries it (Metricool publishes this)
 DM SEQUENCE: warm reply -> deliver value -> capture email -> one next step (within 24h)
 TRIGGER-MATCHED: distinct messages per trigger; personalized; one question each
 HANDOFF: high-intent -> human; relationship -> email (off-platform after 24h)

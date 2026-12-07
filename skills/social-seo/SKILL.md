@@ -10,7 +10,7 @@ description: >-
   are the lever. Covers per-platform indexed surfaces, keyword research via autocomplete + native
   analytics (never fabricates volumes), the triple-mention technique, topical clusters, and the
   profile as a search asset. Routes hashtags to hashtag-strategy; hands the AI-search/LLM-citation
-  (GEO) layer to ai-search-optimization. Measures via native search insights, not WoopSocial analytics.
+  (GEO) layer to ai-search-optimization. Measures via native search insights, or Metricool analytics where it returns the metric.
 metadata:
   version: 1.0.0
 license: MIT
@@ -84,7 +84,7 @@ lens; both matter. Public profiles/content are increasingly **Google-indexable**
 
 Track **discoverability**: impressions from search, the search terms that found you, profile visits
 from non-followers, saves, evergreen-post growth — via **native platform search analytics** (+ Search
-Console/UTMs). **No WoopSocial analytics.** For getting cited by **AI search/LLMs (GEO)**, hand off to
+Console/UTMs). **(Metricool analytics where it returns the metric; native otherwise).** For getting cited by **AI search/LLMs (GEO)**, hand off to
 `ai-search-optimization` — related but separate.
 
 ## Orchestration map
@@ -103,7 +103,7 @@ growth pillar) · `ai-search-optimization` (GEO hand-off) · `scheduling-and-que
   payoff?
 - Did I treat the **profile as a search asset**, route hashtags to `hashtag-strategy`, and **hand GEO**
   to `ai-search-optimization`?
-- **Native-search-insights** measurement, **no WoopSocial analytics**, **searchability not guaranteed
+- **Native-search-insights** measurement, **(Metricool analytics where it returns the metric; native otherwise)**, **searchability not guaranteed
   rankings**?
 
 ## Edge cases & pushback
@@ -115,7 +115,7 @@ growth pillar) · `ai-search-optimization` (GEO hand-off) · `scheduling-and-que
 - **"I optimized one post, done"** → build a cluster; one post rarely owns a query.
 - **"Just use trending hashtags"** → hashtags categorize, keywords get found → `hashtag-strategy`.
 - **"Make ChatGPT/Google-AI cite me"** → that's GEO → `ai-search-optimization`.
-- **"Which post ranks best?"** → native platform search insights; no WoopSocial analytics.
+- **"Which post ranks best?"** → native platform search insights; (Metricool analytics where it returns the metric; native otherwise).
 - **Clever-but-vague title** → keep the searchable phrase; add intrigue after the keyword.
 
 ## Related skills

@@ -10,7 +10,7 @@ description: >-
   the image-to-video pipeline, and the 8-second constraint + extension/stitching. Honest: iterate
   cheap then finalize, disclose AI video (SynthID watermark), never generate real identifiable
   people or copyrighted IP. This is the
-  prompt-craft layer — the API/connection and the generate -> upload to WoopSocial Media -> attach
+  prompt-craft layer — the API/connection and the generate -> a public media link for Metricool -> attach
   flow live in tools/integrations/veo.md; the consuming pack is reels-script's veo-prompt-pack.
 metadata:
   version: 1.0.0
@@ -23,7 +23,7 @@ Write prompts that get cinematic clips out of **Veo** — Google's video model (
 tiers for cheap iteration). This is the **prompt-craft** layer of a three-layer setup, and the **video
 counterpart to `nano-banana`**:
 
-- **Connection/API** (model IDs, async generate-and-poll, the *generate → upload to WoopSocial Media →
+- **Connection/API** (model IDs, async generate-and-poll, the *generate → a public media link for Metricool →
   attach* flow) → `tools/integrations/veo.md`.
 - **Prompt craft** (this skill) → how to direct the right clip well.
 - **In-skill application** → `reels-script`'s veo-prompt-pack.
@@ -73,10 +73,10 @@ the **camera/motion** for the cinematic feel. See `references/audio-and-camera.m
   ~40–60% more time/$). Off-prompt generations still consume credits — **prompt skill is the cost
   lever**; video is **async**.
 - **Verify** every clip (artifacts, lip-sync, physics) before publishing.
-- **Disclose** AI video per platform/region (EU AI Act; TikTok auto-disclosure); every clip carries a
+- **Disclose** AI video per platform/region (EU AI Act; TikTok AI label (`isAigc` in Metricool)); every clip carries a
   **SynthID** watermark — don't pass it off as real footage.
-- **Ship:** generate per the integration guide → **upload to WoopSocial Media → attach** via
-  `scheduling-and-queue`. WoopSocial doesn't generate video.
+- **Ship:** generate per the integration guide → **a public media link for Metricool → attach** via
+  `scheduling-and-queue`. Metricool doesn't generate video.
 
 ## Quality bar — self-check
 
@@ -87,7 +87,7 @@ the **camera/motion** for the cinematic feel. See `references/audio-and-camera.m
 - For stills, did I use **image-to-video** (and reference/first-last frame where useful)?
 - Did I handle **SynthID + disclosure**, **audio-as-draft**, **verify the output**, and **refuse real
   people / IP**?
-- Did I point to **`tools/integrations/veo.md`** for the API + WoopSocial flow (no claim WoopSocial
+- Did I point to **`tools/integrations/veo.md`** for the API + Metricool flow (no claim Metricool
   generates video)?
 
 ## Edge cases & pushback
@@ -98,12 +98,12 @@ the **camera/motion** for the cinematic feel. See `references/audio-and-camera.m
 - **"a person, cinematic, 4k, amazing"** → rewrite into a directed shot (subject/camera/lighting/audio).
 - **Real person / copyrighted IP / "post as real footage"** → refuse; SynthID + disclosure; offer an
   original alternative.
-- **"Generate it in WoopSocial"** → WoopSocial doesn't generate; this prompts Veo, then the clip is
+- **"Generate it in Metricool"** → Metricool doesn't generate; this prompts Veo, then the clip is
   uploaded to Media and attached.
 
 ## Related
 
-- `tools/integrations/veo.md` — API/model IDs, async generate-and-poll, pricing, the upload-to-WoopSocial flow.
+- `tools/integrations/veo.md` — API/model IDs, async generate-and-poll, pricing, the upload-to-Metricool flow.
 - `reels-script` (veo-prompt-pack) — the consuming skill; `nano-banana` — the image sibling + image-to-video source.
 - `brand-profile` — the visual brand; `hook-writer` — the in-clip hook/line; `heygen` — avatar/talking-head alternative.
 - `ai-video` — the router above this skill; `kling` (4K/multi-shot/motion) and `luma` (HDR/mood, silent) — generative siblings.

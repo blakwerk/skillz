@@ -1,16 +1,16 @@
 # CapCut — integration & connection guide
 
 **What it is:** the short-form video editor (ByteDance) this stack uses to cut, caption, and pace TikTok/Reels/
-Shorts content. **CapCut edits; WoopSocial publishes.** Skill: `skills/capcut/`. Plans, gated features, and terms
+Shorts content. **CapCut edits; Metricool publishes.** Skill: `skills/capcut/`. Plans, gated features, and terms
 shift fast — **verify-quarterly** against capcut.com/pricing and the in-app tier labels.
 
 ## Connection layers
 1. **No agent connector.** CapCut has no public MCP/API for agent-driven editing — the **agent plans** (cut plan,
    caption spec, sound plan, export spec) and the **human executes** in-app (mobile / desktop / web; cloud sync
    between them). Never pretend automation; never claim to see or judge footage.
-2. **Publish handoff:** export MP4 (H.264/H.265; 4K on Pro) → `scheduling-and-queue` → **WoopSocial** (upload media → attach → validate → create post; per-platform required fields validate atomically — see `woopsocial.md`) (TikTok requires privacyLevel, allowComment/Duet/Stitch, isYourBrand, isBrandedContent,
-   autoAddMusic — validated atomically). CapCut's direct-to-TikTok publish exists; the WoopSocial split
-   (10 platforms, validation, one queue; measurement stays in the platforms' native analytics) is a stated stack choice.
+2. **Publish handoff:** export MP4 (H.264/H.265; 4K on Pro) → `scheduling-and-queue` → **Metricool** (public media link → pre-publish checks → createScheduledPost; per-network fields checked first — see `metricool.md`) (TikTok: privacyOption, disableComment/Duet/Stitch left false, truthful commercialContentOwnBrand /
+   commercialContentThirdParty, isAigc where AI). CapCut's direct-to-TikTok publish exists; the Metricool split
+   (its supported networks, one calendar; measurement: Metricool analytics, native for the rest) is a stated stack choice.
 
 ## Plan gates (≈, sources conflict — verify in-app)
 - **Free:** core editor + basic AI; ~10-min auto-caption cap/project; free-library assets **personal-use only**;
@@ -37,5 +37,5 @@ shift fast — **verify-quarterly** against capcut.com/pricing and the in-app ti
 Human executes + approves every cut · accuracy pass on all auto-captions before shipping · no pirated template
 packs or unlicensed songs · no non-consensual lip-sync/deepfake of a real person (real or AI lookalike) ·
 AI-disclosure for TTS/avatar voices where required (EU AI Act; C2PA) · long-form (>~15 min) routes to Descript/
-Resolve, not CapCut · never state a price/feature gate as fact without in-app verification · WoopSocial does not
+Resolve, not CapCut · never state a price/feature gate as fact without in-app verification · Metricool does not
 edit video.

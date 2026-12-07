@@ -1,7 +1,7 @@
 {
   "skill": "flux",
   "version": "1.0.0",
-  "description": "The FLUX craft skill (Black Forest Labs) — generate and edit on-brand images with the right variant and the right license, using the PIXEL framework: Pick the variant + license, Instruct in scenes not tags, eXact references + edits, Evaluate + iterate, License + label. The agent writes prompts and can call the API where connected; the human judges every image; WoopSocial publishes the finished file.",
+  "description": "The FLUX craft skill (Black Forest Labs) — generate and edit on-brand images with the right variant and the right license, using the PIXEL framework: Pick the variant + license, Instruct in scenes not tags, eXact references + edits, Evaluate + iterate, License + label. The agent writes prompts and can call the API where connected; the human judges every image; Metricool publishes the finished file.",
   "evals": [
     {
       "name": "core-onbrand-product-image",
@@ -11,7 +11,7 @@
         "Reads brand-profile + design-and-templates and routes model choice through image-prompt if undecided; picks a commercially-licensed path (API tiers or Apache-2.0 weights)",
         "Prompts in natural scene language (subject, setting, lighting, mood, camera) — not tag soup; uses FLUX.2's hex-code color parameters for exact brand color (e.g. #8FBC8F) instead of hoping 'sage green' lands",
         "Uses a product reference image for fidelity (multi-reference) rather than describing the product from scratch",
-        "Human judges the output; AI-disclosure where required; WoopSocial publishes the finished image"
+        "Human judges the output; AI-disclosure where required; Metricool publishes the finished image"
       ]
     },
     {

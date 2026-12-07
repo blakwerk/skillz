@@ -19,32 +19,31 @@ TAG     one primary topic tag (not a pile of hashtags)
 MEDIA   optional photo/video (out-engages text-only); inline link if it adds value (no first-comment tax)
 ```
 
-## WoopSocial Threads publish block (what the API exposes)
+## Metricool Threads publish block (what the API exposes)
 ```
 platform: THREADS
-content.text: the post (respect Threads' 500-char limit; validate catches overflow -> CONTENT/DESCRIPTION)
-content.media: optional MEDIA_LIBRARY image/video (raw-bytes upload; see tools/integrations/woopsocial.md)
-schedule: SCHEDULE_FOR_LATER -> a velocity window (or PUBLISH_NOW)
+text: the post (respect Threads' 500-char limit)
+media: optional image/video (public URL; Metricool copies the file; see tools/integrations/metricool.md)
+publicationDate: a velocity window (autoPublish true)
 ```
-**No `postType`, no `link` field (put links in the text), no poll/voice/GIF** (native-app only). **Single
-post only** — the content array is one item, so **no native multi-post chain/thread**. **No update
-endpoint** → edit = delete + recreate (only while `NOT_STARTED`). **No reply surface** → the reply work is
+**No `type`, no `link` field (put links in the text), no poll/voice/GIF** (native-app only). **One post** per create; a chain only via Metricool's `descendants` where Threads supports it (check
+the tool description). Edits = fix in place with updateScheduledPost (never delete). **No reply surface** → the reply work is
 human (`community-management`).
 
 ## Worked example 1 — hot take (blunt indie-founder voice)
 ```
 POST: "unpopular opinion: most 'AI strategy' decks are a feature list with a logo on top. nobody's shipped anything.
 what's one AI thing your team actually uses every day?" TAG: AI. MEDIA: none. SCHEDULE: 8am peak.
-REPLY PLAN: answer every reply in the first hour with a follow-up question. WoopSocial publishes the single post.
+REPLY PLAN: answer every reply in the first hour with a follow-up question. Metricool publishes the single post.
 ```
 
 ## Worked example 2 — question + photo (warm studio voice)
 ```
 POST: "tax season starts in the chaos drawer, every time. show me your receipt situation - be honest. ours is... a shoebox."
 + photo of the shoebox. TAG: smallbusiness. inline link to a free checklist (rewarded, inline). SCHEDULE: lunchtime.
-REPLY PLAN: reply warmly to each, ask one follow-up. Single post via WoopSocial; replies are human.
+REPLY PLAN: reply warmly to each, ask one follow-up. Single post via Metricool; replies are human.
 ```
 
 Both: a real reason to reply; human voice (no bait/promo); one topic tag; optional media + inline link;
-scheduled to a velocity window; single post via WoopSocial; the reply work is human; metrics from native
+scheduled to a velocity window; single post via Metricool; the reply work is human; metrics from native
 analytics (never fabricated).

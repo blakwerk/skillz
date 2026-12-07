@@ -49,8 +49,8 @@ reference. **Cover brief:** frame at 0:00 with the "$200/mo" text visible, cente
 
 **Muted check:** numbers + labels carry it silently; captions burned in, safe-zone placed.
 **Rewatch trigger:** three tools in 20 seconds — one watch isn't enough to note them all.
-**Veo note:** b-roll only, per `veo-prompt-pack.md`; AI-labeling per Meta's rules (manual — not
-auto-disclosed on Instagram). Export clean, no watermarks.
+**Veo note:** b-roll only, per `veo-prompt-pack.md`; AI label set in the Metricool post
+(`isAiGenerated`) per Meta's rules. Export clean, no watermarks.
 
 ---
 

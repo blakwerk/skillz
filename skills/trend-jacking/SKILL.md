@@ -82,7 +82,7 @@ trends ship in hours (see `references/the-remix.md`).
 - Was I **honest about live discovery** (didn't fake knowing what's trending now)?
 - Did I **refuse cleanly** if it failed safety, with a safer alternative where one exists?
 - Is this a **portion of the mix** (reactive), not the whole identity?
-- **No analytics claims** WoopSocial can't back?
+- **No analytics claims** Metricool can't back?
 
 ## Edge cases & refusals
 

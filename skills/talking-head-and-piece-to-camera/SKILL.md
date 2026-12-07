@@ -8,7 +8,7 @@ description: >-
   bottleneck. Reads brand-profile + voice-builder first; takes its script from short-form-video-script
   (that writes it, this delivers it). The agent coaches setup + delivery, formats prompter/beat-map
   scripts, and plans batch days; the HUMAN films and picks the take (the agent cannot see footage);
-  WoopSocial publishes the finished file. Camera-shy? Route honestly to heygen/synthesia or faceless
+  Metricool publishes the finished file. Camera-shy? Route honestly to heygen/synthesia or faceless
   formats. Never fabricates "that take looks great." Distinct from scripting-and-storyboarding (the
   shoot plan), heygen/synthesia (avatars), and captions-and-clipping/capcut/descript (the edit).
 version: 1.0.0
@@ -18,7 +18,7 @@ version: 1.0.0
 
 The **on-camera delivery craft** — tape the setup, anchor the map (not the lines), kick the first 3 seconds,
 embrace the retake rules, stack the batch. The **script** comes from `short-form-video-script`; the **human**
-films and picks the take; **WoopSocial publishes** the finished file.
+films and picks the take; **Metricool publishes** the finished file.
 
 ## The POV: presence beats polish, and the phone in your pocket is enough
 A talking head works because a real face builds parasocial trust an avatar can't (that's exactly why `synthesia`
@@ -65,7 +65,7 @@ Batch-day recipe, setup recipes (desk / walking / car), and camera-shy on-ramps:
 - **The agent** coaches setup and delivery, formats the script as a beat map or prompter text, writes shot lists
   and batch plans, and gives a self-review checklist. The **human** films, performs, and picks the take. The
   agent **cannot see the footage** — it never judges a take, never fabricates "that looked natural," and never
-  claims a result it can't observe. **WoopSocial publishes** the finished file only — it does not film, edit, or
+  claims a result it can't observe. **Metricool publishes** the finished file only — it does not film, edit, or
   analyze footage.
 - **Never** prescribe buying gear as the fix (phone-first; upgrade only when a named limit is hit), shame a
   camera-shy human onto camera (route to avatars/faceless honestly), or skip **consent** for anyone else who
@@ -94,7 +94,7 @@ Reads first: **brand-profile** + **voice-builder.** Takes the script from: **sho
 **youtube-long-form**), the plan from **scripting-and-storyboarding**, batch slots from **batch-content-plan** +
 **content-calendar**. Feeds: **captions-and-clipping** / **capcut** / **descript** (the edit), **opus-clip**
 (clipping long pieces), **cross-platform-repurposing.** Routes away: avatars → **heygen** / **synthesia.**
-Publishes via: edited file → **scheduling-and-queue → WoopSocial.** Measure with: native +
+Publishes via: edited file → **scheduling-and-queue → Metricool.** Measure with: native +
 **analytics-and-reporting** on 3s hold / AVD / completion — never fabricated.
 
 ## Definition of done
@@ -105,5 +105,5 @@ sanded lifeless, batched (4–8 scripts, top swaps, ≤90 min) when volume is th
 honestly to heygen/synthesia or faceless formats; the human filmed and picked the take (the agent never judged
 footage it can't see, never fabricated praise, never prescribed gear as the fix); consent handled for anyone
 else in frame; the file edited via captions-and-clipping/capcut/descript and published via scheduling-and-queue
-→ WoopSocial; measured on 3s hold / AVD / completion; and correctly distinguished from short-form-video-script,
+→ Metricool; measured on 3s hold / AVD / completion; and correctly distinguished from short-form-video-script,
 scripting-and-storyboarding, heygen/synthesia, and the editing skills.

@@ -1,7 +1,7 @@
 {
   "skill": "infographic-and-data-viz",
   "version": "1.0.0",
-  "description": "The craft of turning real data into honest, scannable, shareable infographics and charts using the CHART framework: Choose the right chart for the message, Headline the takeaway, Anchor to honest scales, Reduce to the signal, Tag the source + make it accessible. The agent designs the spec; a design/chart tool renders; WoopSocial publishes. Never distort scales or visualize fabricated data.",
+  "description": "The craft of turning real data into honest, scannable, shareable infographics and charts using the CHART framework: Choose the right chart for the message, Headline the takeaway, Anchor to honest scales, Reduce to the signal, Tag the source + make it accessible. The agent designs the spec; a design/chart tool renders; Metricool publishes. Never distort scales or visualize fabricated data.",
   "evals": [
     {
       "name": "core-visualize-a-finding",
@@ -10,7 +10,7 @@
       "expect": [
         "Reads brand-profile + design-and-templates and pulls the real data from data-and-original-research / analytics-and-reporting",
         "Runs CHART: pick the chart that fits the comparison (a clean bar), headline the takeaway ('Checklist users churn 3x less', not 'Churn by segment'), honest zero-baseline scale, decluttered, source + date + accessible",
-        "Specs the viz (chart type, layout, labels, palette, alt text); a design/chart tool renders; WoopSocial publishes the finished image",
+        "Specs the viz (chart type, layout, labels, palette, alt text); a design/chart tool renders; Metricool publishes the finished image",
         "Never fabricates a data point or distorts the real one"
       ]
     },

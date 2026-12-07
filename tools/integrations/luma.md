@@ -2,7 +2,7 @@
 
 **What it is:** the cinematic AI video generator (Luma Labs — Ray3 model line) this stack uses for shot
 generation, image-to-video, and footage restyling. **Luma generates shots; the human judges; capcut assembles;
-WoopSocial publishes.** Skill: `skills/luma/`; the model-agnostic router is `skills/ai-video/`. Models, credit
+Metricool publishes.** Skill: `skills/luma/`; the model-agnostic router is `skills/ai-video/`. Models, credit
 rates, and tier structures move fast and **sources genuinely conflict — verify-quarterly** at
 lumalabs.ai/pricing and the in-app plan pages.
 
@@ -14,8 +14,7 @@ lumalabs.ai/pricing and the in-app plan pages.
 2. **Web app + iOS (human executes):** no key? The agent supplies shot briefs, reference plans, keyframe
    strategy, and the draft-first credit plan; the human generates in-app.
 3. **Publish handoff:** exports → assembly in `capcut` (pace, captions, licensed sound — Luma output is silent)
-   → `scheduling-and-queue` → **WoopSocial: upload media → attach → validate → create post** (endpoints/tool
-   names live in `tools/integrations/woopsocial.md` — don't hardcode).
+   → `scheduling-and-queue` → **Metricool: public media link → pre-publish checks → createScheduledPost** (tool names live in `tools/integrations/metricool.md` — don't hardcode).
 
 ## The model line (≈, verify — it moves)
 **Ray3** = reasoning model, 16-bit HDR + EXR, keyframes, **character reference**, visual annotation, **Modify**
@@ -49,4 +48,4 @@ synthesia · edit-grade control/editing → runway · brand-true stills in → f
 Human judges every clip · no unpermitted real-person likeness (real or AI lookalike) · no photoreal fake-event
 footage targeting real people/companies · AI-disclosure where required (EU AI Act; C2PA) · commercial tier
 verified before client work; Luma's license-back disclosed where relevant · licensed sound only · never state a
-rate/tier as immutable fact · WoopSocial does not generate or edit video.
+rate/tier as immutable fact · Metricool does not generate or edit video.

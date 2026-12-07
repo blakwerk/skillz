@@ -36,7 +36,7 @@ non-negotiable spine running through all four.
 ## The spine: consent + disclosure (never optional)
 - **Only consented avatars** — your own twin, a consented person, stock, or licensed talent. Never a
   real non-consenting person (deepfake). HeyGen requires consent verification; enforce it yourself.
-- **Always disclose** the avatar is AI (EU AI Act transparency; TikTok auto-disclosure; YouTube
+- **Always disclose** the avatar is AI (EU AI Act transparency; TikTok AI label (`isAigc` in Metricool); YouTube
   Altered-Content). Disclose in caption and/or on-screen.
 
 ## Don't lean on one twin

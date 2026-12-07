@@ -1,7 +1,7 @@
 # Descript — integration & connection guide
 
 **What it is:** the text-based talk-content editor (podcasts, interviews, talking-head, courses) in this stack.
-**Descript edits; WoopSocial publishes** the social exports; podcast RSS hosting is separate. Skill:
+**Descript edits; Metricool publishes** the social exports; podcast RSS hosting is separate. Skill:
 `skills/descript/`. Plans/credits changed hard in Sept 2025 — **verify-quarterly** at descript.com/pricing and
 the in-app meters; treat pre-2025 reviews as stale.
 
@@ -12,7 +12,7 @@ the in-app meters; treat pre-2025 reviews as stale.
 2. **In-app (human executes):** no connection? The agent writes the cut list (transcript-anchored), Underlord
    prompts, the Overdub decision, and the export/repurpose plan; the human executes on desktop (macOS/Windows) or
    web (near-parity in 2026; cloud sync; **cloud-dependent — no offline editing**).
-3. **Publish handoff:** exports (episode, clips, captions) → `scheduling-and-queue` → **WoopSocial** (upload media → attach → validate → create post; per-platform required fields validate atomically — see `woopsocial.md`). RSS/podcast hosts are outside WoopSocial — the human publishes there.
+3. **Publish handoff:** exports (episode, clips, captions) → `scheduling-and-queue` → **Metricool** (public media link → pre-publish checks → createScheduledPost; per-network fields checked first — see `metricool.md`). RSS/podcast hosts are outside Metricool — the human publishes there.
 
 ## Plan gates (≈, sources conflict — verify in-app)
 - **The Sept 2025 overhaul:** transcription-minutes → **media minutes** (ALL imported media counts) + **AI
@@ -40,5 +40,5 @@ purpose) · Eye Contact patches an off-camera read, not delivery (→ talking-he
 ## Hard lines
 Human verifies by ear + approves every cut (and owns the final cut of anyone else's words) · interview edits
 preserve meaning + clip context · own-voice-only cloning, disclosed where required · accuracy pass before
-captions ship · never state tiers/credits as fact without in-app verification · WoopSocial does not edit media
+captions ship · never state tiers/credits as fact without in-app verification · Metricool does not edit media
 or host podcasts.

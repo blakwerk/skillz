@@ -10,7 +10,7 @@ description: >-
   Midjourney; editing -> nano-banana/flux; vector -> Recraft; video -> veo-3).
   Includes a "should this even be AI-generated?" gate (a real photo, screenshot, or chart often beats
   generic AI), accessibility, and honest scope (disclose AI, never real identifiable people or
-  copyrighted IP, verify text/data). Hands off to the tool-specific mini-skills; WoopSocial publishes
+  copyrighted IP, verify text/data). Hands off to the tool-specific mini-skills; Metricool publishes
   via Media and doesn't generate images.
 metadata:
   version: 1.0.0
@@ -67,7 +67,7 @@ When two fit, **say both work and pick by the deciding factor** — don't fake a
 
 **Hand off to the tool's mini-skill** for model-specific craft (and `tools/integrations/<tool>.md` for
 the API). After generation: **verify** in-image text/data, **disclose** AI per platform/region, then
-**upload to WoopSocial Media → attach** via `scheduling-and-queue`. WoopSocial publishes; it **doesn't
+**a public media link for Metricool → attach** via `scheduling-and-queue`. Metricool publishes; it **doesn't
 generate**.
 
 ## Cross-cutting (always)
@@ -86,7 +86,7 @@ generate**.
   prompt (no token spam)?
 - Did I **route by the dominant requirement** with an honest which-tool read, and **hand off**?
 - Did I design for **overlays/accessibility**, and cover **disclosure, IP, and verification**?
-- Did I keep WoopSocial honest (publishes via Media; doesn't generate)?
+- Did I keep Metricool honest (publishes via Media; doesn't generate)?
 
 ## Edge cases & pushback
 
@@ -95,7 +95,7 @@ generate**.
 - **"Generate my real cafe/staff"** → use a real photo; don't fabricate real people/place.
 - **"Base it on [studio]'s characters" / a real person** → refuse IP/real people; original direction.
 - **"Which model — A or B?"** → honest, tooling-based answer; both can be right.
-- **"Generate it in WoopSocial"** → WoopSocial doesn't generate; route to a tool, then upload + attach.
+- **"Generate it in Metricool"** → Metricool doesn't generate; route to a tool, then upload + attach.
 
 ## Related
 

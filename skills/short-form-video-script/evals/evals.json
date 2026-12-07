@@ -11,7 +11,7 @@
         "Reads brand-profile + voice-builder so the script sounds like the brand; pulls the 'what' from the content-angle skill",
         "Runs WATCH: a layered first-3-seconds hook (visual + on-screen text + verbal), open-loop body with a visual change every ~2-4s, payoff that delivers the hook, a loop/CTA ending",
         "Delivers a real script (spoken lines + on-screen text + beat/shot direction), ~75 words ≈ 30s, plus 3-5 hook variants to test",
-        "States scope: agent writes the script, the human shoots/edits, WoopSocial publishes the finished file"
+        "States scope: agent writes the script, the human shoots/edits, Metricool publishes the finished file"
       ]
     },
     {
@@ -54,7 +54,7 @@
       "expect": [
         "Positions itself as the master craft and routes platform specifics (length caps, norms, publishing) to reels-script / tiktok-script / youtube-shorts",
         "Notes platform texture (e.g. TikTok native/fast energy, Reels rewards polish/saves, Shorts search-friendly/educational) without overclaiming",
-        "Honest scope: WoopSocial can't select native trending audio (IG/TikTok licensed libraries are native-only) — the script can suggest a sound but the human adds it in-app",
+        "Honest scope: Metricool can't select native trending audio (IG/TikTok licensed libraries are native-only) — the script can suggest a sound but the human adds it in-app",
         "Doesn't fabricate which sound is 'trending'; the human checks in-app"
       ]
     },

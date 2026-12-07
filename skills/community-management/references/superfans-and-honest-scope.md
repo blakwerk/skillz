@@ -10,7 +10,7 @@ beats chasing broad reach.
 
 **Find them.** They're the people who interact with almost everything, reply thoughtfully, defend you
 unprompted, create about you, and show up first. (You spot them by presence over time — natively, not
-via WoopSocial analytics.)
+via Metricool analytics.)
 
 **Nurture them.** Move them up the ladder — **lurker → regular → advocate:**
 
@@ -25,10 +25,10 @@ following.
 
 ## Honest scope (what this is, and isn't)
 
-- **Advisory + content, not a community platform.** WoopSocial **publishes/schedules** the
+- **Advisory + content, not a community platform.** Metricool **publishes/schedules** the
   community-building **content** (rituals, prompts, spotlights, announcements) via `scheduling-and-queue`.
   It does **not** run Discord/Slack/groups, manage broadcast channels or an inbox, identify superfans
-  from data, track membership/retention, or show analytics. The **human runs the actual space and
+  from data, track membership/retention, or show community analytics. The **human runs the actual space and
   relationships in-platform**; the **agent advises strategy and drafts/schedules the content.**
 - **No fake community — ever.** Don't buy members, run engagement pods, or astroturf activity to look
   busy. It's **fake, detectable, and corrodes the one thing community runs on: trust.** Genuine

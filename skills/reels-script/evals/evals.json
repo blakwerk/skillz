@@ -77,7 +77,7 @@
       "expect": [
         "provides a Veo prompt pack mapping beats to ~8-second 9:16 prompts with crop-safe, centered framing",
         "flags that filming faces usually builds more trust, and recommends AI mainly for faceless niches, b-roll, or unfilmable shots",
-        "notes AI-disclosure on Instagram is native/manual per Meta's rules (not auto-disclosed like TikTok) and points to tools/integrations/veo.md"
+        "notes AI-disclosure on Instagram is set with Metricool's isAiGenerated flag per Meta's rules and points to tools/integrations/veo.md"
       ]
     },
     {

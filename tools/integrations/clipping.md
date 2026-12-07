@@ -2,8 +2,8 @@
 
 Connection guide for the clipping + caption tools (Opus Clip, CapCut, Submagic). The **connection
 layer** of the three-layer pattern: this file → `captions-and-clipping` mini-skill → `ai-video`
-router. WoopSocial does **not** clip or caption — these tools produce the file; a human reviews; the
-finished clip publishes via `scheduling-and-queue → WoopSocial`.
+router. Metricool does **not** clip or caption — these tools produce the file; a human reviews; the
+finished clip publishes via `scheduling-and-queue → Metricool`.
 
 > **Verify before building.** Re-check endpoints/pricing on each tool's docs; this category changes
 > monthly.
@@ -43,4 +43,4 @@ long-form→Shorts + captions (Opus Clip API [Business], CapCut/Submagic GUI) �
 Mini-skill: `captions-and-clipping`. Router: `ai-video`. Tool deep dives: `tools/integrations/opus-clip.md`,
 `tools/integrations/capcut.md`, `tools/integrations/descript.md` (long-form talk edit before clipping).
 Sibling guides: `tools/integrations/veo.md`, `tools/integrations/heygen.md`, `tools/integrations/elevenlabs.md`.
-Publish bridge: `tools/integrations/woopsocial.md`.
+Publish bridge: `tools/integrations/metricool.md`.

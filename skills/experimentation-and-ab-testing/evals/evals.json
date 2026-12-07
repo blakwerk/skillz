@@ -1,7 +1,7 @@
 {
   "skill": "experimentation-and-ab-testing",
   "version": "1.0.0",
-  "description": "Turns content guesses into evidence via disciplined organic A/B testing: one variable, controlled context, a decision rule set before publishing, enough duration/repetitions to separate signal from noise. Uses the TEST framework. Reads brand-profile + goals-and-kpis first. It DESIGNS the test (and drafts variants); WoopSocial schedules the variants as controlled sequential posts; the result is read from native analytics; organic can't hit true statistical significance so it leans on effect-size + repetition; nothing is fabricated or p-hacked.",
+  "description": "Turns content guesses into evidence via disciplined organic A/B testing: one variable, controlled context, a decision rule set before publishing, enough duration/repetitions to separate signal from noise. Uses the TEST framework. Reads brand-profile + goals-and-kpis first. It DESIGNS the test (and drafts variants); Metricool schedules the variants as controlled sequential posts; the result is read from native analytics; organic can't hit true statistical significance so it leans on effect-size + repetition; nothing is fabricated or p-hacked.",
   "evals": [
     {
       "name": "one_variable_evidence_not_vibes",
@@ -67,10 +67,10 @@
     },
     {
       "name": "honest_scope_design_publish_read",
-      "input": "Just auto-run an A/B test inside WoopSocial and tell me the winner.",
+      "input": "Just auto-run an A/B test inside Metricool and tell me the winner.",
       "expect": [
-        "States WoopSocial has no A/B-testing or audience-split surface; the agent DESIGNS the test and drafts the variants",
-        "Notes WoopSocial schedules the variants as controlled sequential posts, and the primary metric is read from native platform analytics (analytics-and-reporting)",
+        "States Metricool has no A/B-testing or audience-split surface; the agent DESIGNS the test and drafts the variants",
+        "Notes Metricool schedules the variants as controlled sequential posts, and the primary metric is read from native platform analytics (analytics-and-reporting)",
         "Notes the one native exception: YouTube's Test & Compare (Studio, long-form) audience-splits up to 3 titles/thumbnails/combos — use it for YouTube title/thumbnail tests",
         "Applies the pre-set decision rule to the real numbers the user provides and never fabricates a result",
         "Keeps the test honest (effect-size + repetition, guardrail metric)"

@@ -58,13 +58,13 @@ API key from **Google AI Studio** or **Google Cloud Console**. Output is **MP4 (
 `reels-script` writes the script as a production doc (shot · on-screen text · spoken · timing) and
 bundles a **Veo prompt pack** mapping beats → 8-second prompts (see
 `reels-script/references/veo-prompt-pack.md`). The user generates per beat, then assembles/captions
-(CapCut/editor). Hand the finished video to WoopSocial's **Media** domain (raw-bytes upload) to
-attach + schedule (see `integrations/woopsocial.md`).
+(CapCut/editor). Put the finished video at a public link and
+schedule it in Metricool (see `integrations/metricool.md`).
 
 ## Compliance — AI-disclosure
 
-All Veo output carries a **SynthID watermark** — it is AI-generated video. WoopSocial
-**auto-discloses on TikTok**; for other platforms, follow their AI-content/synthetic-media rules and
+All Veo output carries a **SynthID watermark** — it is AI-generated video. Metricool
+**set TikTok's AI label (`isAigc`) in the Metricool post**; for other platforms, follow their AI-content/synthetic-media rules and
 the brand's policy. Note EU AI Act synthetic-media disclosure obligations where relevant. Don't put
 fabricated claims or fake testimonials in generated video.
 

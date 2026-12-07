@@ -7,9 +7,9 @@ description: >-
   "plan the week," "fill my calendar," or wants many posts planned at once in one sitting.
   Reads brand-profile, voice, and content-pillars first, and produces a brief for each post that
   the content skills (caption-writer, reels-script, hook-writer) execute. As a BRIDGE skill it
-  then confirms and hands the batch to scheduling-and-queue. Builds a balanced mix — never
+  then hands the batch to scheduling-and-queue (auto-publish). Builds a balanced mix — never
   all-promotion — matched to the user's real capacity. Suggests cadence but does not claim
-  analytics-based timing (not a best-time model). For the ongoing recurring
+  analytics-based timing (Metricool best-time output is labelled as its model). For the ongoing recurring
   system — which pillars/formats post on which days, the living "content calendar" — use
   content-calendar; this skill fills one specific period of that system with actual post briefs.
 metadata:
@@ -87,10 +87,11 @@ adapt one piece across platforms (tailored, never copy-pasted) and recycle everg
 This multiplies output without multiplying effort — and it's what makes the capacity math work.
 (`cross-platform-repurposing` does this at depth.)
 
-## Step 6 — Confirm, then schedule (bridge)
+## Step 6 — Schedule (bridge)
 
-This is a bridge skill, so the same rule as all bridges applies: **don't schedule anything
-without explicit confirmation.**
+This is a bridge skill, so the bridge rules apply (see `AGENTS.md`): the user's request to plan
+and schedule is the approval, posts go in with auto-publish on, nothing is ever deleted, and on a
+hand-made request anything due within 24 hours goes in as a draft.
 
 - Present the plan as a clear calendar the user can review and edit.
 - Hand the batch to `scheduling-and-queue` to check and schedule (auto-publish; the user's
@@ -107,7 +108,7 @@ without explicit confirmation.**
 - Is the volume **realistic** for the user's capacity?
 - Is **every slot a real brief** a content skill could execute as-is?
 - Is **repurposing** used so it's sustainable?
-- Did it **confirm before scheduling**, and degrade gracefully if not connected?
+- Did it schedule only what the user asked for, with auto-publish, and degrade gracefully if not connected?
 - No **analytics/best-time** claims invented.
 
 ## Edge cases

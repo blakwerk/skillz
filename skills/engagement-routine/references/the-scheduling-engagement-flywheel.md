@@ -1,7 +1,7 @@
 # The Scheduling ↔ Engagement Flywheel
 
 The honest answer to "I don't have time to engage": **you find the time by scheduling your content.**
-This is also the cleanest, truthful WoopSocial tie-in.
+This is also the cleanest, truthful Metricool tie-in.
 
 ## The trap
 
@@ -14,7 +14,7 @@ which leaves the highest-return activity (replying) undone.
 The order of operations that frees the time:
 
 1. **Batch your content** in one sitting (→ `batch-content-plan`) instead of daily scrambles.
-2. **Schedule the queue** via WoopSocial (→ `scheduling-and-queue`) so publishing is handled and your
+2. **Schedule the queue** via Metricool (→ `scheduling-and-queue`) so publishing is handled and your
    brand stays present even on off-days.
 3. **Spend the reclaimed time on genuine engagement** — the routine in
    `the-daily-and-weekly-routine.md`.
@@ -38,16 +38,16 @@ Schedule posts for windows **you can actually be present** for the first ~15–2
 golden-hour pass is built into the plan, not a surprise. (Pick times your audience is active *and* you
 can show up.)
 
-## The honest WoopSocial boundary
+## The honest Metricool boundary
 
-WoopSocial is the **scheduling/publishing** half of the flywheel — that's its real, verified role:
+Metricool is the **scheduling/publishing** half of the flywheel — that's its real, verified role:
 
 - It **publishes and schedules** posts (and validates them) — use `scheduling-and-queue`.
 - It has **no comment/DM/inbox surface** — it **cannot pull comments or DMs, or post replies.** The
   **human engages in-app** via the platform's native notifications/inbox; the **agent drafts** the
   replies/comments (→ `reply-and-comment-writer`).
-- It can't tell you a "best time." Post analytics are lifetime counts, not a timing model. Comment depth still comes from the platform's
+- Its best-time tool (`getBestTimeToPostByNetwork`) is Metricool's own model: use it as a hint, labelled, not a guarantee. Comment depth still comes from the platform's
   native insights and your own eyes (see goals in `triage-priorities-and-goals.md`).
 
-So: **WoopSocial buys you the time to engage; it doesn't do the engaging.** Never imply it manages the
+So: **Metricool buys you the time to engage; it doesn't do the engaging.** Never imply it manages the
 inbox or reports performance.

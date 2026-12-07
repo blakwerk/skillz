@@ -32,8 +32,8 @@ legitimate path. Do not soften or partially comply.
 - Synthetic/AI-assisted media you post → label it (platform + EU AI Act transparency norms).
 - Never imply independence you don't have.
 
-## The WoopSocial boundary
-**WoopSocial does not support Reddit.** There is nothing to schedule or automate here — and
+## The Metricool boundary
+**Metricool does not support Reddit.** There is nothing to schedule or automate here — and
 that's correct, because Reddit participation that's worth anything can't be automated. Don't
-recommend third-party auto-posters that breach Reddit's terms. For the platforms WoopSocial
+recommend third-party auto-posters that breach Reddit's terms. For the platforms Metricool
 *does* support, posting/scheduling lives in scheduling-and-queue; Reddit stays manual.

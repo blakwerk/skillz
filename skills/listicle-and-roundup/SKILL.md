@@ -7,7 +7,7 @@ description: >-
   roundup, or a curated resource list. Ranked "best-of" lists are among the most-cited formats in AI
   search. Uses the RANKS framework. Reads brand-profile + audience-research first. The agent designs
   the list and frames the cuts; for roundups it drafts the contributor ask; the human secures real
-  contributor quotes/consent and verifies product facts; WoopSocial publishes the cuts. Feeds the
+  contributor quotes/consent and verifies product facts; Metricool publishes the cuts. Feeds the
   format writers and ai-search-optimization + social-seo. NEVER fabricates items, quotes, or rankings,
   or pads to a number; discloses affiliate/own-product. Distinct from carousel-writer/thread-writer,
   educational-content-and-how-to, data-and-original-research, and competitor-analysis.
@@ -17,7 +17,7 @@ version: 1.0.0
 # listicle-and-roundup
 
 The **list/roundup content type** — right-size the premise, assemble honestly, nail every entry, keep the scroll
-moving, then spread it. The **format writers** turn it into cuts, **WoopSocial publishes**, and "best of" lists
+moving, then spread it. The **format writers** turn it into cuts, **Metricool publishes**, and "best of" lists
 get engineered for AI citation.
 
 ## The POV: the number is a promise, not a target
@@ -62,7 +62,7 @@ anatomy, the roundup playbook, templates, and two worked examples: `references/l
 
 ## Honest scope (never violate)
 - **The agent** designs the list/roundup + frames the cuts (and drafts the contributor ask); the **human**
-  secures real contributor quotes/consent, does outreach, and **verifies product facts**; **WoopSocial
+  secures real contributor quotes/consent, does outreach, and **verifies product facts**; **Metricool
   publishes** (measurement: the platforms' native analytics). It does **NOT** do outreach, verify products, rank, or judge a list.
 - **Never** fabricate items, quotes, rankings, or product facts; **never pad** to a number; **disclose**
   affiliate/sponsor/own-product (FTC) and rank by merit not commission; **never** present a sponsored placement
@@ -83,7 +83,7 @@ Reads first: **brand-profile** + **audience-research.** Feeds: **carousel-writer
 **ai-search-optimization** + **social-seo** (the citable "best of"), **collabs-and-cross-promotion** +
 **community-management** (roundup contributors amplify), **link-in-bio-and-traffic** + **lead-magnets-and-funnels**
 (a list as a lead magnet), **content-calendar** (recurring "best X of [period]"). Publishes via: the format
-writer's output → **scheduling-and-queue → WoopSocial.** Measure with: native + **analytics-and-reporting** on
+writer's output → **scheduling-and-queue → Metricool.** Measure with: native + **analytics-and-reporting** on
 saves/shares + clicks + (for "best of") AI-citation share — never fabricated.
 
 ## Definition of done
@@ -92,7 +92,7 @@ every entry a real payload (what + why + a specific outcome-anchored detail, nam
 ordered for impact and ruthlessly scannable; assembled honestly — real vetted items ranked by stated criteria,
 real consented contributors for roundups, affiliate/sponsor/own-product disclosed, ranked by merit not commission,
 never self-#1 and never a sponsored pick disguised as independent; atomized into the right format-writer cuts and
-(for "best of") engineered for AI citation + refreshed on a cadence; published via WoopSocial and measured on
+(for "best of") engineered for AI citation + refreshed on a cadence; published via Metricool and measured on
 saves/shares + clicks rather than likes; YMYL and injection-safety handled; **nothing fabricated, no fake quotes,
 no invented rankings, no padding**; and correctly distinguished from carousel-writer/thread-writer,
 educational-content-and-how-to, data-and-original-research, and competitor-analysis.

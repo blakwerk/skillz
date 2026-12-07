@@ -19,7 +19,7 @@ you there. Don't oversell metadata as a guarantee.
   API): **Test & Compare** now covers **titles as well as thumbnails** — up to 3 title variants or
   title+thumbnail combos, winner by watch-time share (global since Dec 2025; needs Advanced Features).
 
-## Description (= `content.text`)
+## Description (= `text`)
 - **Above-the-fold** (first ~150 chars / 2–3 lines, before "Show more") is weighted: **line 1 = value/
   hook**, **lines 2–3 = primary keyword** naturally. **300–500 words** total (max **5,000 chars**), **natural integration**
   (semantic; **stuffing penalized** — natural ≈ **+23% impressions**).
@@ -44,9 +44,9 @@ you there. Don't oversell metadata as a guarantee.
   Save-to-playlist, etc. **Set it truthfully** — **mislabeling has legal consequences** (FTC). Never flip
   it to keep comments/ads on genuinely kids' content. This is compliance, not a reach lever.
 
-## WoopSocial gaps (honest)
-**No thumbnail field** in the YouTube fields → the **thumbnail is a native Studio step** (and it's a major
-CTR lever, so don't skip it). **No A/B title testing** (native Studio Test & Compare). **No update endpoint** → edit =
-delete+recreate before publish; **post-publish metadata edits happen in Studio.** Shorts vs long-form: a
+## Metricool gaps (honest)
+**Custom thumbnail:** Metricool's `videoThumbnailUrl` works only on verified channels with Shorts thumbnails enabled; otherwise the **thumbnail is a native Studio step** (and it's a major
+CTR lever, so don't skip it). **No A/B title testing** (native Studio Test & Compare). Edits before publish =
+fix in place with updateScheduledPost (never delete); **post-publish metadata edits happen in Studio.** Shorts vs long-form: a
 vertical or square video **up to 3 minutes** posts as a **Short** (the ≤60s rule ended Oct 2024); SEO
 weights differ slightly but the metadata fields are the same.

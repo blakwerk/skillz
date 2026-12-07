@@ -50,14 +50,14 @@ accounts often get trial credit).
 A skill produces the **slide/image text + a design brief**, fills the prompt skeleton (see
 `carousel-writer/references/image-prompt-pack.md`), and either hands the user a ready-to-paste
 prompt or, in an agentic setup, calls the API. For a consistent set, reuse one prompt skeleton +
-the model's reference/consistency features. Then **hand the media to WoopSocial**: download the
-output and upload via WoopSocial's **Media** domain (raw-bytes upload) to attach to a post (see
-`integrations/woopsocial.md`).
+the model's reference/consistency features. Then **hand the media to Metricool**: download the
+output and put it at a public link (Drive or an export URL) for the Metricool post (see
+`integrations/metricool.md`).
 
 ## Compliance — AI-disclosure
 
 All Nano Banana output carries an invisible (and often visible) **SynthID watermark** — it is
-AI-generated media. WoopSocial **auto-discloses on TikTok**; for other platforms, follow each
+AI-generated media. Set the TikTok AI flag (isAigc) in the Metricool post; for other platforms, follow each
 platform's AI-content rules and the brand's disclosure policy. Never bake **fabricated stats** into
 an image.
 

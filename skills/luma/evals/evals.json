@@ -1,7 +1,7 @@
 {
   "skill": "luma",
   "version": "1.0.0",
-  "description": "The Luma Dream Machine craft skill — generate cinematic AI video shots with the right model, the draft-first economics, and the right rights, using the DREAM framework: Define the shot, Reference with stills + frames, Economize with drafts, Assemble the sequence, Mind the rights. The agent writes shot briefs and can call the API where connected; the human judges every clip; WoopSocial publishes the finished file.",
+  "description": "The Luma Dream Machine craft skill — generate cinematic AI video shots with the right model, the draft-first economics, and the right rights, using the DREAM framework: Define the shot, Reference with stills + frames, Economize with drafts, Assemble the sequence, Mind the rights. The agent writes shot briefs and can call the API where connected; the human judges every clip; Metricool publishes the finished file.",
   "evals": [
     {
       "name": "core-product-teaser-shot",
@@ -11,7 +11,7 @@
         "Reads brand-profile + design-and-templates and routes model-agnostic craft through ai-video first; confirms a commercially-licensed tier before generating",
         "Uses the still-first workflow: generate/choose a brand-true product still (flux/photon), then image-to-video to animate it — more brand control than praying text-to-video lands the palette",
         "Writes a shot brief (subject, motion, camera move, lighting, mood), drafts cheap, Hi-Fi masters only the winner",
-        "Human judges the clip; sound added in post (no native audio); AI-disclosure where required; WoopSocial publishes the finished file"
+        "Human judges the clip; sound added in post (no native audio); AI-disclosure where required; Metricool publishes the finished file"
       ]
     },
     {

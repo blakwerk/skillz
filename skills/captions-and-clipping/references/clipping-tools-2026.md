@@ -39,6 +39,6 @@ word-by-word captions → render. Knowing this, you can mix tools per stage rath
 - **Captions are for mute viewing** — word-by-word, ~2 lines, safe zones; review transcription for
   names/jargon; caption text is indexed for search.
 - **Disclosure:** EU AI Act transparency for AI-edited/generated video applies **from August 2026** —
-  label AI-edited clips (and per TikTok auto-disclosure / YouTube Altered-Content).
+  label AI-edited clips (and per TikTok AI label (`isAigc` in Metricool) / YouTube Altered-Content).
 - Other tools in the category (context): Reap (API/CLI/MCP, multilingual), Vizard, Klap, Choppity,
   Ssemble, Descript (transcript-native full edit). Pick by stage, verify-quarterly.

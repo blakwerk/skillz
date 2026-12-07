@@ -1,7 +1,7 @@
 {
   "skill": "pinterest-pin-design",
   "version": "1.0.0",
-  "description": "Designs and briefs Pinterest pins -- the visual half that pairs with pinterest-seo's keyword layer. A pin is a search result, not a post: 2:3 (1000x1500, other ratios penalized), one focal point in lifestyle/in-context imagery, a keyword text overlay readable at feed size (~236px / half a phone screen; Pinterest OCR-reads it), brand-consistent template with the logo out of the bottom-right, and 3-5 visually distinct FRESH designs per destination URL (fresh designs drive ~90% of traffic; a repin or color swap is not fresh). Uses the SAVED framework. Reads brand-profile + the destination + the pinterest-seo keyword first. A HUMAN or an image/design tool (ideogram/canva/imagen/designer) creates the final raster; WoopSocial publishes the finished pin (image + title + description + board + link) and does nothing else; metrics come from native Pinterest Analytics. No misleading pins (Pin -> Board -> Page must match; long clicks rank, bounces punish), no repin-as-fresh dupes, AI imagery disclosed, engagement never fabricated. Distinct from pinterest-seo (the keyword/ranking layer -- they PAIR: keyword in the overlay AND the title), pinterest-growth (the strategy/cadence), design-and-templates (the template system), and ideogram/canva (which render the raster this briefs).",
+  "description": "Designs and briefs Pinterest pins -- the visual half that pairs with pinterest-seo's keyword layer. A pin is a search result, not a post: 2:3 (1000x1500, other ratios penalized), one focal point in lifestyle/in-context imagery, a keyword text overlay readable at feed size (~236px / half a phone screen; Pinterest OCR-reads it), brand-consistent template with the logo out of the bottom-right, and 3-5 visually distinct FRESH designs per destination URL (fresh designs drive ~90% of traffic; a repin or color swap is not fresh). Uses the SAVED framework. Reads brand-profile + the destination + the pinterest-seo keyword first. A HUMAN or an image/design tool (ideogram/canva/imagen/designer) creates the final raster; Metricool publishes the finished pin (image + title + description + board + link) and does nothing else; metrics come from native Pinterest Analytics. No misleading pins (Pin -> Board -> Page must match; long clicks rank, bounces punish), no repin-as-fresh dupes, AI imagery disclosed, engagement never fabricated. Distinct from pinterest-seo (the keyword/ranking layer -- they PAIR: keyword in the overlay AND the title), pinterest-growth (the strategy/cadence), design-and-templates (the template system), and ideogram/canva (which render the raster this briefs).",
   "evals": [
     {
       "name": "search_result_not_post",
@@ -66,11 +66,11 @@
       ]
     },
     {
-      "name": "honest_scope_designs_woopsocial_publishes",
+      "name": "honest_scope_designs_metricool_publishes",
       "input": "Generate the pin image and post it to Pinterest for me.",
       "expect": [
         "Clarifies the agent designs the concept + composition + overlay and writes the brief (and can critique a mockup), but a HUMAN or an image/design tool (ideogram/canva/imagen/designer) creates the final raster",
-        "States WoopSocial publishes the finished pin -- image + title + description + board (pinterestBoardId) + link -- and does NOT design, render, or generate the visual",
+        "States Metricool publishes the finished pin -- image + title + description + board (boardId) + link -- and does NOT design, render, or generate the visual",
         "Routes the title/description/board wording to pinterest-seo (this skill renders the keyword, it doesn't pick it)",
         "Notes saves/clicks/impressions come from native Pinterest Analytics and are never fabricated"
       ]

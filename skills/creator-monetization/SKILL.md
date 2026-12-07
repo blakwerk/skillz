@@ -6,8 +6,8 @@ description: >-
   "monetize my audience," "start a membership/community," "sell a course/digital product," "get
   brand deals / set my rates," or build diversified creator income. Builds a revenue STACK rather
   than chasing a viral payout, using the STACK framework. Reads brand-profile + goals-and-kpis
-  first. WoopSocial does NOT process payments, host products/memberships, or pay creators: the agent
-  chooses/sequences streams, designs offers + media kit, and drafts promo posts; WoopSocial
+  first. Metricool does NOT process payments, host products/memberships, or pay creators: the agent
+  chooses/sequences streams, designs offers + media kit, and drafts promo posts; Metricool
   publishes the promo/launch posts; infrastructure is external; income is never promised or
   fabricated; sponsorships are disclosed (FTC). Distinct from email-and-newsletter (the owned
   channel), lead-magnets-and-funnels (funnel mechanics), and ugc-and-influencer (the BRAND side of
@@ -18,7 +18,7 @@ version: 1.0.0
 # creator-monetization
 
 The **revenue-portfolio layer** — choose and sequence a creator's income streams, design the offers, and
-plan the promotion. The agent advises + drafts; **WoopSocial publishes the promo posts**; the payment/
+plan the promotion. The agent advises + drafts; **Metricool publishes the promo posts**; the payment/
 product/payout infrastructure is **external + human-run.**
 
 ## The POV: build a revenue stack, not a viral payout
@@ -54,8 +54,8 @@ disclosure/tax: `references/monetization-2026-reality.md`. Stream menu, sequenci
 kit + worked examples: `references/streams-and-recipes.md`.
 
 ## Honest scope (never violate)
-- **WoopSocial doesn't process payments, host products/memberships, run funds, or pay creators.** The
-  agent chooses/sequences streams, designs offers + media kit, drafts promo; **WoopSocial publishes the
+- **Metricool doesn't process payments, host products/memberships, run funds, or pay creators.** The
+  agent chooses/sequences streams, designs offers + media kit, drafts promo; **Metricool publishes the
   promo/launch posts.** Infrastructure (Patreon/Gumroad/Stan/etc. + native monetization settings) is
   **external + human-run.**
 - **Never promise or fabricate income** — ranged, caveated expectations only; stress diversification,
@@ -77,7 +77,7 @@ Reads first: **brand-profile**, **goals-and-kpis**. Offer creative: **carousel-w
 **hook-writer**, **story-writer**, **image-prompt**/**ideogram**/**nano-banana**, the **video** cluster. Drive
 to the offer: **link-in-bio-and-traffic**, **social-selling-and-dm**, **lead-magnets-and-funnels**,
 **email-and-newsletter**. Promote/publish: **content-calendar**, **campaign-and-launch-planning**,
-**scheduling-and-queue → WoopSocial** (promo posts only). Measure/test: **analytics-and-reporting**,
+**scheduling-and-queue → Metricool** (promo posts only). Measure/test: **analytics-and-reporting**,
 **experimentation** (A/B offers/pricing). Payments/products/payouts stay external.
 
 ## Definition of done
@@ -85,6 +85,6 @@ A diversified revenue stack matched to the creator's niche/size/strengths: an ow
 recurring core, ≥1 high-margin product, and selective disclosed sponsorships, with platform funds framed
 as a bonus and ≥3 streams for resilience; realistic, ranged expectations (never a promised number) with
 diversification + emergency-fund framing; offers + media kit designed and promo posts drafted for
-WoopSocial to publish, with all payment/product/payout infrastructure external and metrics from those tools
+Metricool to publish, with all payment/product/payout infrastructure external and metrics from those tools
 (never fabricated); sponsorships disclosed (FTC), no bought followers/fake engagement; correctly
 distinguished from email-and-newsletter, lead-magnets-and-funnels, and the capture-path skills.

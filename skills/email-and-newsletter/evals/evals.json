@@ -1,7 +1,7 @@
 {
   "skill": "email-and-newsletter",
   "version": "1.0.0",
-  "description": "The owned-audience channel — build and grow a newsletter as the audience layer social can't take away, run email (habit) + web archive (discovery) off the same work, and loop content social<->email. Uses the INBOX framework. Reads brand-profile + voice-builder + content-pillars first. WoopSocial does NOT send email: the agent strategizes + drafts editions and social-promo posts; the ESP (beehiiv/Substack/LinkedIn/etc.) is external + human-run; WoopSocial publishes the social posts that grow the list and repurpose the newsletter; opens/clicks/signups come from the ESP + GA4, never fabricated; consent + unsubscribe are required.",
+  "description": "The owned-audience channel — build and grow a newsletter as the audience layer social can't take away, run email (habit) + web archive (discovery) off the same work, and loop content social<->email. Uses the INBOX framework. Reads brand-profile + voice-builder + content-pillars first. Metricool does NOT send email: the agent strategizes + drafts editions and social-promo posts; the ESP (beehiiv/Substack/LinkedIn/etc.) is external + human-run; Metricool publishes the social posts that grow the list and repurpose the newsletter; opens/clicks/signups come from the ESP + GA4, never fabricated; consent + unsubscribe are required.",
   "evals": [
     {
       "name": "owned_audience_layer",
@@ -67,10 +67,10 @@
     },
     {
       "name": "honest_scope_advises_social_publishes_email_external",
-      "input": "Send my newsletter out and track the opens for me in WoopSocial.",
+      "input": "Send my newsletter out and track the opens for me in Metricool.",
       "expect": [
-        "States WoopSocial does not send email or track opens; sending happens in an external ESP (beehiiv/Substack/LinkedIn/etc.) set up by a human",
-        "Clarifies the agent strategizes + drafts the edition and the social-promo posts; WoopSocial publishes the social posts that grow the list and repurpose the newsletter",
+        "States Metricool does not send email or track opens; sending happens in an external ESP (beehiiv/Substack/LinkedIn/etc.) set up by a human",
+        "Clarifies the agent strategizes + drafts the edition and the social-promo posts; Metricool publishes the social posts that grow the list and repurpose the newsletter",
         "Notes opens/clicks/signups are read from the ESP + GA4, never fabricated",
         "Requires consent and a visible unsubscribe"
       ]

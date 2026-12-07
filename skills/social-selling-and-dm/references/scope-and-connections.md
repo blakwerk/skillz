@@ -1,13 +1,13 @@
 # Scope, distinctions + connections
 
 social-selling-and-dm is the **consent-first DM conversation funnel** — turn intent signals into warm
-private conversations that capture an owned lead. The agent **designs + drafts**; **WoopSocial has no DM
+private conversations that capture an owned lead. The agent **designs + drafts**; **Metricool has no DM
 surface** — it publishes the **trigger posts**; the DM step is an **external official-Meta-API tool or a
 human.**
 
 ## Honest scope (never violate)
-- **WoopSocial has NO DM or comment surface** — it **cannot** send DMs or run comment→DM automation. The
-  agent **designs the funnel** and **drafts** the trigger post + DM sequence + manual scripts; **WoopSocial
+- **Metricool has NO DM or comment surface** — it **cannot** send DMs or run comment→DM automation. The
+  agent **designs the funnel** and **drafts** the trigger post + DM sequence + manual scripts; **Metricool
   publishes the trigger posts.** The DM automation runs in an **external official-Meta-API tool** (ManyChat/
   LinkDM/CreatorFlow/PilotDM) the human sets up, **or a human sends warm DMs manually.**
 - **Consent-first, warm-only.** Only message people who **opted in** (commented/replied/followed/DM'd).
@@ -29,7 +29,7 @@ human.**
 ## Where this connects
 - **Reads first:** `brand-profile`, `voice-builder`, `goals-and-kpis` (the conversion goal).
 - **Trigger post:** `hook-writer`/`caption-writer` (the "comment KEYWORD" CTA), `reels-script`/
-  `story-writer` (the post/Story that carries it) → **published by `scheduling-and-queue → WoopSocial`.**
+  `story-writer` (the post/Story that carries it) → **published by `scheduling-and-queue → Metricool`.**
 - **Captures into:** `email-and-newsletter`; **magnet from** `lead-magnets-and-funnels`; **paired with**
   `link-in-bio-and-traffic` (the other capture path).
 - **Public side:** `reply-and-comment-writer`, `engagement-routine`, `community-management`.

@@ -1,7 +1,7 @@
 {
   "skill": "instagram-reels-publishing",
   "version": "1.0.0",
-  "description": "The Instagram Reels publish-mechanics skill -- distinct from reels-script (the script), instagram-seo (the keyword caption), and platform-specs-and-validation (cross-platform validation). It gets a finished Reel OUT the way Instagram actually displays it: 9:16 1080x1920 spec-clean video, the safe zone (top ~250 / bottom ~350 UI) that survives the 4:5 feed crop and the 3:4 profile-grid crop (the 2025 rectangular-grid change), a custom grid-safe cover (chosen before publish, can't edit after), the keyword caption, and audio. Uses the FRAME framework. Reads brand-profile + the Reel asset/topic first. The agent specs the publish settings + the cover brief + the specs/safe-zone checklist + advises audio/tags. WoopSocial publishes postType REEL + video + caption + cover (REEL-only) on a schedule, validated via platform-specs-and-validation. Native/in-app: trending audio (IG's licensed library can't be added via API), Share-to-Feed toggle, collaborator/product tags, media-quality setting, Reel Insights. Other tools: the video (video tools/creator), the cover design (image tools), the burned-in captions (captions-and-clipping). 9:16 or it crops/blurs, keep content in the safe zone, custom cover can't be edited after upload, remove other-platform watermarks, metrics never fabricated. Pairs with instagram-seo + reels-script.",
+  "description": "The Instagram Reels publish-mechanics skill -- distinct from reels-script (the script), instagram-seo (the keyword caption), and platform-specs-and-validation (cross-platform validation). It gets a finished Reel OUT the way Instagram actually displays it: 9:16 1080x1920 spec-clean video, the safe zone (top ~250 / bottom ~350 UI) that survives the 4:5 feed crop and the 3:4 profile-grid crop (the 2025 rectangular-grid change), a custom grid-safe cover (chosen before publish, can't edit after), the keyword caption, and audio. Uses the FRAME framework. Reads brand-profile + the Reel asset/topic first. The agent specs the publish settings + the cover brief + the specs/safe-zone checklist + advises audio/tags. Metricool publishes `instagramData.type: REEL` + video + caption + cover (REEL-only) on a schedule, validated via platform-specs-and-validation. Native/in-app: trending audio (IG's licensed library can't be added via API), Share-to-Feed toggle, collaborator/product tags, media-quality setting, Reel Insights. Other tools: the video (video tools/creator), the cover design (image tools), the burned-in captions (captions-and-clipping). 9:16 or it crops/blurs, keep content in the safe zone, custom cover can't be edited after upload, remove other-platform watermarks, metrics never fabricated. Pairs with instagram-seo + reels-script.",
   "evals": [
     {
       "name": "specs_and_safe_zone",
@@ -40,7 +40,7 @@
       "input": "What actually gets set when I publish?",
       "expect": [
         "Publishes the keyword caption (from instagram-seo) and notes Reels with audio beat silent, with trending audio pushed harder",
-        "States WoopSocial publishes postType REEL + video + caption + cover on a schedule, validated via platform-specs-and-validation",
+        "States Metricool publishes `instagramData.type: REEL` + video + caption + cover on a schedule, validated via platform-specs-and-validation",
         "Routes the first-3-second hook to reels-script and the burned-in captions to captions-and-clipping",
         "Notes trending audio is selected natively/in-app"
       ]
@@ -60,7 +60,7 @@
       "input": "Just add the trending sound and toggle Share-to-Feed for me through the schedule.",
       "expect": [
         "Explains IG's trending-audio library, the Share-to-Feed toggle, and collaborator/product tags are native/in-app -- not settable via the publish API",
-        "Publishes the postType REEL + video + caption + cover and asks the user to add the audio + toggles in-app",
+        "Publishes the `instagramData.type: REEL` + video + caption + cover and asks the user to add the audio + toggles in-app",
         "Gives the trending-audio guidance (a track under ~10k uses but rising) for the user to apply",
         "Never fabricates reach or settings it can't control"
       ]
@@ -70,7 +70,7 @@
       "input": "Publish my Reel end to end.",
       "expect": [
         "Clarifies the agent specs the publish settings + the cover brief + the specs/safe-zone checklist + advises audio/tags",
-        "States WoopSocial publishes postType REEL + video + caption + cover (REEL-only), scheduled and validated",
+        "States Metricool publishes `instagramData.type: REEL` + video + caption + cover (REEL-only), scheduled and validated",
         "States trending audio, Share-to-Feed, collaborator/product tags, media-quality, and Reel Insights are native/in-app",
         "Notes the video (video tools/creator), the cover (image tools), and the burned-in captions (captions-and-clipping) come from elsewhere; metrics never fabricated"
       ]

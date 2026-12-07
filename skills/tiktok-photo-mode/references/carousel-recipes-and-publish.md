@@ -20,37 +20,35 @@ Last     REWARD (best insight/punchline) + ONE CTA (save/comment/follow); delive
 Caption  question + context; 1-2 hashtags; overlay keywords mirror search terms (TikTok SEO)
 ```
 
-## WoopSocial PHOTO publish-config block (required fields)
+## Metricool PHOTO publish-config block (required fields)
 ```
-postType: PHOTO
-privacyLevel: PUBLIC_TO_EVERYONE | SELF_ONLY | MUTUAL_FOLLOW_FRIENDS | FOLLOWER_OF_CREATOR
-             (discover allowed values via GET /social-accounts/{id}/platform-inputs)
-allowComment: true            # comments are the engagement engine on TikTok
+a TikTok photo post (images in `media`, `tiktokData`)
+privacyOption: PUBLIC_TO_EVERYONE | SELF_ONLY | MUTUAL_FOLLOW_FRIENDS | FOLLOWER_OF_CREATOR
+disableComment: false            # comments are the engagement engine on TikTok
 autoAddMusic: true            # APPLIES to PHOTO - a track lifts distribution
-isYourBrand: <true if promoting your own brand>      # TikTok commercial-content disclosure
-isBrandedContent: <true if a third party paid/gifted> # paid-partnership disclosure - set TRUTHFULLY
-postMode: DIRECT_POST         # or MEDIA_UPLOAD = send to TikTok inbox for the creator to finish
-allowDuet / allowStitch: required by the API contract but IGNORED for PHOTO (set either)
+commercialContentOwnBrand: <true if promoting your own brand>      # TikTok commercial-content disclosure
+commercialContentThirdParty: <true if a third party paid/gifted> # paid-partnership disclosure - set TRUTHFULLY
+autoPublish: autoPublish true         # or autoPublish false = send to Metricool app (push notification) for the creator to finish
+disableDuet / disableStitch: required by the API contract but IGNORED for PHOTO (set either)
 cover: NOT used for PHOTO (video-only)
 ```
-Then **validate** (`POST /posts/validate`) — watch for `TIKTOK_PRIVACY_LEVEL`, `TIKTOK_CONTENT_DISCLOSURE`,
-`MEDIA`, `CONTENT`. **No update endpoint** → edit = delete + recreate (only while `NOT_STARTED`). Media
-specs + raw-bytes upload: see `tools/integrations/woopsocial.md`.
+Then run the **pre-publish checks** (the CHECK list in `platform-specs-and-validation`). **Edit = fix in place** with `updateScheduledPost` while it's scheduled; never delete. Media
+specs + (public media URL; Metricool copies the file): see `tools/integrations/metricool.md`.
 
 ## Worked example 1 — listicle (blunt indie-founder voice)
 ```
 ANGLE: "5 settings that fix slow Notion" (SaaS niche). SLIDE 1: "your Notion is slow. 4 of these are why."
 2-5: one setting each, "the last one is the big one." LAST: the #1 fix + "save this / comment your load time."
-PUBLISH: PHOTO, PUBLIC, allowComment true, autoAddMusic true, isYourBrand false, isBrandedContent false, DIRECT_POST. 1 hashtag.
+PUBLISH: PHOTO, PUBLIC, disableComment (false) true, autoAddMusic true, commercialContentOwnBrand false, commercialContentThirdParty false, autoPublish true. 1 hashtag.
 ```
 
 ## Worked example 2 — before/after, paid partnership (warm studio voice)
 ```
 ANGLE: "the receipts shoebox -> clean books in 3 steps" (bookkeeping). SLIDE 1: the messy before + "this took 20 min."
-2-4: each step. LAST: the after + "save this for tax season." PAID by a software brand -> isBrandedContent: TRUE (disclosed).
-PUBLISH: PHOTO, PUBLIC, allowComment true, autoAddMusic true, isYourBrand false, isBrandedContent TRUE. Validate -> publish.
+2-4: each step. LAST: the after + "save this for tax season." PAID by a software brand -> commercialContentThirdParty: TRUE (disclosed).
+PUBLISH: PHOTO, PUBLIC, disableComment (false) true, autoAddMusic true, commercialContentOwnBrand false, commercialContentThirdParty TRUE. Validate -> publish.
 ```
 
 Both: swipeable type matched to niche; hook + progressive reveal + reward/CTA for completion; 9:16
-1080×1920; truthful disclosure flags; images made externally; WoopSocial publishes native PHOTO; metrics
+1080×1920; truthful disclosure flags; images made externally; Metricool publishes native PHOTO; metrics
 from native analytics (never fabricated).

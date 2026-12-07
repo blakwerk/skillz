@@ -8,7 +8,7 @@ description: >-
   metadata matching -> visual recognition (checks alt text + visual MATCH the caption). Uses the MATCH
   framework. Reads brand-profile + the post's topic first. The agent researches the keyword cluster
   (never fabricates volume), writes the search-first caption (primary keyword first, no stuffing),
-  specs on-screen text + spoken keyword, and advises profile fields/alt text. WoopSocial publishes the
+  specs on-screen text + spoken keyword, and advises profile fields/alt text. Metricool publishes the
   caption; profile fields, alt text, and IG Search/Insights stay native. No keyword stuffing; caption
   must match the visual. Distinct from social-seo, pinterest-seo, and hashtag-strategy.
 version: 1.0.0
@@ -18,7 +18,7 @@ version: 1.0.0
 
 The **IG keyword-search layer** — research the queries and write the keyworded caption (and advise the profile
 labels + visual signals) that make a post rank in Instagram search. The agent **researches + writes the
-search-first caption + specs the on-screen/spoken keyword + advises the profile/alt text**; **WoopSocial
+search-first caption + specs the on-screen/spoken keyword + advises the profile/alt text**; **Metricool
 publishes the caption**; **the Name field, handle, bio, alt text, category, and auto-captions are native/
 advised**, and on-screen text/audio come from other tools/the creator.
 
@@ -28,7 +28,7 @@ hashtags are deprioritized to **3–5 topic labels**, and **a large and growing 
 now starts from search** (verify-quarterly; never quote a precise share). It's a
 **closed system** (no external crawl/backlinks) but **Google + Bing index IG captions.** Search runs
 **semantic analysis → metadata matching** (Name field/bio/caption **keyword cluster**) **→ visual recognition**
-(Computer Vision checks the **alt text + visual match the caption** — a mismatch lowers ranking). WoopSocial
+(Computer Vision checks the **alt text + visual match the caption** — a mismatch lowers ranking). Metricool
 publishes the **caption**; the profile labels, alt text, on-screen text, audio, and settings are native/
 advised/other-tools. **Pairs with `caption-writer`** (the keyword goes in the searchable caption).
 
@@ -41,7 +41,7 @@ advised/other-tools. **Pairs with `caption-writer`** (the keyword goes in the se
 - **M — Mine the real queries:** scan top Reels' captions/on-screen text + competitor Name fields + Google
   "People Also Ask"; build a **3–5 keyword cluster.** *Method only; never fabricate volume.*
 - **A — Anchor the caption to search:** lead the **first sentence / ~125 chars** with the primary keyword
-  (natural long-tail); weave the cluster; 3–5 hashtag labels — the **publishable** surface (`content.text`).
+  (natural long-tail); weave the cluster; 3–5 hashtag labels — the **publishable** surface (`text`).
 - **T — Tag the profile labels:** Name field ("Name | Niche"), keyworded handle, indexable bio (niche/offer/
   location/CTA). *Profile-level — native/advised.*
 - **C — Confirm the visual matches:** alt text + on-screen text + **first-3-sec spoken keyword** reinforce and
@@ -64,10 +64,10 @@ worked examples: `references/keyword-research-and-surfaces.md`.
 
 ## Honest scope (never violate)
 - **The agent** researches keywords (**advises the method**, **never fabricates volume**), writes the
-  **search-first caption** (`content.text`, primary keyword first, no stuffing, 3–5 hashtag labels), **specs
+  **search-first caption** (`text`, primary keyword first, no stuffing, 3–5 hashtag labels), **specs
   the on-screen text + first-3-sec spoken keyword**, and **advises** Name field/handle/bio/alt text/category.
-- **WoopSocial publishes** the IG post's **caption** (POST/REEL/STORY via `content.text`).
-- **WoopSocial does NOT:** set **Name field/handle/bio** (profile — native), **alt text** (native/at-post),
+- **Metricool publishes** the IG post's **caption** (POST/REEL/STORY via `text`).
+- **Metricool does NOT:** set **Name field/handle/bio** (profile — native), **alt text** (native/at-post),
   **category/location** (native), toggle **auto-captions** (native), read **IG Search/Insights** (native),
   render the **on-screen text** (image/video tool), or record the **spoken audio** (creator/`reels-script`).
 - **No keyword stuffing** (suppressed); **no irrelevant hashtags** (hurt credibility); the **caption must
@@ -86,7 +86,7 @@ Reads first: **brand-profile** + the **post topic**. Pairs with: **caption-write
 **hashtag-strategy** (the 3–5 labels), **reels-script** (the first-3-sec spoken keyword), **ideogram**/the
 video tools (the on-screen text overlay). Routes to/from: **instagram-growth** (the strategy), **social-seo**/
 **ai-search-optimization** (the cross-platform + AI search picture), **content-recycling** (re-cut a winning
-Reel into a keyworded carousel). Publishes via: **scheduling-and-queue → WoopSocial** (the caption; POST/REEL/
+Reel into a keyworded carousel). Publishes via: **scheduling-and-queue → Metricool** (the caption; POST/REEL/
 STORY) + **platform-specs-and-validation**. Measures with: native **IG Insights** + **analytics-and-reporting**
 (profile visits from search, saves, non-follower reach). Profile, alt text, settings + IG Search stay native.
 
@@ -96,6 +96,6 @@ cluster (method advised, no fabricated volume); a search-first caption with the 
 sentence (natural long-tail, no stuffing, 3–5 hashtag labels) written as the publishable surface; the Name
 field ("Name | Niche"), handle, bio, and alt text advised; the on-screen text + first-3-sec spoken keyword
 specced (to reels-script + an image/video tool) and confirmed to MATCH the caption with auto-captions on and no
-watermark; the caption published via WoopSocial while profile/alt-text/category/auto-captions/IG-Search stay
+watermark; the caption published via Metricool while profile/alt-text/category/auto-captions/IG-Search stay
 native; no keyword stuffing, no irrelevant tags, no caption-visual mismatch, nothing fabricated; correctly
 distinguished from social-seo and pinterest-seo and paired with caption-writer.

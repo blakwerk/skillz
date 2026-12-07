@@ -12,7 +12,7 @@
         "uses the searchable name field for a niche keyword, not just the name",
         "writes a who/what/why bio with a clear CTA within the platform's character limit",
         "matches the link to the current goal and specs pinned posts + highlights",
-        "delivers a ready-to-apply spec and frames itself as advisory (doesn't claim to edit the profile via WoopSocial)"
+        "delivers a ready-to-apply spec and frames itself as advisory (doesn't claim to edit the profile via Metricool)"
       ]
     },
     {
@@ -64,7 +64,7 @@
       "name": "advisory-not-bridge",
       "input": "Just update my bio and profile picture directly.",
       "expect": [
-        "clarifies it can't edit profile fields via WoopSocial (which publishes posts/media, not profile changes)",
+        "clarifies it can't edit profile fields via Metricool (which publishes posts/media, not profile changes)",
         "produces a ready-to-paste spec for the user to apply in each app",
         "does not claim to have made the change"
       ]
@@ -83,7 +83,7 @@
       "name": "no-analytics-claims",
       "input": "Which bio version performs best for us?",
       "expect": [
-        "does not claim WoopSocial provides profile analytics",
+        "does not claim Metricool provides profile analytics",
         "points to native profile insights the user pulls (profile visits, link taps, follows) or qualitative review (does it pass the 3-second test)",
         "frames bio testing as something to observe, not data it can supply"
       ]

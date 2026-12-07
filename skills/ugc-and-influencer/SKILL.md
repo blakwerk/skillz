@@ -7,7 +7,7 @@ description: >-
   customer UGC, or build a UGC pipeline. Vets creators on engagement + audience quality (not
   follower count); briefs with guardrails not scripts; inks usage rights up front; enforces FTC/ASA
   disclosure on EVERY paid AND gifted post; runs the customer-UGC pipeline. Uses the BRIEF
-  framework. Reads brand-profile + goals-and-kpis first. WoopSocial
+  framework. Reads brand-profile + goals-and-kpis first. Metricool
   publishes the BRAND'S OWN posts (rights-cleared UGC reshares, campaign posts) — NOT creator
   DMs/payment/whitelisting/contracts. Undisclosed sponsorship = decline and correct; a tag is not
   usage permission. Distinct from
@@ -19,7 +19,7 @@ version: 1.0.0
 # ugc-and-influencer
 
 The **brand→creator skill** — source and vet the creators, write the brief, ink the rights, enforce the
-disclosure, and run the UGC pipeline. The agent **advises + drafts + plans**; **WoopSocial publishes the
+disclosure, and run the UGC pipeline. The agent **advises + drafts + plans**; **Metricool publishes the
 brand's own posts** (rights-cleared UGC reshares, campaign posts); **outreach, contracts, payment, ads and
 the creator's post are native/human.**
 
@@ -67,7 +67,7 @@ template, rights/whitelisting term sheet, disclosure rules by platform + the gif
 - **The agent** defines the creator spec + vetting checklist, drafts the **outreach**, the **one-page
   brief**, the **rights/usage term sheet** (a checklist, **not legal advice** — a human/lawyer signs), the
   **UGC ask** (comment/DM/email copy), and the brand's reshare posts.
-- **WoopSocial publishes the BRAND'S OWN posts** — rights-cleared UGC reshares (credited) and the brand's
+- **Metricool publishes the BRAND'S OWN posts** — rights-cleared UGC reshares (credited) and the brand's
   campaign posts. It does **NOT**: **DM/negotiate with creators** (no DM surface), **pay creators or manage
   contracts**, **run whitelisting/Spark Ads/partnership ads** (native ad managers), **apply the native
   paid-partnership label** (the creator toggles it natively), post **to a creator's account**, or **verify
@@ -92,7 +92,7 @@ trust). Feeds true material to: **social-proof-and-testimonials** (UGC as proof)
 **community-management** (spots organic UGC in the wild), **interactive-content** (challenges that generate
 UGC), **social-selling-and-dm** (the outreach conversation, human-run), **linkedin-company-pages** (B2B
 creator programs). Orchestrated by: **campaign-and-launch-planning**; **content-calendar** slots the UGC
-cadence. Publishes via: **scheduling-and-queue → WoopSocial** (brand's own posts only) +
+cadence. Publishes via: **scheduling-and-queue → Metricool** (brand's own posts only) +
 **platform-specs-and-validation**. Measures with: **analytics-and-reporting** + tracked links/codes
 per creator; **experimentation-and-ab-testing** (creative variants). Contracts, payment, ads + the
 creator's own post stay native/human.
@@ -104,6 +104,6 @@ the goal, mandatories, claims/don'ts and disclosure but leaves the voice to the 
 duration, channels, exclusivity and any whitelisting agreed in writing before content exists; clear, upfront
 FTC/ASA-compliant disclosure on every paid AND gifted post (undisclosed = declined and corrected); the
 customer-UGC pipeline running ask → consent + rights → credit → reshare; the brand's own posts published via
-WoopSocial with contracts/payment/ads/creator posts left native-human; per-creator results read from tracked
+Metricool with contracts/payment/ads/creator posts left native-human; per-creator results read from tracked
 links and native analytics (never fabricated); and the case correctly routed against
 collabs-and-cross-promotion, creator-monetization, and social-proof-and-testimonials.

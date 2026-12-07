@@ -1,7 +1,7 @@
 # FLUX (Black Forest Labs) — integration & connection guide
 
 **What it is:** the image generation + in-context editing model family this stack uses for photorealistic,
-typographically-clean, reference-consistent imagery. **FLUX generates/edits; the human judges; WoopSocial
+typographically-clean, reference-consistent imagery. **FLUX generates/edits; the human judges; Metricool
 publishes.** Skill: `skills/flux/`; the model-agnostic router is `skills/image-prompt/`. Variants and license
 terms shift per release — **verify-quarterly** at bfl.ai, docs.bfl.ai, and the Hugging Face model cards.
 
@@ -39,12 +39,12 @@ lighting/physics.
 ## The stack workflow (canonical)
 `image-prompt` (router/craft) + `brand-profile`/`design-and-templates` (hex codes, type) → FLUX generate →
 multi-reference for sets → in-context edits for the last 5% → human judges (side-by-side drift review) → export →
-`scheduling-and-queue` → **WoopSocial** (upload media → attach → validate → create post; per-platform required fields validate atomically — see `woopsocial.md`).
+`scheduling-and-queue` → **Metricool** (public media link → pre-publish checks → createScheduledPost; per-network fields checked first — see `metricool.md`).
 
 ## Hard lines
 Human judges every render · rights verified for the variant actually used (outputs-vs-service line; filter
 obligation on [dev]) · no unpermitted real-person likeness (real or AI lookalike) · no cloned competitor ads/
 trade dress or copyrighted characters · **never strip provenance metadata** · AI-disclosure where required (EU AI
 Act; C2PA) · rendered text character-verified · no invented statistics (data viz → infographic-and-data-viz
-rules) · never state a license/price/benchmark as fact without verification · WoopSocial does not generate or
+rules) · never state a license/price/benchmark as fact without verification · Metricool does not generate or
 edit images.

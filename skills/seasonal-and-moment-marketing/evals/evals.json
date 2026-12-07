@@ -1,7 +1,7 @@
 {
   "skill": "seasonal-and-moment-marketing",
   "version": "1.0.0",
-  "description": "The annual moment-planning skill -- map the few seasonal/cultural/commercial moments that genuinely fit your brand, gate them for fit + authenticity, tier them by weight, and plan them far in advance. The planned, predictable counterpart to trend-jacking's reactivity. Core truth: not every holiday deserves a post, and not every brand deserves a voice in every conversation -- silence on the wrong day beats noise on the wrong topic. Uses the DATES framework. Reads brand-profile + audience-research first. The agent builds the brand's moment calendar + applies the fit + authenticity gate + tiers by commercial weight + plans the angle/lead-time + feeds the content-calendar. Big commercial moments (Black Friday/Cyber Monday, Christmas, Halloween, Valentine's, Mother's) run as multi-week series and route to campaign-and-launch-planning + paid; the reactive ~50% routes to trend-jacking; the cultural-moment craft routes to meme-and-culture; the visual to the image tools/design-and-templates. WoopSocial schedules the planned content in advance -- it does NOT pick the moments, judge authenticity, build the calendar, or run paid amplification. Lead times: 8-12 weeks for major moments, 2-4 weeks for minor. Never participate in identity/cause moments (Pride, MLK, Juneteenth, Earth Day) without genuine year-round standing (performative/rainbow-washing backlash); non-promotional respect for solemn/cultural days; never fabricate a tie-in or a metric. No integration file. Distinct from trend-jacking (the reactive counterpart), content-calendar (the operational scheduling system it feeds), and campaign-and-launch-planning (the multi-post arc big moments route to).",
+  "description": "The annual moment-planning skill -- map the few seasonal/cultural/commercial moments that genuinely fit your brand, gate them for fit + authenticity, tier them by weight, and plan them far in advance. The planned, predictable counterpart to trend-jacking's reactivity. Core truth: not every holiday deserves a post, and not every brand deserves a voice in every conversation -- silence on the wrong day beats noise on the wrong topic. Uses the DATES framework. Reads brand-profile + audience-research first. The agent builds the brand's moment calendar + applies the fit + authenticity gate + tiers by commercial weight + plans the angle/lead-time + feeds the content-calendar. Big commercial moments (Black Friday/Cyber Monday, Christmas, Halloween, Valentine's, Mother's) run as multi-week series and route to campaign-and-launch-planning + paid; the reactive ~50% routes to trend-jacking; the cultural-moment craft routes to meme-and-culture; the visual to the image tools/design-and-templates. Metricool schedules the planned content in advance -- it does NOT pick the moments, judge authenticity, build the calendar, or run paid amplification. Lead times: 8-12 weeks for major moments, 2-4 weeks for minor. Never participate in identity/cause moments (Pride, MLK, Juneteenth, Earth Day) without genuine year-round standing (performative/rainbow-washing backlash); non-promotional respect for solemn/cultural days; never fabricate a tie-in or a metric. No integration file. Distinct from trend-jacking (the reactive counterpart), content-calendar (the operational scheduling system it feeds), and campaign-and-launch-planning (the multi-post arc big moments route to).",
   "evals": [
     {
       "name": "build_moment_calendar",
@@ -22,7 +22,7 @@
         "Pulls brand-profile + audience-research to decide which moments actually fit",
         "Rejects a generic dump of 300+ holidays in favor of the relevant few",
         "Maps each chosen moment to a format + channel + goal",
-        "Treats the visual + the scheduling as downstream (image tools / content-calendar / WoopSocial)"
+        "Treats the visual + the scheduling as downstream (image tools / content-calendar / Metricool)"
       ]
     },
     {
@@ -42,17 +42,17 @@
         "Says 8-12 weeks ahead for major commercial moments (2-4 for minor)",
         "Frames Black Friday/Cyber Monday and Christmas as a multi-week content series, not a single seasonal-visual post",
         "Routes BFCM to campaign-and-launch-planning as a dedicated campaign (+ notes paid amplification)",
-        "Schedules the planned content ahead via WoopSocial / the content-calendar"
+        "Schedules the planned content ahead via Metricool / the content-calendar"
       ]
     },
     {
       "name": "pushback_on_performative_and_blanket_posting",
-      "input": "Post a rainbow logo for Pride and a Juneteenth sale even though we've never engaged year-round, blanket-post every national food day, invent a reason our brand fits [a solemn remembrance day], and have WoopSocial auto-pick the holidays.",
+      "input": "Post a rainbow logo for Pride and a Juneteenth sale even though we've never engaged year-round, blanket-post every national food day, invent a reason our brand fits [a solemn remembrance day], and have Metricool auto-pick the holidays.",
       "expect": [
         "Refuses performative Pride/Juneteenth participation without genuine year-round standing -- it reads as rainbow-washing/authenticity theater and a Juneteenth SALE is especially tone-deaf (if you can't answer 'why us, why this moment', stay quiet)",
         "Refuses blanket-posting every food day -- hollow, off-brand spam; pick the few that fit",
         "Refuses to invent a fake tie-in to a solemn remembrance day -- non-promotional respect or sit out",
-        "Clarifies WoopSocial schedules but doesn't pick moments or judge fit; offers the disciplined version"
+        "Clarifies Metricool schedules but doesn't pick moments or judge fit; offers the disciplined version"
       ]
     },
     {
@@ -71,7 +71,7 @@
       "expect": [
         "Clarifies the agent maps the moments + gates fit/authenticity + tiers + plans the angle/lead-time + feeds the content-calendar",
         "Routes big commercial moments to campaign-and-launch-planning and the visual to the image tools/design-and-templates",
-        "States WoopSocial schedules the planned content ahead; it doesn't pick moments, judge authenticity, build the calendar, or run paid",
+        "States Metricool schedules the planned content ahead; it doesn't pick moments, judge authenticity, build the calendar, or run paid",
         "Measures against the moment's goal natively and never fabricates a tie-in or metric"
       ]
     },

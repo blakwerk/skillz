@@ -4,9 +4,9 @@
 - **The agent** designs the interactive mechanic — the ask, the questions/options, the copy, the stack, the
   close-the-loop plan, and the turn-responses-into-content step — and drafts everything.
 - **The human adds native interactive elements in-app.** Poll/quiz/question/slider/Add-Yours stickers and live
-  AMAs are **native-only**: WoopSocial **cannot attach stickers, cannot auto-DM voters, and cannot read sticker
+  AMAs are **native-only**: Metricool **cannot attach stickers, cannot auto-DM voters, and cannot read sticker
   results** — the human runs the native side and reports results back.
-- **WoopSocial publishes** the feed-post versions (this-or-that images, "comment your answer" posts, challenge
+- **Metricool publishes** the feed-post versions (this-or-that images, "comment your answer" posts, challenge
   announcements, results-share posts) + reads native post analytics.
 - **Never** fabricate or rig results, astroturf questions/entries from fake accounts, fabricate quiz facts, or
   fake participation; **consent** before sharing anyone's answer publicly (question-box answers are not
@@ -34,7 +34,7 @@
 - **Feeds:** audience-research (every result is a signal), the content pipeline (results → follow-up content),
   reply-and-comment-writer (the loop's replies), ugc-and-influencer (challenge UGC), community-management,
   lead-magnets-and-funnels (an off-platform quiz as a lead magnet), livestream-and-realtime (live AMA mechanics).
-- **Publishes via:** feed-post versions → scheduling-and-queue → **WoopSocial**; native stickers/lives → the
+- **Publishes via:** feed-post versions → scheduling-and-queue → **Metricool**; native stickers/lives → the
   **human**, in-app.
 - **Measure with:** native taps/votes/answers + replies + shares of results (human-read) + analytics-and-reporting
   on the feed posts — never fabricated.

@@ -9,7 +9,7 @@ description: >-
   and rewatches drive reach, and search/SEO is a major evergreen pillar. Diagnoses the broken stage
   of the test-and-expand loop and routes to the right skill (tiktok-script, hook-writer,
   profile-optimization, content-calendar, hashtag-strategy, trend-jacking,
-  viral-reverse-engineering). Judges via native TikTok analytics — not WoopSocial analytics — and
+  viral-reverse-engineering). Judges via native TikTok analytics — or Metricool analytics where it returns the metric — and
   treats followers as a business asset, not the reach mechanism.
 metadata:
   version: 1.0.0
@@ -38,9 +38,9 @@ model: `references/the-growth-engine.md`.)
 ## Step 0 — Read the foundation + the current state
 
 Load `brand-profile.md`, `social-strategy.md`, `audience.md`. Get the **goal** and the **current
-state** from WoopSocial post analytics (views, likes, comments, shares, saves) plus native TikTok
+state** from Metricool analytics (views, likes, comments, shares, saves) plus native TikTok
 analytics for completion %, rewatches, traffic source, and follows-per-video — those are not stored
-in WoopSocial. Never fabricate.
+in Metricool. Never fabricate.
 
 ## Step 1 — Diagnose the broken stage/phase
 
@@ -82,7 +82,7 @@ cheap extra at-bats where the niche fits (high-ceiling, niche-dependent — not 
 - **Tighten the niche** so the interest graph can categorize and recommend you ("sides of TikTok").
 - **Sustainable cadence** → `content-calendar`.
 - **Measure** via native analytics (completion, rewatch, shares, traffic source, follows-per-video).
-  No WoopSocial analytics; **follower count isn't the goal metric.**
+  (Metricool analytics where it returns the metric; native otherwise); **follower count isn't the goal metric.**
 
 ## Orchestration map
 
@@ -110,7 +110,7 @@ tiktok-growth diagnoses and routes; these execute: `tiktok-script` · `tiktok-ph
 - **Scattered niche** → tighten the lane so the interest graph can categorize you.
 - **"Use LIVE to grow"** (small account) → LIVE needs ~1k and is community/monetization, not early
   reach.
-- **"Which video performs best?"** → native TikTok analytics; no WoopSocial analytics.
+- **"Which video performs best?"** → native TikTok analytics; (Metricool analytics where it returns the metric; native otherwise).
 
 ## Related skills
 

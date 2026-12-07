@@ -1,7 +1,7 @@
 # Scope, distinctions + connections
 
 collabs-and-cross-promotion is a **strategy/relationship skill** — it picks the partner, plans the
-cross-promo, and writes both sides. The agent **advises + drafts + plans**; **WoopSocial publishes each
+cross-promo, and writes both sides. The agent **advises + drafts + plans**; **Metricool publishes each
 partner's own posts** on the coordinated schedule; the **co-created content + the relationship are
 native/human.**
 
@@ -9,7 +9,7 @@ native/human.**
 - **The agent** picks a complementary, same-size, values-aligned partner; chooses the format; **drafts the
   outreach**; plans the **cross-promo** (timing/CTA/what-to-say/who-does-what); and **writes each partner's
   posts.**
-- **WoopSocial publishes each partner's OWN posts to their OWN accounts** on the agreed schedule, with the
+- **Metricool publishes each partner's OWN posts to their OWN accounts** on the agreed schedule, with the
   **mention in the caption.** It does **NOT**: create a **native IG Collab co-authored post** (native-only —
   not in the spec's Instagram fields), **run giveaway mechanics**, **duet/stitch** (native / via the video
   file), **DM to find or pitch partners** (no DM surface), or **manage the agreement.**
@@ -36,7 +36,7 @@ native/human.**
   (`youtube-publishing-and-metadata`, `tiktok-video-publishing`, `carousel-writer`, …) for the actual posts,
   `social-selling-and-dm` (the outreach conversation), `lead-magnets-and-funnels`/`email-and-newsletter`
   (newsletter swaps).
-- **Publishes via:** `scheduling-and-queue → WoopSocial` (each partner's own posts, coordinated) +
+- **Publishes via:** `scheduling-and-queue → Metricool` (each partner's own posts, coordinated) +
   `platform-specs-and-validation` (validate each post). `content-calendar` slots the ~1–2/month cadence.
 - **Measures with:** `analytics-and-reporting` (per-source CTR/subs/retention). **Co-created content + the
   relationship + any required disclosure stay native/human.**

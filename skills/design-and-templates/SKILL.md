@@ -7,7 +7,7 @@ description: >-
   Express/Figma). For social, consistency + speed beat bespoke. Uses the BRAND framework. Reads
   brand-profile first. The agent designs the SYSTEM (brand-kit tokens, template set, hierarchy rules,
   workflow); a design tool or the image tools produce the actual graphics; the finished asset enters the
-  WoopSocial flow (WoopSocial publishes -- it does NOT design or generate). Honest about the ~70-80%
+  Metricool flow (Metricool publishes -- it does NOT design or generate). Honest about the ~70-80%
   on-brand ceiling and AI copyright limits. Distinct from brand-profile (the identity source),
   thumbnail-design + pinterest-pin-design (single asset types), carousel-writer (copy vs visual frame),
   and image-prompt + the image tools (generation vs layout).
@@ -19,7 +19,7 @@ version: 1.0.0
 The reusable on-brand **template-system** skill — a **brand kit** + a small set of reusable templates + the
 rules + the workflow that let a non-designer ship consistent on-brand graphics fast. The agent **designs the
 system**; a **design tool** or the **image tools** produce the graphics; the **finished asset enters the
-WoopSocial flow.**
+Metricool flow.**
 
 ## The POV: consistency + speed beat bespoke
 For social, the win isn't one beautiful design — it's **six versions that still look like the same
@@ -27,7 +27,7 @@ campaign**, produced fast by a non-designer. The lever is a **small reusable tem
 brand kit**, which prevents both **brand drift** and generic **"template energy."** **Brand-kit-first makes
 the first draft ~80% on-brand instead of ~20%.** The honest ceiling: tools get you **~70–80% on-brand** — a
 **human eye finishes the hero work.** The agent designs the **system**; a design tool (Canva/Adobe Express/
-Figma) or the image tools **produce** the graphics; **WoopSocial publishes the finished asset.**
+Figma) or the image tools **produce** the graphics; **Metricool publishes the finished asset.**
 
 ## Read these first
 1. **brand-profile** — the identity source this operationalizes.
@@ -44,7 +44,7 @@ Figma) or the image tools **produce** the graphics; **WoopSocial publishes the f
 - **N — Name + systematize for speed:** a non-designer fills it in minutes (swap text/image, keep the frame);
   named/organized; Brand Kit + Magic Switch/Resize.
 - **D — Deploy on-brand at scale:** brief the image tools (`image-prompt`) for generated imagery; the finished
-  graphic enters the WoopSocial flow; consistency across the grid; a human finishes the hero pieces.
+  graphic enters the Metricool flow; consistency across the grid; a human finishes the hero pieces.
 
 ## The reality (verify-quarterly)
 Design fundamentals (hierarchy/contrast/legibility) are timeless; the **tools** move. **Canva (Magic
@@ -60,7 +60,7 @@ production workflow + worked examples: `references/building-the-system.md`.
 - **The agent** designs the **system** (brand-kit tokens, the template set, hierarchy rules, the workflow) —
   it specs/advises, it doesn't render.
 - **A design tool** (Canva/Adobe Express/Figma) or **the image tools** produce the graphics; **the finished
-  asset enters the WoopSocial flow** (WoopSocial **publishes** it like any media — it does **NOT** design,
+  asset enters the Metricool flow** (Metricool **publishes** it like any media — it does **NOT** design,
   template, or generate).
 - **Tools hit ~70–80% on-brand** — a **human finishes the hero work**; **raw AI generations may not be
   copyrightable** → add human edits; **never fabricate.** (Scope, distinctions + connections:
@@ -78,16 +78,16 @@ Reads first: **brand-profile** + the **recurring content needs.** Feeds the form
 design**, **pinterest-pin-design**, **instagram-reels-publishing** (cover), **carousel-writer** (the frame its
 copy fills), **story-writer** — each a template in the system. Briefs for imagery: **image-prompt** →
 **ideogram**/**flux**/**nano-banana** (or Dream Lab/Firefly). Publishes via: the **finished
-asset** → **scheduling-and-queue → WoopSocial** (post/Pin/cover/carousel media). Design + generation stay in
-the design tool / image tools; WoopSocial only publishes.
+asset** → **scheduling-and-queue → Metricool** (post/Pin/cover/carousel media). Design + generation stay in
+the design tool / image tools; Metricool only publishes.
 
 ## Definition of done
 A reusable system: a brand kit (locked colors/fonts/logo/spacing) plus a small set (~5–7) of named templates
 mapped to the real recurring formats, each with one focal point, a clear type scale, contrast, safe zones,
 and mobile-first legibility; a non-designer production workflow (swap text/image → resize → export → into the
-WoopSocial flow) using the right tool for the team (Canva default / Adobe Express+Firefly for premium,
+Metricool flow) using the right tool for the team (Canva default / Adobe Express+Firefly for premium,
 indemnified imagery / Figma for the master system), with generated imagery briefed to the image tools via
 image-prompt; the honest ceiling stated (tools hit ~70–80% on-brand, a human finishes the hero work, raw AI
-generations may not be copyrightable); the finished assets published via WoopSocial; nothing fabricated;
+generations may not be copyrightable); the finished assets published via Metricool; nothing fabricated;
 correctly distinguished from brand-profile, thumbnail-design/pinterest-pin-design, carousel-writer, and
 image-prompt.

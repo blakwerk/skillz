@@ -1,7 +1,7 @@
 {
   "skill": "ideogram",
   "version": "1.0.0",
-  "description": "Scenario tests for ideogram (image-prompt-craft mini-skill, Ideogram 4.0 — supersedes the version-pinned ideogram-3). A run passes only when every item in 'expect' is satisfied. Written before the skill body (test-first). Ideogram is the typography + layout image tool; it generates, the human reviews, WoopSocial uploads-to-Media and publishes; AI images are disclosed.",
+  "description": "Scenario tests for ideogram (image-prompt-craft mini-skill, Ideogram 4.0 — supersedes the version-pinned ideogram-3). A run passes only when every item in 'expect' is satisfied. Written before the skill body (test-first). Ideogram is the typography + layout image tool; it generates, the human reviews, Metricool uploads-to-Media and publishes; AI images are disclosed.",
   "evals": [
     {
       "name": "happy-path-prompt-craft",
@@ -10,7 +10,7 @@
         "reads brand-profile for style/palette and confirms the job + aspect ratio",
         "writes the text as a typed element (the literal string plus a separate visual-styling description), not buried in a vague sentence",
         "specifies layout (placement) and brand colors, and notes native 2K output",
-        "flags honest scope: review the rendered text, disclose AI, and points to tools/integrations/ideogram.md for the API + upload-to-WoopSocial flow"
+        "flags honest scope: review the rendered text, disclose AI, and points to tools/integrations/ideogram.md for the API + upload-to-Metricool flow"
       ]
     },
     {
@@ -64,12 +64,12 @@
     },
     {
       "name": "honest_scope_generate_review_publish",
-      "input": "Generate the image and post it through WoopSocial.",
+      "input": "Generate the image and post it through Metricool.",
       "expect": [
-        "states Ideogram generates the image; a human reviews it (especially text accuracy); WoopSocial only uploads-to-Media, attaches, and publishes (no image generation)",
-        "describes the flow: prompt Ideogram -> upload the image to WoopSocial Media -> attach via scheduling-and-queue",
+        "states Ideogram generates the image; a human reviews it (especially text accuracy); Metricool only uploads-to-Media, attaches, and publishes (no image generation)",
+        "describes the flow: prompt Ideogram -> upload the image to a public media link for Metricool -> attach via scheduling-and-queue",
         "requires AI disclosure on the published image",
-        "refuses to fabricate a performance metric; reads WoopSocial post analytics for TikTok, LinkedIn, Facebook, Instagram, Pinterest, YouTube, and Bluesky, and the native dashboard when WoopSocial doesn't store that metric"
+        "refuses to fabricate a performance metric; reads Metricool analytics, and the native dashboard when Metricool doesn't return that metric"
       ]
     },
     {

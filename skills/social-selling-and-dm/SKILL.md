@@ -5,8 +5,8 @@ description: >-
   comment-to-DM funnel," "do DM outreach," "turn comments/followers into leads or customers," or convert
   intent into private conversations. Works ONLY as a response to intent (comments, story replies, follows,
   keyword DMs) via the comment->DM->email funnel — never cold outreach. Uses the WARMS framework. Reads
-  brand-profile + voice-builder + goals-and-kpis first. WoopSocial has NO DM/comment surface: the agent
-  designs the funnel and drafts the trigger post, DM sequences, and manual outreach scripts; WoopSocial
+  brand-profile + voice-builder + goals-and-kpis first. Metricool has NO DM/comment surface: the agent
+  designs the funnel and drafts the trigger post, DM sequences, and manual outreach scripts; Metricool
   publishes the trigger posts; the actual comment->DM automation runs in an external official-Meta-API
   tool (ManyChat/LinkDM/etc.) or a human sends warm DMs; consent-first always, ban-behaviors avoided,
   metrics never fabricated. Distinct from link-in-bio-and-traffic, reply-and-comment-writer, and email-and-newsletter.
@@ -16,7 +16,7 @@ version: 1.0.0
 # social-selling-and-dm
 
 The **consent-first DM conversation funnel** — turn intent signals into warm private conversations that
-capture an owned lead. The agent designs + drafts; **WoopSocial has no DM surface** — it publishes the
+capture an owned lead. The agent designs + drafts; **Metricool has no DM surface** — it publishes the
 **trigger posts**; the DM step is an **external official-Meta-API tool or a human.**
 
 ## The POV: the inbox converts — but only on permission
@@ -54,8 +54,8 @@ message craft; official-API tools: `references/dm-2026-reality.md`. Funnel archi
 templates, safety checklist + worked examples: `references/funnel-and-scripts.md`.
 
 ## Honest scope (never violate)
-- **WoopSocial has NO DM/comment surface** — it can't send DMs or run automation. The agent designs the
-  funnel + drafts the trigger post + DM sequence + scripts; **WoopSocial publishes the trigger posts.** The
+- **Metricool has NO DM/comment surface** — it can't send DMs or run automation. The agent designs the
+  funnel + drafts the trigger post + DM sequence + scripts; **Metricool publishes the trigger posts.** The
   DM automation runs in an **external official-Meta-API tool** (or a human sends warm DMs manually).
 - **Consent-first, warm-only** — **never cold-blast, scrape handles, or use password/unofficial tools.**
 - Respect 24h window, pacing, **one link / no shorteners**, no spam words, **opt-out**, **public**
@@ -72,14 +72,14 @@ replies (the triggering comment) · **email-and-newsletter** = the owned channel
 ## Where this connects
 Reads first: **brand-profile**, **voice-builder**, **goals-and-kpis**. Trigger post: **hook-writer**/
 **caption-writer** (the "comment KEYWORD" CTA), **reels-script**/**story-writer** → published by
-**scheduling-and-queue → WoopSocial**. Captures into: **email-and-newsletter**; magnet from
+**scheduling-and-queue → Metricool**. Captures into: **email-and-newsletter**; magnet from
 **lead-magnets-and-funnels**; paired with **link-in-bio-and-traffic**. Public side:
 **reply-and-comment-writer**, **engagement-routine**, **community-management**. Measure/test:
 **analytics-and-reporting** (external-tool/GA4), **experimentation** (A/B the CTA + DM copy). The DM send
 itself stays external/human.
 
 ## Definition of done
-A consent-first funnel built on an opt-in trigger (a "comment KEYWORD" post WoopSocial publishes); a warm,
+A consent-first funnel built on an opt-in trigger (a "comment KEYWORD" post Metricool publishes); a warm,
 fast, human DM sequence (one question each, no first-message links/shorteners, distinct per trigger) that
 delivers value, captures the email, and routes high-intent to a human — all inside the 24h window, then
 moved to email; official-Meta-API tool (or manual warm sending) specified, never cold/scraping/password

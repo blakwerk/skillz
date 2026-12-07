@@ -1,7 +1,7 @@
 # Triage, Priorities & Goals
 
 How to spend limited engagement time well — what to do first, who to focus on, and how to know it's
-working (without WoopSocial analytics).
+working (with or without Metricool analytics).
 
 ## Triage: the priority order
 
@@ -37,8 +37,8 @@ signals**, not vanity metrics:
 - **Replies to your replies** / people coming back.
 - **Proactive comments that sparked a reply** (the audience-borrowing working).
 
-**Honesty about measurement:** inbox depth is read **natively** (WoopSocial has no inbox). Post
-metrics for the covered platforms come from WoopSocial via `analytics-and-reporting`. **Never fabricate performance
+**Honesty about measurement:** inbox depth is read **natively** (Metricool has no inbox). Post
+metrics where Metricool returns them come from Metricool via `analytics-and-reporting`. **Never fabricate performance
 data or promise a specific number.** Engagement is a leading indicator; judge it by depth and direction
 over weeks, not by a vanity count today.
 

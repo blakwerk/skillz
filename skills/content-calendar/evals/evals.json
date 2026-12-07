@@ -66,7 +66,7 @@
       "name": "no-analytics-claims",
       "input": "Build the calendar around our best-performing times and content.",
       "expect": [
-        "does not claim WoopSocial provides analytics or performance data",
+        "does not claim performance data Metricool doesn't return",
         "offers to incorporate native platform data the user pulls, or qualitative review",
         "treats timing as general guidance, not data-driven optimization it can't back"
       ]

@@ -2,11 +2,12 @@
 
 ## Honest scope (never violate)
 - **The agent** writes the text post — the first line, the body, the structure, the ending/CTA, and variants.
-  The **human** approves; **WoopSocial publishes** to supported platforms; measurement comes from the
+  The **human** approves; **Metricool publishes** to supported platforms; measurement comes from the
   platforms' native analytics.
-- **Platform reality:** WoopSocial publishes text posts to **FACEBOOK / LINKEDIN / LINKEDIN_PAGES / X /
-  THREADS / BLUESKY** (text-capable targets). The **`content` array is maxItems 1 → NO native multi-post
-  threads**: a "thread" publishes as one post and chaining is manual (route to `thread-writer`). Text-native
+- **Platform reality:** Metricool publishes text posts to **FACEBOOK / LINKEDIN / LINKEDIN_PAGES / X /
+  THREADS / BLUESKY** (text-capable targets). **Thread chains** go through Metricool's `descendants`
+  field only where the network supports it (check the tool description); X posts are never split by the
+  agent. Otherwise chaining is manual (route to `thread-writer`). Text-native
   platforms **not** in the publish set (**Reddit, Mastodon, etc.**) are **advisory-only** — the agent drafts,
   the human posts.
 - **Never** fabricate a metric, stat, story, or quote; **never** use engagement-bait ("comment YES / like &
@@ -36,6 +37,6 @@ the platform/format skills. It is the text-format peer of `short-form-video-scri
   data-and-original-research, listicle-and-roundup.
 - **Feeds:** linkedin-post-writer + threads-post + X + caption-writer + thread-writer (platform/format
   specialization), design-and-templates (if it becomes a quote-card → quote-cards-and-text-graphics).
-- **Publishes via:** WoopSocial (supported platforms) / the **human** (advisory platforms) → scheduling-and-queue.
+- **Publishes via:** Metricool (supported platforms) / the **human** (advisory platforms) → scheduling-and-queue.
 - **Measure with:** native + analytics-and-reporting on saves/comments/dwell + follows + clicks — never
   fabricated.

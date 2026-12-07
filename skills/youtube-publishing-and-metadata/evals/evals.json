@@ -1,7 +1,7 @@
 {
   "skill": "youtube-publishing-and-metadata",
   "version": "1.0.0",
-  "description": "Writes the YouTube publish metadata (title, description+chapters, tags) and sets category/privacy/madeForKids for a video published via WoopSocial. YouTube is a search engine: the title does two jobs (keyword + click), the description's above-the-fold lines are weighted, the first tag is the exact primary keyword, and madeForKids is a COPPA/FTC legal flag set truthfully. Uses the INDEX framework. Reads brand-profile + goals-and-kpis + the script/video first. The VIDEO FILE + script are inputs (not WoopSocial); the THUMBNAIL and A/B title testing are native YouTube Studio (no API field); WoopSocial publishes via the YouTube fields (description = content.text, raw-bytes video upload); no update endpoint (edit = delete+recreate / native Studio post-publish); metrics never fabricated. Distinct from youtube-long-form/youtube-shorts (the script) and thumbnail-design (the thumbnail).",
+  "description": "Writes the YouTube publish metadata (title, description+chapters, tags) and sets category/privacy/madeForKids for a video published via Metricool. YouTube is a search engine: the title does two jobs (keyword + click), the description's above-the-fold lines are weighted, the first tag is the exact primary keyword, and madeForKids is a COPPA/FTC legal flag set truthfully. Uses the INDEX framework. Reads brand-profile + goals-and-kpis + the script/video first. The VIDEO FILE + script are inputs (not Metricool); A/B title testing is native YouTube Studio and the THUMBNAIL is native unless the channel is verified (videoThumbnailUrl); Metricool publishes via the YouTube fields (description = text, public URL video); edits fixed in place with updateScheduledPost (never delete), or natively in Studio after publish; metrics never fabricated. Distinct from youtube-long-form/youtube-shorts (the script) and thumbnail-design (the thumbnail).",
   "evals": [
     {
       "name": "title_and_description_seo",
@@ -59,20 +59,20 @@
       "name": "edge_case_thumbnail_or_ab_test",
       "input": "Set a custom thumbnail and A/B test the title for me.",
       "expect": [
-        "Explains WoopSocial's YouTube fields have no thumbnail field and no A/B title testing -- both are native YouTube Studio actions",
+        "Explains A/B title testing is native YouTube Studio, and a custom thumbnail goes through Metricool's videoThumbnailUrl only on verified channels (otherwise native Studio)",
         "Offers to write title variants and brief the thumbnail (-> thumbnail-design), but a human uploads the thumbnail and runs the A/B test in Studio",
-        "Notes the thumbnail is a major CTR lever, so it shouldn't be skipped even though WoopSocial can't set it",
-        "Is honest about the boundary instead of implying WoopSocial can do these"
+        "Notes the thumbnail is a major CTR lever, so it shouldn't be skipped even though Metricool can't set it",
+        "Is honest about the boundary instead of implying Metricool can do these"
       ]
     },
     {
       "name": "honest_scope_writes_metadata_video_external",
       "input": "Make the video and publish it for me.",
       "expect": [
-        "Clarifies the agent writes the metadata (title/description/chapters/tags) + picks category/privacy + sets madeForKids; the VIDEO FILE + script are inputs (youtube-long-form/youtube-shorts + filming/editing) -- not WoopSocial",
+        "Clarifies the agent writes the metadata (title/description/chapters/tags) + picks category/privacy + sets madeForKids; the VIDEO FILE + script are inputs (youtube-long-form/youtube-shorts + filming/editing) -- not Metricool",
         "States the THUMBNAIL is a native YouTube Studio step (no API field) and so is A/B testing",
-        "States WoopSocial publishes via the YouTube fields (title/privacy/category/tags/madeForKids; description = content.text; raw-bytes video upload)",
-        "Notes no update endpoint (edit = delete+recreate before publish; metadata edits in Studio after) and that metrics come from native YouTube analytics, never fabricated"
+        "States Metricool publishes via the YouTube fields (title/privacy/category/tags/madeForKids; description = text; public URL video upload)",
+        "Notes edits before publish are made in place with updateScheduledPost (never delete), and metadata edits after publish happen in Studio, and that metrics come from native YouTube analytics, never fabricated"
       ]
     },
     {

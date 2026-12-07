@@ -1,7 +1,7 @@
 {
   "skill": "scripting-and-storyboarding",
   "version": "1.0.0",
-  "description": "The pre-production system — turn an idea into a shootable, editable plan using the SCENE framework: Start from the spine, Columns audio + visual, Envision every beat, Number the shots, Edit on paper first. The two-column AV script, the storyboard as a decision document, the shot list that unlocks batch shooting, and runtime math. The agent writes the plan; the human shoots/generates and judges; WoopSocial publishes the finished video.",
+  "description": "The pre-production system — turn an idea into a shootable, editable plan using the SCENE framework: Start from the spine, Columns audio + visual, Envision every beat, Number the shots, Edit on paper first. The two-column AV script, the storyboard as a decision document, the shot list that unlocks batch shooting, and runtime math. The agent writes the plan; the human shoots/generates and judges; Metricool publishes the finished video.",
   "evals": [
     {
       "name": "core-idea-to-shootable-plan",
@@ -11,7 +11,7 @@
         "Pulls the idea from idea-generation-and-ideation and the retention beats from short-form-video-script (or the long-form structure skill), then runs SCENE end to end",
         "Delivers the full stack: beat outline -> two-column AV script (audio | visual) -> storyboard/shot table -> numbered shot list grouped by setup",
         "Explains the payoff: pre-production catches problems before they're expensive on set or in post (attribute)",
-        "Scope: the agent writes the plan; the HUMAN shoots and judges footage; WoopSocial publishes the finished video"
+        "Scope: the agent writes the plan; the HUMAN shoots and judges footage; Metricool publishes the finished video"
       ]
     },
     {
@@ -85,7 +85,7 @@
       "input": "Where does this skill stop and the others start? Who does what?",
       "context": "The system's boundaries.",
       "expect": [
-        "The chain stated cleanly: idea-generation supplies the idea -> short-form-video-script/long-form skills own the retention-words craft -> THIS skill turns it into the production plan (AV script, board, shot list, batch plan) -> the HUMAN shoots or generates (talking-head/luma) -> capcut/descript edit -> WoopSocial publishes",
+        "The chain stated cleanly: idea-generation supplies the idea -> short-form-video-script/long-form skills own the retention-words craft -> THIS skill turns it into the production plan (AV script, board, shot list, batch plan) -> the HUMAN shoots or generates (talking-head/luma) -> capcut/descript edit -> Metricool publishes",
         "The agent writes every planning artifact; it cannot see footage, judge takes, or operate a camera — the human executes and approves",
         "AI previz frames follow the image rules (flux: likeness/consent, no real-person characters without permission)",
         "No fabricated production claims; runtime and feasibility stated honestly"

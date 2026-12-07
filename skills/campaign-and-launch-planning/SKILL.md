@@ -5,8 +5,8 @@ description: >-
   channel by channel. Use when someone wants to plan a launch, product drop, campaign, big
   announcement, waitlist/pre-launch push, or coordinated multi-platform moment. Plans a time-boxed
   campaign as ONE story across three phases (tease -> launch -> sustain) toward a single goal, and
-  schedules the coordinated social posts via WoopSocial. Uses the STORY framework. Reads
-  brand-profile + goals-and-kpis first. WoopSocial schedules + publishes the social posts on the
+  schedules the coordinated social posts via Metricool. Uses the STORY framework. Reads
+  brand-profile + goals-and-kpis first. Metricool schedules + publishes the social posts on the
   timeline; the waitlist/hub, email sequence, checkout, paid ads, press/creator outreach, and
   livestream are external/native, and conversion/ROI come from native analytics + the store (never
   fabricated). Urgency must be credible (no fake countdowns/scarcity). Distinct from
@@ -18,7 +18,7 @@ version: 1.0.0
 # campaign-and-launch-planning
 
 A **strategy/orchestration skill** — plan the time-boxed campaign (goal, phases, week-by-week map, the brief,
-the posts) and let **WoopSocial schedule + publish the coordinated social posts** on the timeline. The agent
+the posts) and let **Metricool schedule + publish the coordinated social posts** on the timeline. The agent
 **plans + writes + schedules the social side**; the **waitlist/hub, email, ads, checkout, press, and
 livestream are external/native.**
 
@@ -29,7 +29,7 @@ disconnected campaigns. Three forces win it: **anticipation** (a waitlist/emotio
 day into a confirmation — launches with real pre-launch marketing see ~30% higher day-one sales; Waitlister,
 vendor-directional), **velocity** (a concentrated coordinated push
 beats a slow drip — algorithms reward it), and **proof** (post-launch is where you compound trust or confirm
-it was noise). WoopSocial's role is the thing a launch needs most: **coordinated multi-platform publishing**
+it was noise). Metricool's role is the thing a launch needs most: **coordinated multi-platform publishing**
 on the timeline.
 
 ## Read these first
@@ -64,8 +64,8 @@ platform grid + urgency mechanics + worked examples: `references/launch-plan-and
 ## Honest scope (never violate)
 - **The agent** plans the campaign + writes the **brief**, the **week-by-week map**, and the **posts**, and
   designs the phases/urgency/hero moments.
-- **WoopSocial schedules + publishes the coordinated social posts** on the timeline (`SCHEDULE_FOR_LATER` +
-  per-platform fields; validate via `platform-specs-and-validation`). It does **not** host the **waitlist/
+- **Metricool schedules + publishes the coordinated social posts** on the timeline (scheduled with auto-publish +
+  per-network fields; checked via `platform-specs-and-validation`). It does **not** host the **waitlist/
   landing-page/hub**, send the **email sequence** (an ESP does), process **checkout/the sale**, run **paid
   ads**, do **press/creator outreach** (human/DM), run the **livestream** (native), or measure **conversions/
   ROI** (native analytics + the store).
@@ -85,7 +85,7 @@ Reads first: **brand-profile**, **goals-and-kpis**, **competitor-analysis**. Orc
 **lead-magnets-and-funnels**/**link-in-bio-and-traffic** (the hub/waitlist), **email-and-newsletter** (the
 parallel sequence), **collabs-and-cross-promotion**/**ugc-and-influencer** (press/creator/partner moments),
 **livestream-and-realtime** (the live), the **format skills** + **thumbnail-design** (assets),
-**cross-platform-repurposing** (one asset → many cuts). Publishes via: **scheduling-and-queue → WoopSocial**
+**cross-platform-repurposing** (one asset → many cuts). Publishes via: **scheduling-and-queue → Metricool**
 (the coordinated timeline) + **platform-specs-and-validation**; **content-calendar** reserves the slots.
 Measures with: **analytics-and-reporting** + the store. Hub, email, ads, checkout, press, live + conversion
 measurement stay external/native.
@@ -95,6 +95,6 @@ One primary goal + metric set and a one-page launch brief written; a launch type
 picked; the three-phase arc designed as one story with a week-by-week map and 1–2 hero moments per phase; a
 waitlist/hub + referral and BTS/proof/press in pre-launch; a coordinated launch-day push behind one CTA with
 credible urgency; a post-launch proof + sustain plan that closes the signed-up→used gap; per-channel numbers
-read against targets; the social posts scheduled/published via WoopSocial while the hub, email, ads, checkout,
+read against targets; the social posts scheduled/published via Metricool while the hub, email, ads, checkout,
 press, live, and conversion measurement stay external/native; nothing fabricated and no fake urgency;
 correctly distinguished from content-calendar and goals-and-kpis.

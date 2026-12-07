@@ -7,8 +7,8 @@ description: >-
   participants. Low-friction taps are high-value algorithmic signals, and every interaction doubles as
   audience research. Uses the REACT framework. Reads brand-profile + audience-research + voice-builder
   first. The agent designs the mechanic, questions, copy, and the close-the-loop plan; the HUMAN adds
-  native interactive elements in-app — stickers and live AMAs are NATIVE-ONLY (WoopSocial cannot attach
-  stickers or read results); WoopSocial publishes the feed-post versions. NEVER fabricates or rigs
+  native interactive elements in-app — stickers and live AMAs are NATIVE-ONLY (Metricool cannot attach
+  stickers or read results); Metricool publishes the feed-post versions. NEVER fabricates or rigs
   results or fakes participation; consent before sharing anyone's answer. Distinct from
   community-management, reply-and-comment-writer, livestream-and-realtime, and ugc-and-influencer.
 version: 1.0.0
@@ -18,7 +18,7 @@ version: 1.0.0
 
 The **participation format** — give a reason to participate, make the first tap effortless, ask something
 specific, close the loop, and turn responses into content + insight. The agent designs the mechanic; the **human
-adds native stickers in-app**; **WoopSocial publishes** the feed-post versions. (Every interaction doubles as
+adds native stickers in-app**; **Metricool publishes** the feed-post versions. (Every interaction doubles as
 audience research.)
 
 ## The POV: participation beats consumption — but only if the ask does a job
@@ -63,8 +63,8 @@ content-2026-reality.md`. The mechanic menu, friction ladder, classic stacks, ca
 ## Honest scope (never violate)
 - **The agent** designs the mechanic (ask, questions/options, copy, stacks, loop plan) and drafts everything; the
   **human adds native elements in-app** — poll/quiz/question/slider/Add-Yours stickers and live AMAs are
-  **native-only**: WoopSocial **cannot attach stickers, auto-DM voters, or read sticker results** (the human reads
-  and reports back); **WoopSocial publishes** the feed-post versions + reads native post analytics.
+  **native-only**: Metricool **cannot attach stickers, auto-DM voters, or read sticker results** (the human reads
+  and reports back); **Metricool publishes** the feed-post versions + reads native post analytics.
 - **Never** fabricate/rig results, astroturf fake questions or accounts, fabricate quiz facts, or fake
   participation; **consent** before sharing anyone's answer (question boxes aren't anonymous); **no sensitive-data
   harvesting** via casual polls (YMYL asks: opt-in framing, anonymized sharing with permission, resource pointer);
@@ -85,7 +85,7 @@ Reads first: **brand-profile** + **audience-research** + **voice-builder.** Feed
 result is a signal), the **content pipeline** (results → follow-ups), **reply-and-comment-writer** (the loop),
 **ugc-and-influencer** (challenge UGC), **community-management**, **lead-magnets-and-funnels** (an off-platform
 quiz as a lead magnet), **livestream-and-realtime** (live AMA mechanics). Publishes via: feed-post versions →
-**scheduling-and-queue → WoopSocial**; native stickers/lives → the **human**, in-app. Measure with: native
+**scheduling-and-queue → Metricool**; native stickers/lives → the **human**, in-app. Measure with: native
 taps/votes/answers + replies + results shares (human-read) + **analytics-and-reporting** on the feed posts —
 never fabricated.
 
@@ -96,7 +96,7 @@ stacks), the questions are specific (scoped AMAs, concrete polls, true quiz fact
 loop is closed (results shared back, answers posted publicly with permission and batched into a series, replies
 drafted and human-sent), and the real responses are turned into follow-up content + audience-research signals with
 honest framing (direction, not a study); the native-only reality stated plainly (the human adds stickers and runs
-lives in-app; WoopSocial publishes the feed-post versions and cannot attach stickers, auto-DM, or read sticker
+lives in-app; Metricool publishes the feed-post versions and cannot attach stickers, auto-DM, or read sticker
 results); consent, sensitive-data care, contest compliance, and injection safety handled; **nothing rigged,
 astroturfed, fabricated, or faked**; and correctly distinguished from community-management, reply-and-comment-
 writer, livestream-and-realtime, ugc-and-influencer, and data-and-original-research.

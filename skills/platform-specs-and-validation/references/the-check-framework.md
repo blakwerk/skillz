@@ -1,39 +1,37 @@
-# The CHECK framework — make a post publish-ready on every target
+# The CHECK framework — make a post publish-ready on every network
 
-A fan-out post lands correctly only when **every target's required fields, media rules, and limits are
-satisfied** — because `POST /posts` validates **atomically** (one bad target fails the whole post) and
-there's **no update** to fix it after. CHECK gets a post publish-ready, then validates. This is the
-**keystone the format skills point to** for the validate-before-publish step.
+Metricool has no dry-run validate call, and an error on the same input is final. CHECK gets
+every network's data object right before `createScheduledPost`.
 
-## C — Collect the targets + project
-- List the **social-account targets** and confirm they're in the **same project** (cross-project = error).
-  Note each platform so you know which field set applies.
+## C — Collect the networks + brand
+- `getBrandSettings`: the brand's connected networks and time zone. One brand per post; never
+  post one brand's content to another.
 
-## H — Hydrate per-platform required fields
-- Fill each target's **required fields** (see the matrices): FB/IG `postType`; TikTok's eight; YouTube
-  `title`+`privacy`; Pinterest `pinterestBoardId`. **Resolve account-specific values** (Pinterest board,
-  TikTok `privacyLevel`) from **`GET /social-accounts/{id}/platform-inputs`** — don't guess.
+## H — Hydrate per-network fields
+- Fill each provider's data object (see `metricool-publish-spec.md`): Instagram `type`; TikTok
+  privacy and toggles; YouTube `title`, `type`, `privacy`, `madeForKids`; Pinterest `boardId`.
+- Account values: Pinterest board by numeric id or exact name; TikTok privacy from the brand's
+  rules (`PUBLIC_TO_EVERYONE` unless the person says otherwise).
 
 ## E — Enforce media + content rules
-- Apply the **media gotchas**: FB no image+video mix; IG Stories need media; **Pinterest single media**;
-  TikTok PHOTO vs VIDEO field applicability. Where one content item can't fan out cleanly, use
-  **`contentOverride`** per target or **separate posts.** Respect text limits (e.g. Threads ~500).
+- Instagram REEL/TRIAL_REEL need video; POST needs an image; YouTube needs video; Pinterest needs
+  an image and a board; Bluesky ≤300 characters; X stays one post.
+- Where one content item can't fan out cleanly (a carousel to YouTube, a Pin that needs its own
+  image), make separate posts.
 
-## C — Confirm truthful declarations (human-judgment)
-- Disclosure/compliance flags are **truthful declarations, not validation knobs**: TikTok `isBrandedContent`/
-  `isYourBrand`, YouTube `madeForKids`. **Never flip them to clear an error** — fix the real field instead.
-  These stay with the **person's judgment.**
+## C — Confirm truthful declarations (human judgment)
+- AI labels, TikTok commercial-content flags and YouTube `madeForKids` are **truthful
+  declarations, not knobs**. Never flip them to clear an error; fix the real field.
 
-## K — Knock it through validation
-- Run **`POST /posts/validate`** → `isValid` + `errors` + `warnings` (same rules as create). **Resolve all
-  errors, review warnings**, then create. **No update** → if you must change it, **delete + recreate**
-  (only while `NOT_STARTED`).
+## K — Knock it through
+- Create one post and read the response. Then the rest. On an error, fix the input and resend
+  only that post. A wrong scheduled post is fixed with `updateScheduledPost`, never deleted.
 
-## The publish-readiness brief a request should fill
+## The publish-readiness brief
 ```
-TARGETS: the social accounts (same project) + each platform
-REQUIRED FIELDS: per-target required set hydrated; account values from platform-inputs (board, privacyLevel)
-MEDIA/CONTENT: media rules satisfied; contentOverride/separate posts where fan-out conflicts; limits respected
-DECLARATIONS: disclosure/madeForKids truthful (human call) - never flipped to pass validation
-VALIDATE: POST /posts/validate -> fix errors/warnings -> create (atomic); no update -> delete+recreate; metrics native
+BRAND: blogId + time zone (getBrandSettings); networks in the post
+FIELDS: each provider's data object complete (type / privacy / board / title / madeForKids)
+MEDIA/CONTENT: media rules satisfied; separate posts where fan-out conflicts; limits respected
+DECLARATIONS: AI labels, commercial content, madeForKids truthful - never flipped to pass
+CREATE: one test post -> read -> rest; fix in place with updateScheduledPost; never delete
 ```

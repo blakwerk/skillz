@@ -7,8 +7,8 @@ description: >-
   the A/B test plan: a thumbnail is a promise, not a poster, designed as a unit with the title and
   legible on mobile. Uses the CLICK framework. Reads brand-profile + the video/title first. A HUMAN
   or an image/design tool (nano-banana/ideogram/Canva/designer) creates the final raster; the
-  YouTube custom thumbnail is uploaded NATIVELY in Studio (WoopSocial has no thumbnail field) and
-  Test & Compare is native; TikTok/IG-Reel covers use WoopSocial's cover field via those format
+  YouTube custom thumbnail is uploaded NATIVELY in Studio (Metricool can set it only on verified channels) and
+  Test & Compare is native; TikTok/IG-Reel covers use Metricool's cover field via those format
   skills. No clickbait, no unconsented real-person/deepfake faces, CTR never fabricated. Distinct
   from youtube-publishing-and-metadata (the metadata) and nano-banana/ideogram (which generate the
   raster this briefs).
@@ -19,7 +19,7 @@ version: 1.0.0
 
 A **design-craft skill** — write the promise, design the concept + text, produce the **brief**, and plan the
 **A/B test**. The agent **designs + briefs + plans**; a **human or image tool makes the raster**; the
-**YouTube thumbnail is uploaded + tested natively** (no WoopSocial field).
+**YouTube thumbnail is uploaded + tested natively** (Metricool's videoThumbnailUrl only on verified channels; A/B testing is native).
 
 ## The POV: a promise, not a poster — designed as a unit with the title
 A thumbnail drives **~70–80% of click decisions**, and the viewer decides in **under a second** — so its job
@@ -62,9 +62,9 @@ The promise template, design checklist, spec block, A/B plan + worked examples:
 ## Honest scope (never violate)
 - **The agent** writes the promise/concept/text/**brief** and can **critique a mockup** — but a **HUMAN or
   image tool** (`nano-banana`/`ideogram`/Canva/a designer) **creates the final raster.**
-- **The YouTube custom thumbnail is uploaded NATIVELY in Studio — WoopSocial has no thumbnail field** — and
+- **The YouTube custom thumbnail is uploaded NATIVELY in Studio — Metricool's videoThumbnailUrl works only on verified channels** — and
   **Test & Compare is native** (a human uploads + runs it). **TikTok/IG-Reel covers** are different: those
-  use **WoopSocial's `cover` field** via `tiktok-video-publishing`/the IG skill.
+  use **Metricool's `cover` field** via `tiktok-video-publishing`/the IG skill.
 - **No clickbait** (the thumbnail must keep the promise — the watch-time test punishes deception); **no
   unconsented real-person/deepfake faces**; **never fabricate a CTR** (real testing/native analytics only).
   (Scope, distinctions + connections: `references/scope-and-connections.md`.)
@@ -82,7 +82,7 @@ thumbnail words), **youtube-publishing-and-metadata** (title as a unit with the 
 **experimentation** (A/B discipline), **competitor-analysis** (preview against ranking thumbnails). Hands to:
 a **human** to render + **upload the YouTube thumbnail natively** + run **Test & Compare**;
 **analytics-and-reporting** reads CTR/watch-time back. The raster, native upload, and native A/B test stay
-outside WoopSocial.
+outside Metricool.
 
 ## Definition of done
 A one-sentence promise written and the thumbnail designed as a unit with the title (show vs tell, no

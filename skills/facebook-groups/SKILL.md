@@ -6,7 +6,7 @@ description: >-
   Group, decide Group vs Page, or turn a community into leads. Groups reach 40-50% of members per post vs
   ~1.5% for Pages; Facebook deliberately favors Groups. Uses the TRIBE framework. Reads brand-profile +
   goals-and-kpis first. The agent designs the group strategy (niche, setup, content, growth, moderation,
-  value-first monetization) and drafts group posts + the join-funnel content. CRUCIAL: WoopSocial does
+  value-first monetization) and drafts group posts + the join-funnel content. CRUCIAL: Metricool does
   NOT post to Groups -- it publishes the Page + cross-channel content that funnels people to JOIN;
   in-group posting, admin, moderation, and Group analytics stay native/human, routed to
   community-management. No automation/spam or fake members; value-first, never fabricates metrics.
@@ -18,7 +18,7 @@ version: 1.0.0
 
 The **Groups-as-organic-surface strategy** — build a niche group as a community asset (10–30× Page reach) and
 grow it value-first. The agent **designs the strategy + drafts the group posts + drafts the Page/cross-channel
-content that drives joins**; **WoopSocial publishes the Page + cross-channel funnel content (not group
+content that drives joins**; **Metricool publishes the Page + cross-channel funnel content (not group
 posts)**; **in-group posting, admin, and moderation are human/native → `community-management`.**
 
 ## The POV: Groups are Facebook's last organic goldmine
@@ -27,7 +27,7 @@ posts)**; **in-group posting, admin, and moderation are human/native → `commun
 users** across **10M+ groups**, Facebook **deliberately favors Groups** (the Andromeda AI reads back-and-forth
 conversation as **meaningful social interaction**). The mindset is **community engineering, not broadcasting**:
 a niche **Private (Visible)** group as a compounding asset, **value first, trust second, sales third.**
-WoopSocial can't post to Groups — it publishes the **Page + cross-channel content that funnels people to
+Metricool can't post to Groups — it publishes the **Page + cross-channel content that funnels people to
 join**, while the group itself is native.
 
 ## Read these first
@@ -45,7 +45,7 @@ join**, while the group itself is native.
   bulk-poster automation or bought members (ToS/ban risk).*
 - **B — Build trust before selling:** value first → trust → sales; **no selling in the first 30 days**; a warm
   niche → ~20–23% conversion / $3–15K/mo.
-- **E — Extend from the Page (group stays native):** **WoopSocial publishes the Page + cross-channel content
+- **E — Extend from the Page (group stays native):** **Metricool publishes the Page + cross-channel content
   that drives joins**; in-group posting, admin, moderation + analytics are human/native →
   `community-management` + `crisis-and-moderation`.
 
@@ -64,8 +64,8 @@ funnel + worked examples: `references/setup-growth-and-monetization.md`.
 ## Honest scope (never violate)
 - **The agent** designs the strategy, **drafts the group posts**, and **drafts the Page/cross-channel content
   that drives joins.**
-- **WoopSocial does NOT post to Groups.** The **`FACEBOOK` platform is the Page** (no Group target) —
-  WoopSocial publishes the **Page + cross-channel content that funnels people to JOIN the group.**
+- **Metricool does NOT post to Groups.** The **`FACEBOOK` platform is the Page** (no Group target) —
+  Metricool publishes the **Page + cross-channel content that funnels people to JOIN the group.**
 - **Native/human (→ `community-management` + `crisis-and-moderation`):** in-group **posting, admin, membership
   questions, moderation, Group analytics.**
 - **No bulk-poster/automation blasting** (ToS/ban risk); **no fake members/bots**; **value-first, not
@@ -83,11 +83,11 @@ runs here) · **crisis-and-moderation** = moderation/crisis · **lead-magnets-an
 ## Where this connects
 Reads first: **brand-profile**, **goals-and-kpis**. Routes execution to: **community-management** (in-group
 engagement + admin), **crisis-and-moderation** (moderation), **reply-and-comment-writer** (the replies).
-Funnels from/to: **facebook-strategy** (the Page that drives joins — what WoopSocial publishes),
+Funnels from/to: **facebook-strategy** (the Page that drives joins — what Metricool publishes),
 **lead-magnets-and-funnels**/**email-and-newsletter** (capture via membership questions),
 **creator-monetization** (offers to the warm audience), **link-in-bio-and-traffic** (the join link),
 **caption-writer**/**reels-script**/**nano-banana** (the Page + group content). Publishes via:
-**scheduling-and-queue → WoopSocial** — the **Page + cross-channel join-funnel content only** (the group is
+**scheduling-and-queue → Metricool** — the **Page + cross-channel join-funnel content only** (the group is
 native). Measures with: native **Group Insights** + **analytics-and-reporting** (acceptance, retention, engaged
 members). In-group posting, admin, moderation + analytics stay native/human.
 
@@ -97,6 +97,6 @@ made honestly and membership questions/rules advised); a two-way daily engagemen
 first-30–60-min responses, no day-one selling, no post-and-ghost) with the in-group execution routed to
 community-management + crisis-and-moderation; a quality-growth plan (email/social invites, admin partnerships, a
 lead magnet, ads to the join link, genuine cross-posting — not automation/bots — at 200–500/month); a
-value-first monetization ladder; the Page + cross-channel join-funnel content published via WoopSocial while
+value-first monetization ladder; the Page + cross-channel join-funnel content published via Metricool while
 in-group posting/admin/moderation/analytics stay native; no bulk-automation, no fake members, no fabricated
 metrics or revenue; correctly distinguished from facebook-strategy and community-management.

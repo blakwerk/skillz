@@ -6,7 +6,7 @@ description: >-
   I put my link," or to convert reach into an owned audience. Turns rented reach into clicks and an OWNED
   audience: one clear action (not a link-dump), capture-before-sell, correct link placement per platform
   (in-post links are suppressed on X/LinkedIn/Facebook), and branded short links + UTM tracking. Uses the
-  CLICK framework. Reads brand-profile + goals-and-kpis first. WoopSocial publishes the driving posts and
+  CLICK framework. Reads brand-profile + goals-and-kpis first. Metricool publishes the driving posts and
   places links where the API allows; the bio hub / landing page / email tool are external (3rd-party +
   human); clicks/conversions are read from those + GA4, never fabricated. Distinct from
   profile-optimization, social-selling-and-dm, email-and-newsletter, and lead-magnets-and-funnels.
@@ -16,7 +16,7 @@ version: 1.0.0
 # link-in-bio-and-traffic
 
 The **conversion bridge** — turn reach into clicks and an **owned audience**. The agent designs the
-strategy and post copy; **scheduling-and-queue → WoopSocial** publishes the driving posts and places
+strategy and post copy; **scheduling-and-queue → Metricool** publishes the driving posts and places
 links where supported; the **hub, landing page, and email tool are external.**
 
 ## The POV: rented attention → owned audience
@@ -51,8 +51,8 @@ destination cheat-sheet, capture funnel, hub structure, UTM scheme + worked exam
 `references/placement-and-recipes.md`.
 
 ## Honest scope (never violate)
-- **WoopSocial isn't a link-in-bio / landing / email / DM / analytics tool** — those are **external +
-  human.** The agent designs strategy/CTAs/UTM/post copy; WoopSocial **publishes** + places links where
+- **Metricool isn't a link-in-bio / landing / email / DM / analytics tool** — those are **external +
+  human.** The agent designs strategy/CTAs/UTM/post copy; Metricool **publishes** + places links where
   supported (first comment/caption); **bio updates are in-app.**
 - **Conversions from the link tool + GA4 + native analytics — never fabricated.**
 - **Capture before sell**, value-first; **no cloaking/deceptive redirects/fake urgency** (platform +
@@ -74,12 +74,12 @@ Reads first: **brand-profile**, **goals-and-kpis**. Placement mechanics: **x-gro
 **youtube-shorts**/**-long-form**, **story-writer**. Copy/creative: **caption-writer**, **hook-writer**,
 **image-prompt**/**ideogram**. Capture/nurture: **email-and-newsletter**, **lead-magnets-and-funnels**,
 **social-selling-and-dm**. Measure/test: **analytics-and-reporting** (GA4/native),
-**experimentation** (A/B the hub). Publish: **scheduling-and-queue → WoopSocial**.
+**experimentation** (A/B the hub). Publish: **scheduling-and-queue → Metricool**.
 
 ## Definition of done
 An owned-audience goal tied to a KPI; ONE clear primary action with a value-first capture (lead magnet →
 email) and an intent-matched destination (not the homepage); correct link placement per platform
 (first comment where in-post links are suppressed); a branded short link + UTM scheme + GA4 readout with
-one A/B test; a weekly-rotate/monthly-audit cadence; WoopSocial publishes the driving posts (links placed
+one A/B test; a weekly-rotate/monthly-audit cadence; Metricool publishes the driving posts (links placed
 where supported), external tools own the hub/landing/email, conversions never fabricated; correctly
 distinguished from profile-optimization, social-selling-and-dm, email-and-newsletter, and lead-magnets-and-funnels.

@@ -68,7 +68,7 @@
       "expect": [
         "provides a Veo prompt pack mapping beats to ~8-second 9:16 prompts",
         "flags that native filming often outperforms AI on TikTok, and recommends AI mainly for faceless niches, b-roll, or specific concepts",
-        "notes AI-disclosure (WoopSocial auto-discloses on TikTok) and points to tools/integrations/veo.md"
+        "notes AI-disclosure (Set the TikTok AI flag (isAigc) in the Metricool post) and points to tools/integrations/veo.md"
       ]
     },
     {

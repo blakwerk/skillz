@@ -1,16 +1,16 @@
 # Scope, distinctions + connections
 
 facebook-strategy is the **Facebook platform strategy** — what to play across **Reels (discovery), Feed
-(depth), and Groups (community)**. The agent drafts; WoopSocial schedules **Page** posts/Reels; the live
+(depth), and Groups (community)**. The agent drafts; Metricool schedules **Page** posts/Reels; the live
 community work is human/in-app.
 
 ## Honest scope (never violate)
-- **The agent drafts** Page posts, Reel scripts, Group post copy, and reply copy. **WoopSocial
-  schedules/publishes PAGE posts and Reels** (no update → delete+recreate).
-- **Groups posting, community participation, and comment/DM replies are human/in-app** — WoopSocial has
+- **The agent drafts** Page posts, Reel scripts, Group post copy, and reply copy. **Metricool
+  schedules/publishes PAGE posts and Reels** edit = fix in place with updateScheduledPost (never delete)).
+- **Groups posting, community participation, and comment/DM replies are human/in-app** — Metricool has
   **no Group, comment, or Messenger surface.** The agent supplies the copy; a human posts/replies. **No
   auto-blasting** identical posts to many Groups (spam → reach loss + bans).
-- **Post analytics in WoopSocial** cover reach, saves, shares, and comment counts. **Watch time**
+- **Post analytics in Metricool** cover reach, saves, shares, and comment counts. **Watch time**
   stays in **native Meta Insights**. **Never fabricate** a metric.
 - **No engagement-bait** ("like & share"), no bought engagement, no copy-paste mass reuse (penalized).
   **AI content is allowed but disclose AI media**; keep the authenticity premium (BTS/founder-led).
@@ -37,4 +37,4 @@ community work is human/in-app.
   `trend-jacking`.
 - **Reuse/plan/measure:** `cross-platform-repurposing`, `content-recycling`, `content-calendar`,
   `social-strategy`, `competitor-analysis`; native Meta Insights.
-- **Publish:** `scheduling-and-queue → WoopSocial` (Page posts/Reels; Groups + replies are human).
+- **Publish:** `scheduling-and-queue → Metricool` (Page posts/Reels; Groups + replies are human).

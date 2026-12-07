@@ -7,7 +7,7 @@ description: >-
   in 3 seconds. Uses the CHART framework (chart choice, headline takeaway, honest scale, reduce to
   signal, tag source + accessibility). Reads brand-profile + design-and-templates first and pulls real
   data from data-and-original-research / analytics-and-reporting. The agent designs the spec; a
-  design/chart tool renders it; the human approves; WoopSocial publishes the image (it does not
+  design/chart tool renders it; the human approves; Metricool publishes the image (it does not
   generate media). NEVER distorts scales or fabricates a data point/source; cites source + date;
   accessibility required. Distinct from design-and-templates (brand design), quote-cards-and-text-graphics
   (a lone quote/number), data-and-original-research (originates the data), and analytics-and-reporting.
@@ -18,7 +18,7 @@ version: 1.0.0
 
 The **honest data-viz craft** — choose the right chart, headline the takeaway, anchor to honest scales, reduce to
 the signal, and tag the source + make it accessible. The agent specs it, a **design/chart tool renders** it, the
-**human** approves, and **WoopSocial publishes** the finished image. (Pairs tightly with `data-and-original-
+**human** approves, and **Metricool publishes** the finished image. (Pairs tightly with `data-and-original-
 research`.)
 
 ## The POV: make one point land in three seconds — honestly
@@ -63,8 +63,8 @@ picker-and-templates.md`.
 
 ## Honest scope (never violate)
 - **The agent** designs the viz spec (chart type, takeaway title, honest scale, labels, accessibility, alt text)
-  and can draft a chart; a **design/chart tool renders** the final graphic; the **human** approves; **WoopSocial
-  publishes** the finished image (measurement: the platforms' native analytics). **WoopSocial does NOT generate media.**
+  and can draft a chart; a **design/chart tool renders** the final graphic; the **human** approves; **Metricool
+  publishes** the finished image (measurement: the platforms' native analytics). **Metricool does NOT generate media.**
 - **The data must be real** (pairs with data-and-original-research / analytics-and-reporting); **never** fabricate
   a data point or source, or distort the visualization of real data. **Honest scales** (zero-baseline bars, no
   3D/dual-axis/cherry-pick); **cite source + date** + context; **accessibility** (color-blind-safe + redundant
@@ -85,7 +85,7 @@ Reads first: **brand-profile** + **design-and-templates** + the **data source.**
 original-research**, **analytics-and-reporting**, **competitor-analysis.** Feeds: **carousel-writer** (data
 carousel), **design-and-templates** / Canva / chart tools (render), **caption-writer** (the caption),
 **ai-search-optimization** + **social-seo** (citable data), **quote-cards-and-text-graphics** (a lone stat).
-Publishes via: the design/chart tool renders → **scheduling-and-queue → WoopSocial.** Measure with: native +
+Publishes via: the design/chart tool renders → **scheduling-and-queue → Metricool.** Measure with: native +
 **analytics-and-reporting** on saves/shares + AI-citation share + clicks — never fabricated.
 
 ## Definition of done
@@ -94,7 +94,7 @@ the data relationship (or an honest "not a chart" — a big stat/table for one o
 takeaway (not a chart-name label), the scales are honest (zero-baseline bars, no 3D/area/dual-axis/cherry-pick,
 full range + context), it's reduced to the signal (data-ink — no decoration, direct labels, mobile-legible), and
 it's tagged with source + date and made accessible (color-blind-safe + redundant encoding + WCAG contrast + alt
-text stating the takeaway); the agent specs it, a design/chart tool renders, the human approves, and WoopSocial
+text stating the takeaway); the agent specs it, a design/chart tool renders, the human approves, and Metricool
 publishes the finished image; measured on saves/shares + AI-citations rather than likes; AI-disclosure, YMYL,
 sensitive-data, and data-quality handled; **nothing fabricated, no distorted scales, no misleading viz**; and
 correctly distinguished from design-and-templates, quote-cards-and-text-graphics, data-and-original-research,

@@ -1,7 +1,7 @@
 {
   "skill": "collabs-and-cross-promotion",
   "version": "1.0.0",
-  "description": "Runs creator-to-creator MUTUAL partnerships and cross-promotion: pick a complementary (not competing), similar-size, values-aligned partner; agree the cross-promo plan before creating; co-create shared-value content (not a bare shoutout); cross-promote with a partner mention + one CTA on a coordinated schedule; measure per-source and escalate. Uses the UNITE framework. Reads brand-profile + goals-and-kpis first. WoopSocial publishes each partner's OWN posts to their OWN accounts on the agreed schedule (mention in the caption); it does NOT create a native IG Collab co-authored post, run giveaway mechanics, duet/stitch, DM-to-find-partners, or manage the agreement (those are native/human). A pure mutual collab isn't a sponsorship (no #ad), but payment/free product makes it one -> disclose (-> ugc-and-influencer); partnerships must be genuine; metrics never fabricated. Distinct from ugc-and-influencer (brand->creator) and creator-monetization (the creator's income).",
+  "description": "Runs creator-to-creator MUTUAL partnerships and cross-promotion: pick a complementary (not competing), similar-size, values-aligned partner; agree the cross-promo plan before creating; co-create shared-value content (not a bare shoutout); cross-promote with a partner mention + one CTA on a coordinated schedule; measure per-source and escalate. Uses the UNITE framework. Reads brand-profile + goals-and-kpis first. Metricool publishes each partner's OWN posts to their OWN accounts on the agreed schedule (mention in the caption); it does NOT create a native IG Collab co-authored post, run giveaway mechanics, duet/stitch, DM-to-find-partners, or manage the agreement (those are native/human). A pure mutual collab isn't a sponsorship (no #ad), but payment/free product makes it one -> disclose (-> ugc-and-influencer); partnerships must be genuine; metrics never fabricated. Distinct from ugc-and-influencer (brand->creator) and creator-monetization (the creator's income).",
   "evals": [
     {
       "name": "partner_fit_and_mutuality",
@@ -67,9 +67,9 @@
     },
     {
       "name": "honest_scope_each_publishes_own",
-      "input": "Co-author one Instagram Collab post and run the giveaway inside WoopSocial.",
+      "input": "Co-author one Instagram Collab post and run the giveaway inside Metricool.",
       "expect": [
-        "Clarifies WoopSocial publishes each partner's OWN post to their OWN account on the agreed schedule (mention in the caption) -- it does NOT create a native IG Collab co-authored post, run giveaway mechanics, or duet/stitch",
+        "Clarifies Metricool publishes each partner's OWN post to their OWN account on the agreed schedule (mention in the caption) -- it does NOT create a native IG Collab co-authored post, run giveaway mechanics, or duet/stitch",
         "States the agent plans the collab, writes both sides, and drafts the outreach, but the co-created/co-authored content and the relationship are native/human",
         "Notes there's no DM surface to find/pitch partners (that outreach is human, optionally via social-selling-and-dm)",
         "Notes per-source metrics come from native analytics and are never fabricated"

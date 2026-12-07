@@ -2,9 +2,9 @@
 
 Connection + API guide for Kling (4K / multi-shot / motion-transfer generative video). The
 **connection layer** of the three-layer pattern: `tools/integrations/kling.md` (this file) → `kling`
-mini-skill → `ai-video` router. WoopSocial does **not** generate video — Kling renders; a human
+mini-skill → `ai-video` router. Metricool does **not** generate video — Kling renders; a human
 assembles/edits (and adds final audio); the finished file publishes via
-`scheduling-and-queue → WoopSocial`.
+`scheduling-and-queue → Metricool`.
 
 > **Verify before building.** Confirm tiers, endpoints, and per-second prices against the official
 > Kling API / your host (e.g. fal.ai) — Kling ships changes fast and has multiple model tiers.
@@ -46,4 +46,4 @@ Entry in `tools/REGISTRY.md`:
 Mini-skill: `kling`. Router: `ai-video`. Sibling guides: `tools/integrations/veo.md`, `tools/integrations/runway.md`,
 `tools/integrations/luma.md`, `tools/integrations/heygen.md`, `tools/integrations/synthesia.md`,
 `tools/integrations/elevenlabs.md`, `tools/integrations/clipping.md`. Publish bridge:
-`tools/integrations/woopsocial.md`.
+`tools/integrations/metricool.md`.

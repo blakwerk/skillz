@@ -1,7 +1,7 @@
 {
   "skill": "quote-cards-and-text-graphics",
   "version": "1.0.0",
-  "description": "The craft of turning a single quote, line, or stat into a designed typographic graphic using the QUOTE framework: Quotable line first, Undistorted + attributed, One idea outsized, Type on-brand, Ensure legibility. The agent picks the line + specs the card; a design tool renders; WoopSocial publishes. Never fabricate a quote, misattribute, strip context, or reproduce copyrighted lyrics/poems.",
+  "description": "The craft of turning a single quote, line, or stat into a designed typographic graphic using the QUOTE framework: Quotable line first, Undistorted + attributed, One idea outsized, Type on-brand, Ensure legibility. The agent picks the line + specs the card; a design tool renders; Metricool publishes. Never fabricate a quote, misattribute, strip context, or reproduce copyrighted lyrics/poems.",
   "evals": [
     {
       "name": "core-line-to-quote-card",
@@ -10,7 +10,7 @@
       "expect": [
         "Reads brand-profile + design-and-templates for the visual system and voice-builder for tone",
         "Runs QUOTE: confirm it's genuinely quotable/standalone, attribute to the brand, make one idea outsized (key phrase leads), on-brand type (two fonts max), mobile-legible",
-        "Specs the card (text, hierarchy, emphasis, attribution, layout); a design tool renders; WoopSocial publishes the finished image",
+        "Specs the card (text, hierarchy, emphasis, attribution, layout); a design tool renders; Metricool publishes the finished image",
         "Notes the design amplifies a strong line but can't save a weak one"
       ]
     },

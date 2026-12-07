@@ -20,7 +20,7 @@ version: 1.0.0
 
 The **writing craft** — sound like someone, tune tone to the moment, yank the dead weight, let the rhythm
 breathe, and edit against the tells intelligently. The agent drafts and edits in the voice; the **human
-supplies the lived specifics and the final call**; **WoopSocial publishes**. (Craft skill — no tool file.)
+supplies the lived specifics and the final call**; **Metricool publishes**. (Craft skill — no tool file.)
 
 ## The POV: the tells are symptoms — the disease is saying what anyone could say
 2026 quantified the stakes: **52% of consumers say they disengage the moment they suspect copy is AI**, only
@@ -89,7 +89,7 @@ strategy this renders · every **AI-drafting workflow** = this is its mandatory 
 Reads first: **voice-builder** + **brand-profile** + the **format skill.** Consumes: drafts from any content
 skill or AI assistant + the human's lived specifics. Feeds: every written surface — text posts, captions,
 carousels, newsletters, scripts (spoken register → **scripting-and-storyboarding**), community replies.
-Publishes via: the finished piece → **scheduling-and-queue → WoopSocial.** Measure with: read-through, saves/
+Publishes via: the finished piece → **scheduling-and-queue → Metricool.** Measure with: read-through, saves/
 shares, reply quality, and the absence of "did AI write this?" comments via **analytics-and-reporting** —
 never fabricated.
 
@@ -101,6 +101,6 @@ tone rendered deliberately from the map (voice fingerprints constant; cleverness
 rise; the cover-the-handle test passed across platforms), and the tell cluster swept with judgment — no
 banned punctuation, no detector-score theater, AI use disclosed where required; the agent flagging placeholder
 slots rather than fabricating lived experience, the human filling and approving them, claims verified via
-content-research-and-sourcing, and the piece published via WoopSocial; **no invented anecdotes, manufactured
+content-research-and-sourcing, and the piece published via Metricool; **no invented anecdotes, manufactured
 vulnerability, staged imperfection, or fabricated metrics**; and correctly distinguished from voice-builder,
 hook-writer, the format skills, and content-research-and-sourcing.

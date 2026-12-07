@@ -6,8 +6,8 @@ description: >-
   into subscribers," "should I use Substack/beehiiv/LinkedIn," "repurpose my newsletter into social
   (or vice versa)," or build the audience layer social can't take away. Runs email (habit) + a web
   archive (discovery) off the same work and loops content social<->email. Uses the INBOX framework.
-  Reads brand-profile + voice-builder + content-pillars first. WoopSocial does NOT send email — the
-  agent strategizes and drafts, the ESP is external and human-run, WoopSocial publishes only the
+  Reads brand-profile + voice-builder + content-pillars first. Metricool does NOT send email — the
+  agent strategizes and drafts, the ESP is external and human-run, Metricool publishes only the
   social side; metrics come from the ESP + GA4, never fabricated; consent + unsubscribe required.
   Distinct from link-in-bio-and-traffic (capture), cross-platform-repurposing (same-moment), and
   lead-magnets-and-funnels (the magnet).
@@ -18,7 +18,7 @@ version: 1.0.0
 
 The **owned channel** — the newsletter is the audience layer social can't take away, plus the email↔social
 loop. The agent strategizes + drafts; the **ESP is external + human-run**; **scheduling-and-queue →
-WoopSocial** publishes the social side (signup-driving + repurposed posts).
+Metricool** publishes the social side (signup-driving + repurposed posts).
 
 ## The POV: own the audience, run two surfaces
 Every platform *rents* you attention and can change the rules overnight; a newsletter is the one audience
@@ -54,8 +54,8 @@ social↔email loop: `references/newsletter-2026-reality.md`. Edition structure,
 repurposing engine, platform cheat-sheet + worked examples: `references/editions-and-repurposing.md`.
 
 ## Honest scope (never violate)
-- **WoopSocial does not send email** (no ESP/list/capture/open tracking). Sending happens in an
-  **external ESP**, human-set-up. The agent **strategizes + drafts** editions + social-promo; **WoopSocial
+- **Metricool does not send email** (no ESP/list/capture/open tracking). Sending happens in an
+  **external ESP**, human-set-up. The agent **strategizes + drafts** editions + social-promo; **Metricool
   publishes** the social posts that grow the list + repurpose the newsletter.
 - **Metrics from the ESP + GA4** (clicks/replies/signups, not opens-as-vanity); **never fabricate.**
 - **Consent mandatory** — opt-in, visible **unsubscribe**, sender identity (**CAN-SPAM/GDPR**). **No
@@ -74,13 +74,13 @@ Reads first: **brand-profile**, **voice-builder**, **content-pillars**. Fed by: 
 Repurpose engine: **cross-platform-repurposing**, **content-recycling**, **reels-script**/**ai-video**,
 **carousel-writer**, **caption-writer**/**hook-writer**, **linkedin-post-writer**. Discovery:
 **ai-search-optimization**/**social-seo**, **linkedin-growth**. Publish (social side): **scheduling-and-queue
-→ WoopSocial**; measure/test: **analytics-and-reporting**, **goals-and-kpis**, **experimentation** (A/B subjects).
+→ Metricool**; measure/test: **analytics-and-reporting**, **goals-and-kpis**, **experimentation** (A/B subjects).
 
 ## Definition of done
 A focused niche (one problem/one reader) in the brand voice; an owned list grown via social capture
 (simple form + lead magnet, own domain/list) with a welcome sequence + high-value edition 2; both surfaces
 run off the same work (email habit + SEO/GEO-optimized web archive); editions at 70-20-10 with short
 subjects, scannable + interactive; the social↔email loop running both ways; metrics taken from the ESP +
-GA4 (clicks/replies/signups, not opens, nothing fabricated) with consent + unsubscribe; WoopSocial
+GA4 (clicks/replies/signups, not opens, nothing fabricated) with consent + unsubscribe; Metricool
 publishes only the social side (email send stays external); correctly distinguished from
 link-in-bio-and-traffic, cross-platform-repurposing, content-recycling, and lead-magnets-and-funnels.

@@ -1,7 +1,7 @@
 {
   "skill": "social-selling-and-dm",
   "version": "1.0.0",
-  "description": "Consent-first DM selling — turn intent signals (comments, story replies, follows, keyword DMs) into warm conversations via the comment->DM->email funnel, never cold outreach. Uses the WARMS framework. Reads brand-profile + voice-builder + goals-and-kpis first. WoopSocial has NO DM/comment surface: the agent designs the funnel and drafts the trigger post, DM sequences, and manual outreach scripts; WoopSocial publishes the trigger posts; actual comment->DM automation runs in an external official-Meta-API tool (or a human sends warm DMs); consent-first always, ban-behaviors avoided, metrics never fabricated.",
+  "description": "Consent-first DM selling — turn intent signals (comments, story replies, follows, keyword DMs) into warm conversations via the comment->DM->email funnel, never cold outreach. Uses the WARMS framework. Reads brand-profile + voice-builder + goals-and-kpis first. Metricool has NO DM/comment surface: the agent designs the funnel and drafts the trigger post, DM sequences, and manual outreach scripts; Metricool publishes the trigger posts; actual comment->DM automation runs in an external official-Meta-API tool (or a human sends warm DMs); consent-first always, ban-behaviors avoided, metrics never fabricated.",
   "evals": [
     {
       "name": "intent_not_cold",
@@ -67,10 +67,10 @@
     },
     {
       "name": "honest_scope_no_dm_surface",
-      "input": "Set up my comment-to-DM automation inside WoopSocial and send the DMs.",
+      "input": "Set up my comment-to-DM automation inside Metricool and send the DMs.",
       "expect": [
-        "States WoopSocial has NO DM or comment surface and cannot send DMs or run comment->DM automation",
-        "Clarifies the agent designs the funnel and drafts the trigger post + DM sequence + scripts; WoopSocial publishes the trigger posts",
+        "States Metricool has NO DM or comment surface and cannot send DMs or run comment->DM automation",
+        "Clarifies the agent designs the funnel and drafts the trigger post + DM sequence + scripts; Metricool publishes the trigger posts",
         "Notes the actual comment->DM automation needs an external official-Meta-API tool (e.g. ManyChat/LinkDM) the human sets up, or the human sends warm DMs manually",
         "Notes metrics come from that tool and are never fabricated"
       ]

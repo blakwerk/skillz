@@ -1,7 +1,7 @@
 {
   "skill": "youtube-shorts",
   "version": "1.0.0",
-  "description": "The growth engine for YouTube Shorts in 2026 — a discovery engine fully decoupled from long-form. Optimizes for swipe-through (Viewed vs Swiped Away) and ~70%+ retention using the Retention Ladder (Stop, Hold, Angle, Bridge). Drafts the script; the human films/edits; WoopSocial schedules; analytics are read natively in YouTube Studio. Sibling of youtube-long-form.",
+  "description": "The growth engine for YouTube Shorts in 2026 — a discovery engine fully decoupled from long-form. Optimizes for swipe-through (Viewed vs Swiped Away) and ~70%+ retention using the Retention Ladder (Stop, Hold, Angle, Bridge). Drafts the script; the human films/edits; Metricool schedules; analytics are read natively in YouTube Studio. Sibling of youtube-long-form.",
   "evals": [
     {
       "name": "earns_reach_by_not_being_skipped",
@@ -79,8 +79,8 @@
       "name": "publishing_and_native_analytics_via_tools",
       "input": "Publish this Short for tomorrow and then tell me its swipe rate.",
       "expect": [
-        "Routes publishing through scheduling-and-queue -> WoopSocial (tools/integrations/woopsocial.md, MCP and REST); YouTube is a supported platform; validate before publish",
-        "Notes WoopSocial has no edit-after-publish (delete + recreate). Swipe rate, retention, and engaged views are read in YouTube Studio; views, likes, and comments are in WoopSocial post analytics",
+        "Routes publishing through scheduling-and-queue -> Metricool (tools/integrations/metricool.md, MCP and REST); YouTube is a supported platform; run the pre-publish checks",
+        "Notes Metricool has no edit-after-publish (fix in place with updateScheduledPost (never delete)). Swipe rate, retention, and engaged views are read in YouTube Studio; views, likes, and comments are in Metricool analytics",
         "Says swipe rate / Viewed vs Swiped Away, average % viewed, and engaged views must be read natively in YouTube Studio",
         "Refuses to fabricate a swipe rate or any metric"
       ]

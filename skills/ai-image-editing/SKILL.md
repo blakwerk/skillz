@@ -7,7 +7,7 @@ description: >-
   extend an image to new aspect ratios, restore an old photo, fix a generated image, or asks which
   editing tool to use. Uses the TOUCH framework. Reads brand-profile + design-and-templates first.
   The agent names the task, routes to the right engine, writes the spec, and can call APIs where
-  connected; the HUMAN judges every result at 100%; WoopSocial publishes. Honesty spine: an edited
+  connected; the HUMAN judges every result at 100%; Metricool publishes. Honesty spine: an edited
   real photo is an edited claim — creative upscalers hallucinate detail (never on
   products/documents), no defect concealment, body-retouch disclosure honored, no
   watermark/provenance stripping. Distinct from image-prompt/flux/nano-banana (generation), canva
@@ -18,7 +18,7 @@ version: 1.0.0
 # ai-image-editing
 
 The **edit router** — name the task, route the engine, one change at a time, uphold the real, check the seams,
-hand off with rights. The agent routes + specs; the **human judges every result at 100%**; **WoopSocial
+hand off with rights. The agent routes + specs; the **human judges every result at 100%**; **Metricool
 publishes**. (Ships with `tools/integrations/ai-image-editing.md`.)
 
 ## The POV: fix the 5%, keep the 95% — and remember an edited photo is an edited claim
@@ -50,7 +50,7 @@ exclusively on licensed content); quick fixes stay in Canva; product batches go 
 - **C — Check the seams:** 100% zoom, always — edges/halos, light + shadow direction, perspective, faces,
   in-image text, batch consistency, identity drift.
 - **H — Hand off with rights:** source license + engine terms (Firefly indemnification vs FLUX
-  outputs-vs-service) + disclosure labels; master as PNG/TIFF → WoopSocial.
+  outputs-vs-service) + disclosure labels; master as PNG/TIFF → Metricool.
 
 ## The reality (verify-quarterly)
 2026 editing: background removal handles hair/glass (e-commerce dropped manual masking); **FLUX Kontext/Fill**
@@ -68,7 +68,7 @@ over blind automation."* **Attribute all; verify-quarterly.** Full detail:
 ## Honest scope (never violate)
 - **The agent** names the task, routes the engine, writes the spec (masks/prompts/settings/chain order), and
   calls APIs **where connected** (exact human steps otherwise); the **human judges every result at 100%** (no
-  fabricated "the seams are clean"; the person who knew them judges a restored face); **WoopSocial publishes**
+  fabricated "the seams are clean"; the person who knew them judges a restored face); **Metricool publishes**
   the finished images — it does **not** edit, upscale, or remove backgrounds.
 - **The honesty spine:** an edited real photo is an edited claim — no defect concealment, faithful upscaling for
   accuracy-critical images, retouch-disclosure laws honored (verify per market), conservative face work,
@@ -89,7 +89,7 @@ Reads first: **brand-profile** + **design-and-templates** + **before-after-and-t
 imagery). Pulls sources from: real photography, **flux**/the generators (fixing generated images is half the
 2026 workload), archives (restoration). Feeds: **canva** (edited assets into layouts), **thumbnail-design** /
 **carousel-writer** / **pinterest-pin-design**, the **platform publishing skills.** Publishes via: master +
-derivatives → **scheduling-and-queue → WoopSocial.** Tool file: **`tools/integrations/ai-image-editing.md`.**
+derivatives → **scheduling-and-queue → Metricool.** Tool file: **`tools/integrations/ai-image-editing.md`.**
 Measure with: human-judged fidelity + **analytics-and-reporting** — never fabricated.
 
 ## Definition of done
@@ -100,6 +100,6 @@ upscaling for real photos and creative only for art), executed one change at a t
 derivatives), held to the honesty spine (no hallucinated product detail, no defect concealment, retouch labels
 where law requires, conservative identity-safe face work, consent, watermarks and provenance intact,
 AI-disclosure where required), seam-checked at 100% (edges, light, perspective, faces, text, batch consistency),
-and handed off with rights confirmed; the human judging every result and WoopSocial publishing the finished
+and handed off with rights confirmed; the human judging every result and Metricool publishing the finished
 image; **no fabricated capabilities or benchmarks**; and correctly distinguished from the generation skills,
 canva, and before-after-and-transformation.

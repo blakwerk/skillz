@@ -8,7 +8,7 @@ description: >-
   "should I be on TikTok/LinkedIn," or is starting or resetting their social presence. Reads
   brand-profile, audience-research, and content-pillars first. Makes real choices and
   trade-offs — especially what NOT to do — ties goals to the business not vanity metrics, and
-  measures covered networks with WoopSocial post analytics (TikTok, LinkedIn, Facebook, Instagram, Pinterest, YouTube, and Bluesky) and uses native dashboards otherwise.
+  measures covered networks with Metricool analytics (TikTok, LinkedIn, Facebook, Instagram, Pinterest, YouTube, and Bluesky) and uses native dashboards otherwise.
   Produces a social-strategy.md. It names the objective; to turn it into SMART targets, KPIs,
   and North Star metrics, use goals-and-kpis. Works for any business.
 metadata:
@@ -97,8 +97,8 @@ with reasons), the wedge, the operating model and phasing. Summarize back and in
 - Are **channels chosen by the fit framework**, with the dropped ones named? (Not "all of them.")
 - Is there a real **wedge** — a differentiated way to win, from the brand's POV?
 - Is the operating model **sustainable** and **phased** (start focused, then expand)?
-- Is measurement **honest** — meaningful metrics from WoopSocial post analytics on the covered
-  platforms, native dashboards otherwise, and no metric promised that neither source has?
+- Is measurement **honest** — meaningful metrics from Metricool analytics first,
+  native dashboards otherwise, and no metric promised that neither source has?
 - Would following this make the brand *choose* — or just do everything everywhere?
 
 If the "strategy" doesn't say no to anything, it isn't one.
@@ -115,7 +115,7 @@ If the "strategy" doesn't say no to anything, it isn't one.
   often a *subtraction* strategy.
 - **B2B vs B2C** → channel and goal differ sharply (LinkedIn/X authority+leads vs IG/TikTok
   awareness); use the audience profile.
-- **Measurement expectations** → be clear WoopSocial publishes; measurement is the platforms'
+- **Measurement expectations** → be clear Metricool publishes; measurement is the platforms'
   native analytics (read manually) — don't promise dashboards.
 
 ## Related skills

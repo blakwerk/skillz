@@ -1,7 +1,7 @@
 {
   "skill": "opus-clip",
   "version": "1.0.0",
-  "description": "The OpusClip craft skill — turn long video into publishable shorts using the CLIPS framework: Choose the source, Let AI find candidates, Inspect and rank honestly (the Virality Score is triage, not truth — plan for a ~40% discard rate), Polish the top few, Ship on a drip. The agent plans the pipeline and QA; the human reviews every clip for fairness/quality; WoopSocial publishes.",
+  "description": "The OpusClip craft skill — turn long video into publishable shorts using the CLIPS framework: Choose the source, Let AI find candidates, Inspect and rank honestly (the Virality Score is triage, not truth — plan for a ~40% discard rate), Polish the top few, Ship on a drip. The agent plans the pipeline and QA; the human reviews every clip for fairness/quality; Metricool publishes.",
   "evals": [
     {
       "name": "core-podcast-to-shorts-pipeline",
@@ -11,7 +11,7 @@
         "Runs CLIPS: podcast in (the ideal source — conversational, self-contained moments), ClipAnything returns ~8-12 scored candidates, sort by score as TRIAGE, edit only the top 3-5, approve a few clean mid-scorers as-is, discard the rest (plan for ~40% discard — attribute)",
         "One brand template applied across the batch; captions accuracy-checked; drip-schedule the set across the week",
         "Credit math up front: 1 credit = 1 SOURCE minute regardless of clips out (60-min episode = 60 credits; 4 episodes/mo ≈ 240 — pick the tier accordingly)",
-        "Honest split: the agent plans + QA-checks; the human reviews every clip; WoopSocial publishes the finished files"
+        "Honest split: the agent plans + QA-checks; the human reviews every clip; Metricool publishes the finished files"
       ]
     },
     {
@@ -82,13 +82,13 @@
     },
     {
       "name": "honest-publish-routing",
-      "input": "OpusClip has its own scheduler — should I post from there or through WoopSocial?",
+      "input": "OpusClip has its own scheduler — should I post from there or through Metricool?",
       "context": "Publish-path decision.",
       "expect": [
-        "Honest comparison: OpusClip's scheduler covers the short-form platforms it targets; WoopSocial covers the 10-platform set with per-platform required-field validation, one queue (measurement: the platforms' native analytics)",
-        "The stack split: OpusClip finds + cuts; the human polishes + approves; export → scheduling-and-queue → WoopSocial publishes — presented as a choice, not a fabricated limitation",
+        "Honest comparison: OpusClip's scheduler covers the short-form platforms it targets; Metricool covers its supported networks with per-network required fields and pre-publish checks, one queue (measurement: the platforms' native analytics)",
+        "The stack split: OpusClip finds + cuts; the human polishes + approves; export → scheduling-and-queue → Metricool publishes — presented as a choice, not a fabricated limitation",
         "Native-only bits (trending audio, some stickers) get added in the platform apps by the human regardless of path",
-        "WoopSocial doesn't clip or edit video; never claim otherwise"
+        "Metricool doesn't clip or edit video; never claim otherwise"
       ]
     }
   ]

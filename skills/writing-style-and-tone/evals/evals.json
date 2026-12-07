@@ -1,7 +1,7 @@
 {
   "skill": "writing-style-and-tone",
   "version": "1.0.0",
-  "description": "The writing-craft skill — style and tone as applied technique, using the STYLE framework: Sound like someone, Tune tone to the moment, Yank the dead weight, Let the rhythm breathe, Edit against the tells intelligently. One voice, many tones; specificity over slop; write for humans, not against detectors. The agent drafts and edits in the brand voice; the human owns lived experience and final say; WoopSocial publishes.",
+  "description": "The writing-craft skill — style and tone as applied technique, using the STYLE framework: Sound like someone, Tune tone to the moment, Yank the dead weight, Let the rhythm breathe, Edit against the tells intelligently. One voice, many tones; specificity over slop; write for humans, not against detectors. The agent drafts and edits in the brand voice; the human owns lived experience and final say; Metricool publishes.",
   "evals": [
     {
       "name": "core-fix-ai-sounding-draft",
@@ -87,7 +87,7 @@
       "expect": [
         "The split: the agent drafts in the defined voice, runs the STYLE edit passes (dead weight, rhythm, tell cluster), renders tone per the map, and flags where a real specific is needed — the HUMAN supplies the lived material (anecdotes, opinions, numbers only they have) and makes the final call",
         "The agent never invents the human's experiences, credentials, or feelings; placeholder slots ('[your example here]') stay visibly unfilled until the human fills them",
-        "The loop: voice-builder defines -> this skill applies + edits -> the human adds owned substance -> content ships via scheduling-and-queue -> WoopSocial publishes -> native replies/comments teach the next round",
+        "The loop: voice-builder defines -> this skill applies + edits -> the human adds owned substance -> content ships via scheduling-and-queue -> Metricool publishes -> native replies/comments teach the next round",
         "AI-disclosure where platform/policy requires; no detector-score theater"
       ]
     }

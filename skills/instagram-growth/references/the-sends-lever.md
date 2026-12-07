@@ -57,7 +57,7 @@ Sends don't work alone:
 
 ## Measure it honestly
 
-Track **saves and shares** in **WoopSocial post analytics**, and **sends per reach** plus **watch
-time** in **native Instagram Insights** (WoopSocial doesn't store those). Use it to learn *which*
+Track **saves and shares** in **Metricool analytics**, and **sends per reach** plus **watch
+time** in **native Instagram Insights** (Metricool doesn't return those). Use it to learn *which*
 content people share, then make more of that. Don't
-present any of this as data WoopSocial supplies.
+present any of this as data Metricool supplies.

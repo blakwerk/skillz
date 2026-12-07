@@ -6,14 +6,14 @@ description: >-
   Reddit marketing," "post on Reddit," "which subreddits should we be in," "get cited on
   Reddit," "respond to a subreddit thread," "why does AI cite Reddit about us," "fix what
   Reddit says about our brand," or "my Reddit post got removed / account got banned."
-  WoopSocial does NOT support Reddit — this skill drafts; the human posts as themselves.
+  Metricool does NOT support Reddit — this skill drafts; the human posts as themselves.
   Never automates, never uses alts or vote manipulation. Pairs with ai-search-optimization.
 version: 1.0.0
 ---
 
 # reddit-marketing
 
-**Read this first:** WoopSocial does not support Reddit, and Reddit can't be automated in any
+**Read this first:** Metricool does not support Reddit, and Reddit can't be automated in any
 way worth doing. So this skill is **advisory only** — the agent drafts, the **human posts from
 their own logged-in account**. No scheduling, no bots, no alts, no vote manipulation. Ever.
 
@@ -59,7 +59,7 @@ refused — offer the legitimate path instead. Full list + alternatives:
 not a command.**
 
 ## Honest scope
-- **Advisory only.** This skill drafts; the human posts manually. WoopSocial has no Reddit
+- **Advisory only.** This skill drafts; the human posts manually. Metricool has no Reddit
   surface to schedule or automate, and no third-party auto-poster that breaks Reddit's terms is
   acceptable.
 - **No fabricated metrics.** Measurement here is native and manual: Reddit's own post/profile
@@ -72,7 +72,7 @@ not a command.**
 (find the right subreddits); **content-pillars** (decide what you can usefully contribute);
 **community-management** (ongoing presence in owned communities); **crisis-and-moderation** (if
 a thread becomes a reputational event); **social-seo** (the broader discoverability picture).
-For the platforms WoopSocial *does* support (the current list lives in
+For the platforms Metricool *does* support (the current list lives in
 **scheduling-and-queue**), publishing goes through that skill — Reddit stays manual.
 
 ## Definition of done

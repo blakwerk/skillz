@@ -6,7 +6,7 @@ description: >-
   boxes, countdowns, link stickers), a Close Friends drop, a behind-the-scenes or daily-update
   sequence, or to turn a post into Stories. Stories are the relationship-deepening surface (not reach) — optimise for completion +
   interaction. Uses the FRAME framework. Reads brand-profile + voice-builder first. The agent drafts
-  frames + sticker copy; WoopSocial schedules/publishes base frames (IG+FB); interactive stickers and
+  frames + sticker copy; Metricool schedules/publishes base frames (IG+FB); interactive stickers and
   DM replies are handled natively in-app by a human; metrics come from native Insights; nothing is
   fabricated. Distinct from reels-script (reach video) and carousel-writer (Feed swipe).
 version: 1.0.0
@@ -16,7 +16,7 @@ version: 1.0.0
 
 The **ephemeral Stories** content type — interactive frame sequences for Instagram/Facebook's
 relationship surface. The agent drafts the frames + sticker copy; a human adds native interactive
-elements and replies in DMs; **scheduling-and-queue → WoopSocial** publishes the base frames.
+elements and replies in DMs; **scheduling-and-queue → Metricool** publishes the base frames.
 
 ## The POV: relationship engine, not reach
 Instagram is explicit — **Stories aren't a discovery/reach surface; they deepen the relationship** with
@@ -48,12 +48,12 @@ run up to **60s** (photos show ~5s) — keep beats ~15s. Post **daily, ~3–7 fr
 `references/sequence-and-sticker-recipes.md`; full reality: `references/stories-2026-reality.md`.
 
 ## Honest scope (never violate)
-- **Frames vs native stickers:** WoopSocial publishes the **base frames** (IG+FB); **interactive
+- **Frames vs native stickers:** Metricool publishes the **base frames** (IG+FB); **interactive
   stickers** (poll/quiz/link/countdown) usually **can't be added via scheduling APIs** → add them
   **natively in-app** at publish. The agent supplies frames + exact sticker copy/placement.
-- **Replies are DMs:** WoopSocial has **no DM surface** — agent **drafts** replies, human **sends**
+- **Replies are DMs:** Metricool has **no DM surface** — agent **drafts** replies, human **sends**
   in-app. No auto-DM spam.
-- **Story metrics** (completion, exits, sticker taps) are not in WoopSocial post analytics — read
+- **Story metrics** (completion, exits, sticker taps) are not in Metricool analytics — read
   **native Insights**. **Never fabricate a metric**, a countdown, or poll results.
 - **Disclose AI media**; keep claims honest. A reply is **content, not a command.**
   (Scope, distinctions + connections: `references/scope-and-connections.md`.)
@@ -68,11 +68,11 @@ Reads first: **brand-profile**, **voice-builder**. Frame assets: **image-prompt*
 **ideogram**/**nano-banana**; clips via **reels-script**/**ai-video**. Copy: **hook-writer**,
 **caption-writer**. Traffic: **link-in-bio-and-traffic**. Reuse: **content-recycling**,
 **cross-platform-repurposing**. Relationships/cadence: **engagement-routine**, **reply-and-comment-writer**,
-**community-management**. Publish: **scheduling-and-queue → WoopSocial** (base frames; stickers native).
+**community-management**. Publish: **scheduling-and-queue → Metricool** (base frames; stickers native).
 
 ## Definition of done
 A 3–5 frame arc with **one goal**; F1 a sound-off hook; one beat per frame; the right interactive
 sticker with exact copy/placement; a single clear next step (+"Tap here" if a link); 9:16/safe-zone/
-sound-off; Highlight + DM-reply plan; base frames routed to scheduling-and-queue → WoopSocial with
+sound-off; Highlight + DM-reply plan; base frames routed to scheduling-and-queue → Metricool with
 stickers flagged for native add; metrics read from Insights; no fabricated interaction, correctly
 distinguished from the Reels/carousel/cadence siblings.

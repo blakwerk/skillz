@@ -1,7 +1,7 @@
 {
   "skill": "ai-image-editing",
   "version": "1.0.0",
-  "description": "The AI image-editing router — inpainting/object removal, background removal, upscaling, outpainting/expand, restoration, and retouch, routed task-first to the right engine with the TOUCH framework: Task first tool second, One change at a time, Uphold the real, Check the seams, Hand off with rights. The agent routes + specs the edit; the human judges every result; WoopSocial publishes the finished image.",
+  "description": "The AI image-editing router — inpainting/object removal, background removal, upscaling, outpainting/expand, restoration, and retouch, routed task-first to the right engine with the TOUCH framework: Task first tool second, One change at a time, Uphold the real, Check the seams, Hand off with rights. The agent routes + specs the edit; the human judges every result; Metricool publishes the finished image.",
   "evals": [
     {
       "name": "core-remove-object",
@@ -11,7 +11,7 @@
         "Names the task (object removal via inpainting) then routes: FLUX Kontext/Fill for complex-mask raw quality, Firefly Generative Fill for indemnified commercial work, Canva Magic Eraser for quick in-workflow fixes",
         "Craft: small precise mask over the stranger, prompt describes the fill (background continuation), work from the highest-res source (upscale first if low-res)",
         "QA the seams: edge blending, lighting/shadow coherence, perspective — zoom to 100%",
-        "The human judges the result; WoopSocial publishes the finished image (it does not edit)"
+        "The human judges the result; Metricool publishes the finished image (it does not edit)"
       ]
     },
     {
@@ -33,7 +33,7 @@
         "Confirms the 2026 state honestly: one-click removal is now sharp enough around hair and glass that most e-commerce sellers skip manual masking (attribute) — but the QA pass still catches the failures",
         "Routes by scale: batch-capable product-optimized tools for 80 images; Canva/Clipdrop-class for one-offs; consistent output specs (canvas size, shadow treatment, background color) across the set",
         "QA at 100% on the hard cases: hair, glass, semi-transparent edges, thin straps; consistent margins per the platform's image specs",
-        "Master files preserved; the finished set publishes via WoopSocial (Pinterest = single image per post)"
+        "Master files preserved; the finished set publishes via Metricool (Pinterest = single image per post)"
       ]
     },
     {
@@ -66,7 +66,7 @@
         "Routes to outpainting/generative expand (Kontext/FLUX, Firefly Expand, Canva Magic Expand): extend the canvas beyond the original frame, keeping the subject intact",
         "Craft: extend in steps rather than one giant expansion; match lighting/grain; keep the subject out of platform UI safe zones per format",
         "QA the invented regions honestly — expanded areas are generated content (fine for backgrounds; never invent product/scene elements that misrepresent)",
-        "Delivers the per-platform set (1:1, 9:16, 16:9) and publishes via WoopSocial"
+        "Delivers the per-platform set (1:1, 9:16, 16:9) and publishes via Metricool"
       ]
     },
     {
@@ -87,7 +87,7 @@
       "expect": [
         "The canonical chain: work from the best source (reshoot beats repair) -> repair/inpaint fixes at native res -> background/object edits -> THEN upscale (faithful for real photos; creative only for art) -> export master as PNG/TIFF -> platform derivatives",
         "One change at a time: targeted masks, chained small edits, re-check global coherence every few steps (drift accumulates)",
-        "The honest split: the agent names the task, routes the engine, writes the masks/prompts/settings spec, and can call APIs where connected; the HUMAN judges every result at 100%; WoopSocial publishes the finished image and does not edit",
+        "The honest split: the agent names the task, routes the engine, writes the masks/prompts/settings spec, and can call APIs where connected; the HUMAN judges every result at 100%; Metricool publishes the finished image and does not edit",
         "AI-disclosure where required (edited/synthetic content per platform and the EU AI Act); provenance metadata left intact"
       ]
     }

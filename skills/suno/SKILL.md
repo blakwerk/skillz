@@ -8,7 +8,7 @@ description: >-
   Spotify/YouTube, or asks whether they own their Suno songs. Uses the TRACK framework. Reads
   ai-music-and-sound (the router) + brand-profile + the content skill the music serves first. The
   agent writes briefs/lyrics and can drive the API where connected; the HUMAN's ears judge every
-  track; WoopSocial publishes the content it scores. Rights: paid plan from the first note,
+  track; Metricool publishes the content it scores. Rights: paid plan from the first note,
   commercial rights not ownership, no indemnification while litigation runs, AI-disclosure at
   distribution; never clone a real artist's voice. Distinct from ai-music-and-sound,
   ai-voiceover/elevenlabs (spoken TTS), capcut, and podcast-and-audiograms.
@@ -19,7 +19,7 @@ version: 1.0.0
 
 The **music-generation tool skill** — target the brief, rights first, arrange with structure, curate + humanize,
 keep disclosure clean. The agent briefs (and can drive the API where connected); the **human's ears judge**;
-**WoopSocial publishes** the content the music scores. (Ships with `tools/integrations/suno.md`.)
+**Metricool publishes** the content the music scores. (Ships with `tools/integrations/suno.md`.)
 
 ## The POV: a full song from a sentence — but the rights are the craft
 Suno v5.5 makes the most natural vocals in the category, splits its own generations into clean stems, and now
@@ -52,7 +52,7 @@ sound, not the trend sound.
 - **C — Curate + humanize:** variations → the ears pick the seed; human elements for anything that matters;
   archive WAVs/stems/MIDI before deprecation; batch stem jobs (failed regens reportedly still cost credits).
 - **K — Keep disclosure clean:** DDEX AI flag at distribution; no PRO registration for pure-AI; honest
-  performance expectations; the track scores the edit in capcut; WoopSocial publishes the content.
+  performance expectations; the track scores the edit in capcut; Metricool publishes the content.
 
 ## The reality (verify-quarterly)
 2026 Suno: **v5.5** (Mar 2026), **Studio** (Premier DAW — 12 zero-bleed stems, MIDI export), Personas /
@@ -71,7 +71,7 @@ examples: `references/brief-patterns-and-templates.md`.
 ## Honest scope (never violate)
 - **The agent** briefs, writes lyrics/structures, plans consistency + archives, and drives the API **where
   connected** (exact human steps otherwise); the **human's ears judge every track** (no fabricated "that sounds
-  great"); **WoopSocial publishes** the content the music sits under — it does **not** generate, attach, or
+  great"); **Metricool publishes** the content the music sits under — it does **not** generate, attach, or
   license audio; **trending audio is native-only.**
 - **Rights spine:** paid tier first; no retroactive rights; commercial rights ≠ ownership; human elements for
   anything that matters; no indemnification — litigation-aware prompting (generic styles); counsel for
@@ -90,7 +90,7 @@ visuals this is the other half of.
 ## Where this connects
 Reads first: **ai-music-and-sound** + **brand-profile** + the content skill served. Feeds: **capcut** (the
 score), **luma/ai-video** (the audio layer), **podcast-and-audiograms** (stings), the platform publishing
-skills. Publishes via: the finished content → **scheduling-and-queue → WoopSocial.** Tool file:
+skills. Publishes via: the finished content → **scheduling-and-queue → Metricool.** Tool file:
 **`tools/integrations/suno.md`.** Measure with: human ears + **analytics-and-reporting** — never fabricated.
 
 ## Definition of done
@@ -101,6 +101,6 @@ verified own Voice / a Custom Model on owned tracks (tested against reported reg
 ears with human elements added to anything that matters (strengthening the claim; reclassifying as AI-assisted);
 keepers archived (WAV + stems + MIDI) ahead of scheduled deprecation; distribution done with the DDEX AI flag,
 no PRO registration for pure-AI works, and honest expectations; the track scoring the edit in capcut, the
-content published via WoopSocial with AI-disclosure where required; litigation-aware throughout (generic styles,
+content published via Metricool with AI-disclosure where required; litigation-aware throughout (generic styles,
 no artist cloning or fake collabs, no indemnification assumed); **no fabricated tiers, legal claims, or
 capabilities**; correctly distinguished from ai-music-and-sound, ai-voiceover, capcut, podcast-and-audiograms.

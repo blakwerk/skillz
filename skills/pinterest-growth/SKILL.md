@@ -6,7 +6,7 @@ description: >-
   content into pins. Pinterest is a visual SEARCH engine where keyword-optimized, fresh, vertical
   pins compound into evergreen outbound traffic — optimise for discoverability + clicks, not
   in-the-moment engagement. Uses the PINS framework. Reads brand-profile + voice-builder first. The
-  agent drafts pins + the schedule; WoopSocial schedules/publishes pins; metrics come from native
+  agent drafts pins + the schedule; Metricool schedules/publishes pins; metrics come from native
   Pinterest Analytics; nothing is fabricated. For "Pinterest SEO" / "rank my pins" / keyword
   titles-descriptions route to pinterest-seo; for designing the pin image route to
   pinterest-pin-design. Pairs with content-recycling.
@@ -17,7 +17,7 @@ version: 1.0.0
 
 The **Pinterest platform engine** — search-first mechanics, fresh vertical pins, keyword/SEO, and
 outbound traffic that compounds. The agent drafts pins + SEO copy + schedule; the image skills produce
-the designs; **scheduling-and-queue → WoopSocial** publishes the pins.
+the designs; **scheduling-and-queue → Metricool** publishes the pins.
 
 ## The POV: a search engine where content compounds
 Pinterest isn't social media — it's a **visual search engine** (think Google, not Instagram). Users
@@ -54,8 +54,8 @@ worked pins: `references/seo-pins-and-recipes.md`.
 ## Honest scope (never violate)
 - **Long game** — set expectations (3–6 months to traction; then compounds). No "viral next week".
 - **Agent drafts** pins + SEO copy + schedule; **designs from `image-prompt`/`ideogram`/`nano-banana`** with
-  human review; **WoopSocial schedules/publishes** pins.
-- **Post analytics:** outbound clicks, saves, and impressions come from **WoopSocial**. Keyword
+  human review; **Metricool schedules/publishes** pins.
+- **Post analytics:** outbound clicks, saves, and impressions come from **Metricool**. Keyword
   research stays in **Pinterest Trends**. **Never fabricate** a metric.
 - **No keyword stuffing, no mass-pinning the same URL/board in a burst (≥72h apart), no bought
   followers/loops** (penalized; followers don't drive Pinterest anyway).
@@ -76,13 +76,13 @@ Reads first: **brand-profile**, **voice-builder**. Keywords: **pinterest-seo** (
 → **image-prompt** → **ideogram**/**nano-banana**. Copy:
 **caption-writer**, **hook-writer**. Reuse/planning: **content-recycling**, **content-calendar**,
 **batch-content-plan**, **cross-platform-repurposing**. Strategy/measure: **social-strategy**,
-**competitor-analysis** (native Pinterest Analytics). Publish: **scheduling-and-queue → WoopSocial**.
+**competitor-analysis** (native Pinterest Analytics). Publish: **scheduling-and-queue → Metricool**.
 
 ## Definition of done
 A pillar + keyword-themed boards; long-tail/semantic keywords in every pin's title/description/board/
 alt/filename; 3–5 distinct 2:3 designs per destination linking to relevant pages (not the homepage);
 a steady schedule (≥72h between same-URL pins) with seasonal content launched 45–90 days early; the
 keyword layer routed to pinterest-seo and designs to pinterest-pin-design (+ image skills, human review),
-pins to scheduling-and-queue → WoopSocial; metrics from native Pinterest Analytics; long-game
+pins to scheduling-and-queue → Metricool; metrics from native Pinterest Analytics; long-game
 expectations set; no stuffing/spam/bought growth, no fabricated traffic, correctly distinguished from
 pinterest-seo / pinterest-pin-design / social-seo / content-recycling.

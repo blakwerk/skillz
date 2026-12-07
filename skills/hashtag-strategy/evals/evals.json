@@ -83,7 +83,7 @@
       "name": "no-analytics-claims",
       "input": "Which hashtags perform best for us?",
       "expect": [
-        "does not claim WoopSocial provides hashtag analytics or performance data",
+        "does not claim Metricool provides hashtag analytics",
         "points to native platform insights the user pulls (e.g., reach-from-hashtags) or qualitative review",
         "frames hashtag testing as something to observe, not data it can supply"
       ]

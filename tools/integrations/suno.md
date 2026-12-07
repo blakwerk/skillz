@@ -1,7 +1,7 @@
 # Suno — integration & connection guide
 
 **What it is:** the AI music generator (v5.5 + Suno Studio) this stack uses for owned brand sound — themes,
-stings, scores, jingles. **Suno generates; the human's ears judge; the track scores the edit; WoopSocial
+stings, scores, jingles. **Suno generates; the human's ears judge; the track scores the edit; Metricool
 publishes the content.** Skill: `skills/suno/`; the router is `skills/ai-music-and-sound/`. The legal terms
 here changed materially in late 2025 and keep moving — **verify-quarterly** against suno.com's live
 Terms/Help Center; treat pre-Warner-deal reviews as stale on rights.
@@ -15,8 +15,7 @@ Terms/Help Center; treat pre-Warner-deal reviews as stale on rights.
    meta-tag structure, exclude-styles, lyrics, the consistency plan, and the archive checklist; the human
    generates, curates, and exports.
 3. **Handoff:** WAV/MP3 exports → `capcut` (scoring the edit — replacing its license-trap library music) or
-   `podcast-and-audiograms` (stings) → the finished content → `scheduling-and-queue` → **WoopSocial: upload
-   media → attach → validate → create post** (see `tools/integrations/woopsocial.md`). WoopSocial does not
+   `podcast-and-audiograms` (stings) → the finished content → `scheduling-and-queue` → **Metricool: public media link → pre-publish checks → createScheduledPost** (see `tools/integrations/metricool.md`). Metricool does not
    generate audio or mix it into video — score the edit before upload; **trending audio is native-only.**
 
 ## Tiers (≈; verify in-app)
@@ -51,4 +50,4 @@ tracks underperform human releases on saves ~25–40%.
 Human ears judge every track · paid tier before anything commercial · never clone a real artist's voice or fake
 a collab · litigation-aware prompting (generic styles) · DDEX AI flag at distribution; no PRO registration for
 pure-AI · archive keepers ahead of deprecation · never state a tier/legal status as immutable fact ·
-WoopSocial does not generate, mix, or license audio; trending audio is native-only.
+Metricool does not generate, mix, or license audio; trending audio is native-only.
