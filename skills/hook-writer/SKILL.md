@@ -4,14 +4,16 @@ description: >-
   Use to write the hook — the opening that earns attention — for any social content: a
   caption's first line, a video's first three seconds, a carousel cover slide, a thread opener,
   a YouTube title, or an email subject. Run when the user says "write a hook," "hook for this,"
-  "opening line," "first three seconds," "cover slide," "make this scroll-stopping," or when
-  good content keeps getting ignored. Reads brand-profile and voice first so hooks sound like
-  the brand, not viral-bait templates. Hooks must be TRUE to the content that follows — this
-  skill extracts the hook from the post's strongest element and never overpromises. For full
-  captions use caption-writer; for full video scripts use the video skills. This writes the
-  opening itself.
+  "opening line," "first three seconds," "cover slide," "make this scroll-stopping," "make it
+  hookier," or when good content keeps getting ignored. Works from finished content OR from a
+  bare idea (idea-first mode: idea → payoff → hook). Reads brand-profile, voice, the audience
+  and the user's saved hook verdicts first, so hooks sound like the brand and hit a real pain,
+  not viral-bait templates. Every hook must pass five fail tests (Restate, Leak, Who, Receipt,
+  Save) and the weak ones get rewritten, not reworded. Hooks must be TRUE to the content that
+  follows and never overpromise. For full captions use caption-writer; for full video scripts
+  use the video skills. This writes the opening itself.
 metadata:
-  version: 1.0.0
+  version: 1.1.0
 license: MIT
 ---
 
@@ -22,21 +24,33 @@ scarce resource and the hook is the only thing competing for it — if the openi
 nothing else you made gets seen. A great hook can carry mediocre content; a weak hook buries
 great content.
 
-Two ideas run through everything here:
+Three ideas run through everything here:
 
 1. **A hook works by opening a gap.** Curiosity, tension, stakes, dissonance, self-relevance —
    the hook creates something the reader *needs to resolve*, and the only way to resolve it is
-   to keep going. Hooks are about the **mechanism**, not the template. "The secret to X nobody
-   tells you" is a dead template because it names a mechanism (curiosity) without earning it.
+   to keep going. Hooks are about the **mechanism**, not the template.
 2. **A hook is a promise, and the content must pay it off.** A hook that overpromises wins the
-   tap and loses the trust — and platforms punish the bounce that follows. The strongest hooks
-   are *extracted from the truth of the content*, not bolted on top of it.
+   tap and loses the trust — and platforms punish the bounce that follows.
+3. **Idea, payoff and hook are three different things.** The *idea* is what the piece is about.
+   The *payoff* is the specific thing the viewer walks away with. The *hook* is the gap that
+   makes them need the payoff. The two most common AI failures are a hook that just restates
+   the idea, and a "hook" that is the whole idea in disguise. Keep the three apart.
 
 ## Step 0 — Read the foundation first
 
-Load the brand profile and voice from project memory (fall back to `brand-profile.md` and `voice.md` files only if memory has none). A hook in the wrong voice still fails; the fingerprint
-and "never" list apply to the opening line as much as the body. If neither exists, run
-`brand-profile` (and `voice-builder` if samples exist) first; they save to memory.
+From project memory (fall back to `brand-profile.md`, `voice.md` and `audience.md` files only
+if memory has none):
+
+- **Brand profile and voice.** A hook in the wrong voice still fails; the fingerprint and
+  "never" list apply to the opening line too.
+- **The audience** (from `audience-research` or the profile): who they are, their real pains,
+  their own words. The Who and Receipt tests below run against this, never against a
+  stereotype of the niche.
+- **The hook bank:** the user's saved verdicts on past hooks ("good" / "weak"). Read the weak
+  ones as things not to repeat and the good ones as the bar to clear. If the user judges hooks
+  in this session, append each verdict to the bank (see `references/scoring.md`).
+
+If there's no profile, run `brand-profile` (and `voice-builder` if samples exist) first.
 
 ## Step 1 — Pin the format and its cutoff
 
@@ -45,90 +59,125 @@ format and the constraint it imposes (see `references/formats.md`):
 
 - **Caption** — one line before the "…more" cutoff (~125 chars on Instagram).
 - **Video** — the first 1–3 seconds, across *three channels at once*: what's on screen, the
-  first spoken words, and on-screen text. Must work muted.
+  first spoken words, and on-screen text. Must work muted; the **on-screen text hook and the
+  visual hook** carry it.
 - **Carousel cover** — slide 1 is the hook; it must promise the swipe.
 - **Thread opener** — the first post must promise the thread's payoff.
 - **YouTube** — title + thumbnail together.
 - **Email** — subject + preview text, mobile-truncated.
 
-## Step 2 — Find the hook *in the content*
+## Step 2 — Lock the payoff before writing any hook
 
-Don't invent a hook and hope the content matches. Mine the actual material for its strongest
-raw element:
+- **From finished content:** mine it for its strongest raw element — the most surprising fact,
+  the highest stakes, the most specific number, the sharpest point of view, the most relatable
+  moment. That element is the hook's raw material.
+- **From a bare idea (idea-first mode):** there's nothing to mine yet, which is exactly when
+  hooks collapse into restating the idea. So write the **payoff first**: one or two lines of
+  the specific thing the viewer gets — named items, a script, a number, an example. Run the
+  **Save test** on it (would someone screenshot this?). A vague payoff ("check your examples,"
+  "focus on one benefit") gets sharpened before any hook is written.
 
-- the most **surprising** fact or result,
-- the highest **stakes** or cost,
-- the most **specific** number or detail,
-- the sharpest **point of view**,
-- the most **relatable** moment.
-
-That element is the hook's raw material. This is what keeps hooks truthful and makes them feel
-earned rather than baited.
+Also name the **pain or desire** the piece speaks to, and run the **Receipt test**: can it be
+traced to a real signal (an audience comment, a DM, a forum thread, a search query, the
+language bank in memory)? If not, it's a hypothesis — say so, and never present it as fact.
 
 ## Step 3 — Generate many, across different mechanisms
 
-Write **5–10 candidate hooks**, deliberately using *different mechanisms* from
-`references/mechanisms.md` (curiosity gap, contrarian, stakes, specificity, identity, story,
-mistake, transformation, question, timeliness, authority). Variety is the point — the goal is
-to find the strongest angle, not to reword one idea ten times.
+Write **10 candidate hooks** across at least **5 mechanisms** from `references/mechanisms.md`
+(curiosity gap, contrarian, stakes, specificity, identity, story, mistake, transformation,
+question, timeliness, authority). Each is written as **the gap that leads to the locked
+payoff**. No more than **2 candidates may share a sentence shape** (for example "Getting X but
+no Y?") — variety is the point.
 
-## Step 4 — Score and select
+For video, each candidate is a pair: the **on-screen text hook** and a one-line **visual hook**
+(what is on screen in frame one).
 
-Run the candidates through the rubric in `references/scoring.md` and keep the best 1–2. The
-rubric checks: does it open a real gap? is it specific? is it true to the content? does it fit
-the format's cutoff? does it sound like them? would a stranger *need* the next beat? Discard
-the rest without sentiment — most hooks you write should die.
+## Step 4 — Run the fail tests, then score
 
-## Step 5 — Tune to format and voice; confirm the payoff
+First the five **fail tests** (any fail knocks the candidate out; full wording and examples in
+`references/scoring.md`):
 
-Polish the winner for the format (cut to the caption cutoff; add the visual + on-screen text
-for video; make the carousel cover legible at a glance). Re-check it sounds like the brand. And
-confirm the content actually delivers what the hook promises — if it doesn't, change the hook,
-not the truth.
+| Test | Fails when… |
+|---|---|
+| **Restate** | the hook could serve as the idea's title — it names the topic instead of opening a gap |
+| **Leak** | the hook gives away the answer, the list items or the instruction — a full idea in disguise. Promising a count ("3 fixes") is fine; naming the fixes is not |
+| **Who** | the pain would land the same for anyone — not specific to this audience. Adding the audience's label is not a pass |
+| **Receipt** | the pain or claim isn't traceable to a real signal (a hypothesis may ship only if labeled as one) |
+| **Save** | the payoff behind the hook has nothing worth screenshotting |
 
-## Deliver options, recommend one
+Then score the survivors on the rubric (Gap, Specificity, Truth, Fit, Voice, Pull). Every test
+and score quotes the exact words it judged — no bare numbers.
 
-Give the user **2–3 distinct hooks** built on different mechanisms, then recommend one with a
-one-line reason tied to the goal/format. Real alternatives beat a single take, and seeing
-different mechanisms helps the user feel why one lands hardest.
+## Step 5 — Rewrite the weak ones (at most 2 rounds)
+
+Any candidate that failed a test or scored low gets **rewritten, not reworded**: keep the
+payoff, change the angle or the mechanism, and fix the named failure. Re-run the tests and
+the rubric. Stop after 2 rounds; drop what still fails. Never pad the list back to 10 with
+weaker lines.
+
+## Step 6 — Pick, tune and confirm the payoff
+
+Keep the best 1–2. Polish for the format (cut to the cutoff; for video, the on-screen text plus
+the visual; carousel cover legible at a glance). Re-check voice. Confirm the content delivers
+what the hook promises — if it doesn't, change the hook, not the truth.
+
+## Deliver options, recommend one — honestly
+
+Give the user the **top 2–3 hooks** on different mechanisms, each with its payoff (and visual
+hook for video), and recommend one with a one-line reason tied to the goal. Call the pick what
+it is: **a best guess from the rubric**. Real audience data outranks it — say how to test it
+(a main/twin pair, a Trial Reel, rotating hooks) rather than claiming certainty.
+
+When a process skill asks for a **review card** (as `weekly-content-batch` does), deliver only
+the four lines it asks for — idea, hook, payoff, visual hook — with no reasoning attached.
 
 ## Quality bar — self-check
 
-- Does the hook open a **gap** a stranger needs to close?
-- Is it **specific** (a real number, detail, or claim), not vague?
+- Is the **payoff locked and specific** before the hook was written (Save test)?
+- Does every shipped hook pass **Restate, Leak, Who and Receipt**?
+- Does the hook open a **gap** a stranger needs to close, **inside the format's cutoff**?
 - Is it **true** — does the content pay it off without a bait-and-switch?
-- Does it land **inside the format's cutoff** (chars, or the first 3 seconds)?
-- Does it **sound like them** (fingerprint hit, "never" list respected)?
-- Did you generate several mechanisms and pick the strongest, not settle for the first?
+- Does it **sound like them**, and avoid everything the hook bank marked weak?
+- Were the weak candidates **rewritten on a new angle**, not reworded?
+- Is the recommendation framed as a **best guess** with a way to test it?
 
 If it doesn't pass "would a stranger need the next beat?", it isn't a hook yet.
 
 ## Edge cases
 
-- **Thin or vague content:** ask what the single most surprising / highest-stakes element is.
-  Don't fabricate a hook the content can't support.
-- **Nothing surprising in the content:** that's a content problem, not a hook problem — say so,
-  and either find the relatable angle or suggest sharpening the post itself.
+- **Thin or vague content:** ask (or, unattended, decide and log) what the single most
+  surprising / highest-stakes element is. Don't fabricate a hook the content can't support.
+- **Nothing surprising in the content:** that's a content problem — say so, and sharpen the
+  payoff or the post itself.
+- **The creator isn't in the audience:** their sense of the audience's pains is a hypothesis
+  until a signal backs it. Lean hardest on the Receipt test here; clichés about a group are the
+  usual failure.
+- **"Make it hookier":** run Step 5 on the named hooks — new angle, same payoff — and show the
+  full list again.
 - **Sensitive/regulated topics:** no fear-mongering, no overstated claims; respect the brand's
   compliance guardrails even in the opening line.
-- **Video, muted-first:** the on-screen text and the visual must hook on their own; assume sound
-  off.
-- **Tempted to overpromise for reach:** don't. A truthful, slightly less sensational hook that
-  the content delivers beats a viral-bait line that burns trust and bounces.
+- **Tempted to overpromise for reach:** don't. A truthful hook the content delivers beats a
+  viral-bait line that burns trust and bounces.
 
 ## Related skills
 
-- `brand-profile`, `voice-builder` — read first; supply voice and guardrails.
+- `brand-profile`, `voice-builder`, `audience-research` — read first; supply voice, guardrails,
+  and the real pains and language.
+- `idea-generation-and-ideation` — where the idea comes from; this skill turns it into payoff +
+  hook.
 - `caption-writer` — uses this for the first line; this skill is the deep version.
-- `reels-script`, `tiktok-script`, `short-form-video-script` — use this for the opening seconds.
+- `reels-script`, `tiktok-script`, `short-form-video-script` — use this for the opening seconds
+  and build the body around the locked payoff.
 - `thread-writer` — uses this for the thread opener.
-- `experimentation-and-ab-testing` — when the stakes justify it, test the top 2–3 hooks on a real
-  audience (YouTube's native thumbnail Test & Compare; rotating hooks across similar posts).
-  The rubric picks your best guess; audience data outranks the rubric.
+- `weekly-content-batch` — runs this per post and shows the review card.
+- `experimentation-and-ab-testing` — test the top 2–3 hooks on a real audience; audience data
+  outranks the rubric.
 
 ## References
 
 - `references/mechanisms.md` — the hook mechanism taxonomy (why each one works).
 - `references/formats.md` — hook craft by format and the cutoffs that govern each.
-- `references/scoring.md` — the scoring rubric, the generate-and-select method, anti-patterns.
-- `references/examples.md` — content → many hooks → scored → chosen, worked end to end.
+- `references/scoring.md` — the five fail tests, the rubric, the rewrite loop, the hook bank,
+  anti-patterns.
+- `references/examples.md` — content → many hooks → scored → chosen, plus an idea-first
+  worked example with the failures the tests catch.

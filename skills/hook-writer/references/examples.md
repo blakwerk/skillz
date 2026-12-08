@@ -66,6 +66,45 @@ size, promising what slides 2–7 deliver.
 
 ---
 
+## Example 4 — Idea-first (no content yet), with the failures the tests catch
+
+*Example niche only: a faceless Reel for UGC creators over 50, written by someone who isn't in
+that audience.*
+
+**The idea:** portfolio fixes that get brands to reply.
+
+**Lock the payoff first (Save test):**
+- ✗ "Check your examples, the products you feature, and how easy you are to contact." (vague;
+  nothing to screenshot)
+- ✓ "Best sample first. Your niche in line one. Email visible, not behind a contact form."
+
+**Name the pain (Receipt test):** "brands view my portfolio but never reply", seen repeatedly in
+creator forum threads and comment sections. Receipt: the threads, linked. A second candidate
+pain, "UGC means dancing on camera", had no receipt; checked against real UGC briefs it isn't a
+requirement at all. It's a stereotype, so it's dropped.
+
+**First drafts and what failed:**
+| Hook | Test failed | Why (quoted) |
+|---|---|---|
+| "3 portfolio tweaks that help UGC creators over 50 stand out to brands" | Restate, Who | it's the idea's title; "over 50" is a label, not a pain |
+| "Put your strongest sample first and make your niche easy to find" | Leak | the payoff is the hook |
+| "You don't need to dance to make strong UGC" | Receipt | no signal; a stereotype |
+| "Your next UGC idea might already be part of your day" | Leak, Save | an idea, not a gap; the payoff behind it is vague |
+
+**After one rewrite round (same payoff, new angles):**
+1. *Stakes:* "Brands open your portfolio. Then nothing."
+2. *Curiosity:* "The first 10 seconds a brand spends on your portfolio."
+3. *Question:* "Getting portfolio views but no replies?"
+4. *Mistake:* "The portfolio mistake that looks like experience."
+
+Visual hook for #1: a laptop inbox refreshing, zero new mail.
+
+**Pick:** #1 as the best guess (a real, receipted pain; the gap needs the payoff; nothing
+leaked). Test it against #3 as a pair before trusting the rubric. #4 is a Who pass only if the
+receipt shows long CVs and dated samples come up in this audience's own words.
+
+---
+
 ## What every example shows
 
 - The hook is **extracted from the content's real strongest element**, not invented.
@@ -73,3 +112,4 @@ size, promising what slides 2–7 deliver.
 - The winner is **specific, true, in-voice, and inside the cutoff**.
 - For video, all **three channels** (visual + text + verbal) are delivered and work muted.
 - The recommendation is tied to the **goal** (reach vs comments vs saves).
+- With no content yet, the **payoff is locked first** and every hook clears the five fail tests.

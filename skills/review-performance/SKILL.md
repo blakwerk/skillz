@@ -2,7 +2,7 @@
 name: review-performance
 description: >-
   Use to read how a short-form account's recent posts performed in Metricool (cross-checked in
-  vidIQ), including which twin of each reel pair won and which hook mechanism, pillar and format
+  vidIQ), including which twin of each reel pair won (when twins are on) and which hook mechanism, pillar and format
   people stayed for, and turn it into exactly one thing to lean into. Run on batch day (step 2
   of weekly-content-batch), for a mid-week read of pairs, or when the user asks "how did last
   week do," "which hooks won," or "what should we do more of." Leads with hold and skip rate,

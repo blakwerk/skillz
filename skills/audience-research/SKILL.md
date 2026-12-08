@@ -59,6 +59,11 @@ Use what the user provides; if the agent can access public sources, mine those t
 evidence is thin, **flag the gap and mark assumptions as hypotheses to validate** — never
 fabricate audience language or pains.
 
+**When the creator isn't in the audience** (a younger creator serving an older audience, a
+non-parent serving parents), their sense of the audience's pains is the most likely place for
+stereotypes to creep in. Treat every pain as a hypothesis until a real source backs it, and
+save the source next to the pain in the language bank: `hook-writer`'s Receipt test reads it.
+
 ## Step 2 — Define sharp segments (1–3), and buyer vs follower
 
 Pick the **1–3 segments** that matter most — not "everyone." For each, separate two roles when

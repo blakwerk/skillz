@@ -31,8 +31,9 @@ banned claim patterns. CI runs the same script on every PR.
 - **Auto-publish.** The user's request to schedule, or a batch run the user started, is the
   approval. Posts go in with `autoPublish: true` after the pre-publish checks pass, without a
   second confirmation. When a person asks by hand, a post due within 24 hours of the
-  request goes in as a **draft** instead, and the run says so. **Scheduled (unattended) runs**,
-  such as the Sunday weekly batch, skip that rule and auto-publish everything. Schedule one post first, check the response, then the rest.
+  request goes in as a **draft** instead, and the run says so. **Fully automated runs** (the
+  user asked for no review, for example a fully automated weekly batch) skip that rule and
+  auto-publish everything. Schedule one post first, check the response, then the rest.
 - **Never delete** anything in the bridge, by any tool. Fix a scheduled post in place
   (`updateScheduledPost`, full payload, record the new id); if that can't fix it, flag it for a
   human with title, brand, date and time, auto-publish on or off, deadline and planner link.
@@ -46,7 +47,8 @@ banned claim patterns. CI runs the same script on every PR.
 ## Process skills vs craft skills
 
 Three **process skills** run the weekly operation end to end and call the craft skills at named
-steps: `weekly-content-batch` (batch day; always through Sunday; never blocks on a question),
+steps: `weekly-content-batch` (batch day; always through Sunday; a hook review checkpoint by default,
+or fully automated when the user asks),
 `schedule-on-metricool` (the bridge procedure) and `review-performance` (the weekly read). The
 other skills are **craft**: they own how to write a hook, a carousel, a caption, and so on.
 Keep craft out of the process skills, and keep account facts out of both (they live in project

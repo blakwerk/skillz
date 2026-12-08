@@ -57,7 +57,8 @@ Reel must work **on mute**. Live trend research → `trend-jacking`. See `refere
 
 ## Step 3 — Write the 3-second hook
 
-Use `hook-writer`. Fire on all three channels at once — verbal + bold on-screen text + a striking
+Use `hook-writer`: it locks the payoff first and runs its five fail tests (Restate, Leak, Who,
+Receipt, Save), so build the body around that payoff rather than inventing a new one. Fire on all three channels at once — verbal + bold on-screen text + a striking
 first frame — with no intro, no logo, no "hey guys." The on-screen text hook must work silently, and
 the hook must be true: a bait-and-switch creates a mid-video retention cliff the algorithm punishes.
 See `references/hooks-and-retention.md`.
