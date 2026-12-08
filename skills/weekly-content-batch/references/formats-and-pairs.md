@@ -25,9 +25,33 @@ The Head of Content assigns one per free slot in step 1.
 | Piece | Instagram | TikTok | YouTube |
 |---|---|---|---|
 | Reel main | `REEL` | yes | `short` |
-| Reel twin | `TRIAL_REEL` (once the account has more than 200 followers; before that, skip IG for the twin) | no (TikTok punishes duplicates) | `short` |
+| Reel twin | `TRIAL_REEL` if the Trial Reel gate passes; otherwise a normal `REEL` | no (TikTok punishes duplicates) | `short` |
 | Carousel | `POST` | photo post only if the profile says so | no |
 | Single image | `POST` | no | no |
+
+## Trial Reel gate (Instagram twins)
+
+Metricool doesn't check whether the account can post Trial Reels. If it can't, the post just
+fails at publish time and the user gets a failure notice. So check before scheduling:
+
+1. In kickoff, read the Instagram follower count. Use Metricool analytics first
+   (`getAnalyticsAvailableMetrics` for the Instagram followers metric, then
+   `getAnalyticsDataByMetrics` for the latest day). If that isn't available, use the count in
+   the profile.
+2. Save it to the profile in memory as `instagram_followers: <n> (as of <date>, <source>)`, so
+   the next run and the user can see it.
+3. The threshold is the profile's `trial_reel_min_followers` (default **200**).
+   - At or above the threshold: the twin goes to Instagram as `TRIAL_REEL`.
+   - Below it, or if the count is unknown: the twin goes to Instagram as a normal `REEL`,
+     one minute after the main, like any other pair. It must differ from the main in its
+     on-screen hook and caption line 1 (the pair rule), so it is a variant, not an identical
+     repost, which Meta's originality rules penalise.
+4. Put the gate result in the week plan and in the final message ("Trial Reels: on/off,
+   <n> followers").
+
+If a Trial Reel still fails, fix the scheduled post in place with `updateScheduledPost`
+(change `instagramData.type` to `REEL`). Never delete it. Then lower confidence in the gate and log
+it under "Needs you".
 
 Other networks follow the profile's network list. Facebook and Threads posts need the same AI
 labels as Instagram.

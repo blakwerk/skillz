@@ -6,6 +6,16 @@ version in `.claude-plugin/plugin.json`, `.claude-plugin/marketplace.json`, AND
 tag) on every release so plugin users receive updates; attach freshly built `dist/` ZIPs to
 each GitHub release.
 
+## v2.2.0 — December 2026
+
+- **Trial Reel gate** in `weekly-content-batch` and `schedule-on-metricool`. Metricool doesn't
+  check whether an account can post Trial Reels, so an ineligible account just fails at publish
+  time. Kickoff now reads the Instagram follower count (Metricool analytics first, then the
+  profile) and saves it to memory as `instagram_followers` with a date and source. Twins go out
+  as `TRIAL_REEL` at the profile's `trial_reel_min_followers` (default 200) or above. Below it,
+  or with no count, the twin goes to Instagram as a normal `REEL`.
+  New evals cover both skills.
+
 ## v2.1.0 — December 2026
 
 - **Sweep:** every skill and tool guide now routes through Metricool. About 1,600 WoopSocial

@@ -9,7 +9,7 @@ description: >-
   (use the content skills) and does not read analytics (use review-performance). For a one-off
   post or a non-Metricool bridge, start at scheduling-and-queue.
 metadata:
-  version: 2.0.0
+  version: 2.1.0
 license: MIT
 ---
 
@@ -52,6 +52,12 @@ The bridge contract (fields, delivery modes, update behaviour) is in
 4. **Instagram:** `type` `REEL`, `POST` (single image or carousel: several images in `media`),
    or `TRIAL_REEL` for the twin of a pair. TRIAL_REEL comes back with
    `shareTrialAutomatically: false`.
+   - **Trial Reel gate:** Metricool doesn't check eligibility, so an ineligible account fails
+     at publish time. Before any `TRIAL_REEL`, check the `instagram_followers` count saved in
+     the profile (refresh it from Metricool analytics if it's missing or more than 7 days
+     old, and save it back). Use `TRIAL_REEL` only at the profile's
+     `trial_reel_min_followers` (default 200) or above. Below it, or if the count is unknown,
+     the twin goes to Instagram as a normal `REEL`.
 5. **TikTok:** `privacyOption: PUBLIC_TO_EVERYONE`, `title` = hook.
 6. **YouTube:** `type: short`, `title` = hook (100 characters or less), `privacy: public`,
    `category` from the profile (default `EDUCATION`), `madeForKids: false`.
