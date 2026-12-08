@@ -66,8 +66,8 @@ The bridge contract (fields, delivery modes, update behaviour) is in
    false unless the content shows realistic synthetic people or events.
 8. Schedule **one** post first and check the response. Then the rest in parallel batches.
 9. When a person asked by hand, a post due less than 24 hours after the request goes in with
-   `draft: true` (that one only); say so in the notification. In a **fully automated
-   run** (the user asked for no review, for example a fully automated weekly batch), skip this
+   `draft: true` (that one only); say so in the notification. In a **weekly
+   batch** (reviewed, where the user already passed each piece, or fully automated), skip this
    rule: everything auto-publishes.
 10. Record each post id and the planner link in the week plan.
 
