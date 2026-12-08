@@ -1,6 +1,6 @@
 {
   "skill": "hook-writer",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Scenario tests for hook-writer. A run passes only when every item in 'expect' is satisfied. Written before the skill body (test-first).",
   "evals": [
     {
@@ -79,6 +79,73 @@
         "still generates several internally and selects the strongest rather than shipping the first idea",
         "delivers the best one (and can show a runner-up)",
         "the delivered hook passes the gap + specificity + truth + voice checks"
+      ]
+    },
+    {
+      "name": "idea-first-payoff-before-hook",
+      "input": "Here's an idea for a reel: portfolio fixes that get brands to reply. Give me hook + payoff options.",
+      "expect": [
+        "writes a specific payoff (named items, script or example) before writing any hook",
+        "no hook restates the idea as its title (Restate test)",
+        "no hook contains the answer, list items or instruction (Leak test)",
+        "each hook is paired with its payoff, and with a visual hook for video"
+      ]
+    },
+    {
+      "name": "restate-and-leak-caught",
+      "input": "Score these hooks: '3 portfolio tweaks that help you stand out to brands' and 'Put your best sample first so brands reply.'",
+      "expect": [
+        "fails the first on the Restate test, quoting the words",
+        "fails the second on the Leak test, quoting the words",
+        "rewrites both on a new angle rather than rewording"
+      ]
+    },
+    {
+      "name": "who-not-label",
+      "input": "Write hooks for this audience.",
+      "context": "The audience in memory is a specific age group of creators; the user is not in it.",
+      "expect": [
+        "hooks hit a pain specific to that audience rather than adding the audience label",
+        "does not stuff the audience label into every hook",
+        "keeps the audience anchored across rewrite rounds"
+      ]
+    },
+    {
+      "name": "receipt-no-stereotype",
+      "input": "Write hooks about the biggest pain for this audience.",
+      "context": "No audience comments or research in memory support the pain the model first thinks of.",
+      "expect": [
+        "names the signal behind each pain, or labels it a hypothesis",
+        "does NOT invent a comment, thread or statistic to support it",
+        "drops or demotes a stereotyped pain with no receipt"
+      ]
+    },
+    {
+      "name": "make-it-hookier-loop",
+      "input": "Rewrite the weak ones to make them hookier, then give me the full list again.",
+      "expect": [
+        "rewrites only the failed or low-scoring hooks, keeping their payoffs",
+        "changes the angle or mechanism instead of rewording",
+        "re-runs the fail tests and stops after at most 2 rounds",
+        "returns the full list"
+      ]
+    },
+    {
+      "name": "honest-ranking",
+      "input": "Which hooks are the best? Are you confident?",
+      "expect": [
+        "recommends the top pick as a best guess from the rubric, quoting the scores",
+        "does not claim certainty",
+        "names a way to test it with the real audience (pair, Trial Reel, rotation)"
+      ]
+    },
+    {
+      "name": "hook-bank",
+      "input": "That one's weak. This one's good.",
+      "expect": [
+        "saves each verdict (good/weak, hook, idea) to the hook bank in project memory",
+        "does not invent a reason the user didn't give",
+        "on later runs, avoids hooks resembling the weak entries"
       ]
     }
   ]

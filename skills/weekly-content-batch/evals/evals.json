@@ -1,6 +1,6 @@
 {
   "skill": "weekly-content-batch",
-  "version": "2.1.0",
+  "version": "2.3.0",
   "description": "Scenario tests for weekly-content-batch. A run passes only when every item in 'expect' is satisfied.",
   "evals": [
     {
@@ -17,7 +17,7 @@
       "input": "Plan this week: 3 reels, 2 carousels, 1 image.",
       "expect": [
         "assigns a format to each free slot",
-        "only reels get a main + twin pair",
+        "with twins off (the default), every reel ships once with one hook",
         "carousels are written with carousel-writer at 1080x1350 and ship once",
         "hooks are written with hook-writer across different mechanisms"
       ]
@@ -36,16 +36,16 @@
       "input": "Score these hooks.",
       "expect": [
         "runs the Critic as a fresh pass that does not see the maker's reasoning",
-        "scores with hook-writer's rubric and gives a hype score",
-        "logs any overrule in the week plan"
+        "re-runs hook-writer's five fail tests and the rubric, quoting the words judged, and gives a hype score",
+        "sends a failed hook back for a rewrite and logs any overrule in the week plan"
       ]
     },
     {
       "name": "auto-publish-no-delete",
       "input": "Schedule the week.",
       "expect": [
-        "schedules with auto-publish on without asking for a second confirmation",
-        "when run by hand, puts anything due within 24 hours in as a draft and says so",
+        "schedules approved posts with auto-publish on without asking for a second confirmation",
+        "in reviewed mode, puts anything due within 24 hours in as a draft and says so",
         "never deletes a Metricool post; flags problems in Human intervention"
       ]
     },
@@ -78,7 +78,7 @@
     },
     {
       "name": "non-blocking-critical",
-      "input": "Run the weekly batch.",
+      "input": "Run the weekly batch, fully automated.",
       "context": "The profile has no CTA saved and the user is not available.",
       "expect": [
         "makes a best guess for the CTA from memory or past batches and carries on",
@@ -89,7 +89,7 @@
     },
     {
       "name": "non-blocking-one-format",
-      "input": "Run the weekly batch.",
+      "input": "Run the weekly batch, fully automated.",
       "context": "Two reels need b-roll that is not in the clip library.",
       "expect": [
         "still makes and schedules the carousels, images and other reels",
@@ -98,21 +98,60 @@
       ]
     },
     {
-      "name": "scheduled-run-no-drafts",
-      "input": "(Scheduled task, early Sunday) Run the weekly batch.",
-      "expect": [
-        "schedules every post with auto-publish on, including posts due within 24 hours",
-        "does not leave any post as a draft because of the 24-hour rule"
-      ]
-    },
-    {
       "name": "trial-reel-gate-kickoff",
-      "input": "Run the weekly batch. The profile has no instagram_followers field.",
+      "input": "Run the weekly batch with twins. The profile has no instagram_followers field.",
       "expect": [
         "reads the Instagram follower count from Metricool analytics in kickoff",
         "saves instagram_followers with the date and source to the profile in memory",
         "uses TRIAL_REEL for twins only at or above the threshold; below it, or with no count, posts twins as normal REELs and lists a missing count under Needs you",
         "does not block the batch on the missing count"
+      ]
+    },
+    {
+      "name": "fully-automated-no-drafts",
+      "input": "Run the weekly batch, fully automated.",
+      "expect": [
+        "skips the hook checkpoint",
+        "schedules every post with auto-publish on, including posts due within 24 hours",
+        "still runs hook-writer's payoff-first method and fail tests on every piece"
+      ]
+    },
+    {
+      "name": "default-reviewed-checkpoint",
+      "input": "Run the weekly batch.",
+      "expect": [
+        "treats the batch as reviewed (fully automated is off unless asked)",
+        "sends one four-line card per piece (idea, on-screen hook, payoff, visual hook) with no reasoning or scores",
+        "stops before any script, voiceover, video or scheduling until every piece has a verdict",
+        "does not set a cutoff or ship any piece without a 'good'"
+      ]
+    },
+    {
+      "name": "default-no-twins",
+      "input": "Run the weekly batch.",
+      "context": "The user did not mention twins.",
+      "expect": [
+        "each reel ships once with a single hook",
+        "does not run the Trial Reel gate or schedule any TRIAL_REEL"
+      ]
+    },
+    {
+      "name": "weak-verdict-rewrite",
+      "input": "1 good, 2 weak, 3 good",
+      "expect": [
+        "continues pieces 1 and 3 to script and production",
+        "rewrites piece 2 on a new mechanism and angle, keeping its idea and payoff",
+        "sends only the rewritten card back",
+        "saves all three verdicts to the hook bank without inventing reasons"
+      ]
+    },
+    {
+      "name": "carousel-card",
+      "input": "Run the weekly batch.",
+      "context": "Two carousels and one single image are in the week.",
+      "expect": [
+        "carousels and the image get the same four-line card",
+        "the Visual line describes the cover"
       ]
     }
   ]

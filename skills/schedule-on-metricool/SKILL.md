@@ -2,7 +2,7 @@
 name: schedule-on-metricool
 description: >-
   Use to get finished, checked media to a public link and schedule or update posts in Metricool:
-  reels (main + twin pairs), carousels and single images, with auto-publish on, the 24-hour
+  reels (single, or main + twin pairs when twins are on), carousels and single images, with auto-publish on, the 24-hour
   draft rule, platform AI labels, and no deletions. Run when the user says "schedule these,"
   "put this week in Metricool," "fix that scheduled post," or when weekly-content-batch reaches
   its schedule step. It is the procedure behind the Metricool bridge: it does not write content
@@ -66,8 +66,9 @@ The bridge contract (fields, delivery modes, update behaviour) is in
    false unless the content shows realistic synthetic people or events.
 8. Schedule **one** post first and check the response. Then the rest in parallel batches.
 9. When a person asked by hand, a post due less than 24 hours after the request goes in with
-   `draft: true` (that one only); say so in the notification. In a **scheduled (unattended)
-   run**, such as the Sunday weekly batch, skip this rule: everything auto-publishes.
+   `draft: true` (that one only); say so in the notification. In a **fully automated
+   run** (the user asked for no review, for example a fully automated weekly batch), skip this
+   rule: everything auto-publishes.
 10. Record each post id and the planner link in the week plan.
 
 Payload examples per format: `references/payloads.md`.

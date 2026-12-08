@@ -6,6 +6,26 @@ version in `.claude-plugin/plugin.json`, `.claude-plugin/marketplace.json`, AND
 tag) on every release so plugin users receive updates; attach freshly built `dist/` ZIPs to
 each GitHub release.
 
+## v2.3.0 — December 2026
+
+- **`hook-writer` 1.1.0: idea-first hooks.** Idea, payoff and hook are kept apart: the payoff is
+  locked before any hook is written. Five fail tests knock out weak hooks: **Restate** (the
+  hook is just the idea's title), **Leak** (the hook gives the payoff away), **Who** (the pain
+  isn't specific to this audience; adding a label doesn't pass), **Receipt** (the pain isn't
+  backed by a real signal) and **Save** (the payoff has nothing worth screenshotting). Weak
+  hooks are rewritten on a new angle, at most 2 rounds. Rankings are framed as best guesses.
+  The user's "good"/"weak" verdicts are saved to a hook bank in memory and read first. New
+  worked example and evals.
+- **`weekly-content-batch`: batch modes.** By default the run stops once at a **hook
+  checkpoint**: one four-line card per piece (idea, on-screen hook, payoff, visual hook); the
+  user answers good or weak; weak pieces are rewritten; no pass, no ship, no cutoff. New
+  `references/hook-checkpoint.md`. **Fully automated** (the old unattended behavior) and
+  **twins** (main + twin reel pairs) are now opt-in.
+- "Scheduled (unattended) runs" are now "fully automated runs" across AGENTS.md,
+  `schedule-on-metricool`, `scheduling-and-queue` and the Metricool guide.
+- Pointers in `reels-script`, `short-form-video-script`, `idea-generation-and-ideation`,
+  `audience-research` and `review-performance`.
+
 ## v2.2.0 — December 2026
 
 - **Trial Reel gate** in `weekly-content-batch` and `schedule-on-metricool`. Metricool doesn't

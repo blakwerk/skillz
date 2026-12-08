@@ -74,7 +74,10 @@ pattern, the matrix, the bank card, the probe ladder, and two worked examples:
 - **The bank lives in the user's tools; Metricool publishes the eventual content, not ideas** (no idea-bank or
   listening features; native signals are human-read). **Signal integrity:** no reworded competitor posts, no
   invented audience questions, no manufactured urgency, no fabricated probe results or stats — real signals or
-  it isn't a system. (Full scope: `references/scope-and-connections.md`.)
+  it isn't a system. When the creator isn't in the audience, a pain with no signal behind it is a
+  hypothesis, not an idea's foundation (the usual source of niche stereotypes). Hand each chosen idea on
+  as one sentence plus the signal behind it; `hook-writer` turns it into payoff then hook. (Full scope:
+  `references/scope-and-connections.md`.)
 
 ## Distinct from its siblings (route correctly)
 **idea-generation-and-ideation (this)** = the idea system · **social-strategy / content-pillars /

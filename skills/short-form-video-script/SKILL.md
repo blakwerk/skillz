@@ -44,7 +44,8 @@ promise, kept* is the cleanest path to reach. Cut every second that isn't earnin
 - **T — Two tracks (sound-off + sound-on):** write the muted version first; on-screen text carries it, audio
   adds; captions from word one; test the cut on mute.
 - **C — Cash the promise:** the payoff delivers what the hook sold (no bait-and-switch); over-promising tanks AVD;
-  watch-through is the verdict.
+  watch-through is the verdict. When `hook-writer` locked a payoff, deliver that one (its Save test already made
+  it specific); don't swap in a vaguer one.
 - **H — Hold the loop, land the CTA:** engineer the ending to flow back to frame 1 (replays compound reach); one
   fitting ≈2s CTA tied to value — never a rote "like & subscribe."
 

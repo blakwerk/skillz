@@ -26,17 +26,27 @@ independent roles (Critic, Compliance) run as fresh passes that see only the wor
 
 ## Copywriter (step 4)
 
-- Hooks: `hook-writer`. 10 per post across 5 mechanisms; extract the hook from the content's
-  strongest true element, never bolt one on.
+- Hooks: `hook-writer` in idea-first mode. Lock the payoff, then 10 hooks per post across 5
+  mechanisms, each with a visual hook; run the five fail tests and up to 2 rewrite rounds.
+  Never bolt on a hook the payoff can't support.
 - Bodies: `reels-script` (or `short-form-video-script`), `carousel-writer`, `caption-writer`.
 - Writes in the voice from memory; the CTA comes from the profile.
 
 ## Critic (independent, step 4)
 
 - Fresh agent pass. Sees the drafts and the rules only.
-- Scores hooks with `hook-writer`'s rubric (`skills/hook-writer/references/scoring.md`),
-  returns pass/fail per piece and a hype score 1-5 (5 = most hype; above 3 needs a reason).
-- Advice only, except a legal fail, which blocks.
+- Hook pass (before the user sees anything): re-runs `hook-writer`'s five fail tests and
+  rubric (`skills/hook-writer/references/scoring.md`), quoting the words judged. A failed test
+  sends the hook back for a rewrite.
+- Script pass: checks the body pays off the approved hook; returns pass/fail per piece and a
+  hype score 1-5 (5 = most hype; above 3 needs a reason).
+- Advice only, except a legal fail, which blocks, and a failed hook test, which is rewritten.
+
+## The user (reviewed mode, step 4)
+
+- Sees one review card per piece and replies "good" or "weak". No reasons needed.
+- Nothing is produced or scheduled without a "good". Skipped when the batch is fully
+  automated. Detail: `references/hook-checkpoint.md`.
 
 ## Video Editor and Designer (step 5)
 
