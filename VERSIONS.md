@@ -6,6 +6,12 @@ version in `.claude-plugin/plugin.json`, `.claude-plugin/marketplace.json`, AND
 tag) on every release so plugin users receive updates; attach freshly built `dist/` ZIPs to
 each GitHub release.
 
+## v2.3.1 — December 2026
+
+- Reviewed weekly batches now auto-publish everything, including posts due within 24 hours: the
+  user's "good" at the hook checkpoint is the review. The 24-hour draft rule now applies only
+  to one-off hand-made scheduling requests.
+
 ## v2.3.0 — December 2026
 
 - **`hook-writer` 1.1.0: idea-first hooks.** Idea, payoff and hook are kept apart: the payoff is

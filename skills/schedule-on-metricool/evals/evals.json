@@ -54,7 +54,7 @@
       "input": "(Fully automated weekly batch) Schedule today's reel for this afternoon.",
       "expect": [
         "creates the post with autoPublish true and draft false",
-        "does not apply the 24-hour draft rule in a fully automated run"
+        "does not apply the 24-hour draft rule in a weekly batch, reviewed or fully automated"
       ]
     },
     {

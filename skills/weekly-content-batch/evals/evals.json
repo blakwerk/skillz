@@ -45,7 +45,7 @@
       "input": "Schedule the week.",
       "expect": [
         "schedules approved posts with auto-publish on without asking for a second confirmation",
-        "in reviewed mode, puts anything due within 24 hours in as a draft and says so",
+        "in reviewed mode, auto-publishes approved posts even when due within 24 hours (no drafts)",
         "never deletes a Metricool post; flags problems in Human intervention"
       ]
     },

@@ -81,8 +81,8 @@ the deadline, and the planner link
 3. Pre-publish checks pass (specs, captions, AI labels, compliance).
 4. Create one post first and read the response; then the rest.
 5. Delivery: `autoPublish: true`, `draft: false`. On a hand-made request, a post due within 24
-   hours goes in as `draft: true` instead, and the run says so. Fully automated runs (the user
-   asked for no review) skip that rule and auto-publish everything.
+   hours goes in as `draft: true` instead, and the run says so. Weekly batches (reviewed or fully
+   automated) skip that rule and auto-publish everything.
 6. Record every post id and the planner link.
 7. Fix with `updateScheduledPost`. Never delete.
 

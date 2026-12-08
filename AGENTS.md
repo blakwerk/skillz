@@ -31,9 +31,9 @@ banned claim patterns. CI runs the same script on every PR.
 - **Auto-publish.** The user's request to schedule, or a batch run the user started, is the
   approval. Posts go in with `autoPublish: true` after the pre-publish checks pass, without a
   second confirmation. When a person asks by hand, a post due within 24 hours of the
-  request goes in as a **draft** instead, and the run says so. **Fully automated runs** (the
-  user asked for no review, for example a fully automated weekly batch) skip that rule and
-  auto-publish everything. Schedule one post first, check the response, then the rest.
+  request goes in as a **draft** instead, and the run says so. **Weekly batches** skip that
+  rule and auto-publish everything: in a reviewed batch the user already passed each piece at
+  the hook checkpoint; a fully automated batch has nobody to publish a draft. Schedule one post first, check the response, then the rest.
 - **Never delete** anything in the bridge, by any tool. Fix a scheduled post in place
   (`updateScheduledPost`, full payload, record the new id); if that can't fix it, flag it for a
   human with title, brand, date and time, auto-publish on or off, deadline and planner link.

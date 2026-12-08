@@ -102,9 +102,9 @@ only changes what it needs to.
   that need it (see "Never block on a question"). Never post a reel without music unless the
   user approves; a reel without licensed music waits as a draft.
 - **Never reveal anything private** in posts, video or visuals.
-- **Timing:** in **fully automated** mode everything is scheduled with auto-publish on,
-  including posts due within 24 hours. In **reviewed** mode anything due within 24 hours of
-  the run goes in as a Metricool draft and the notification lists those first.
+- **Timing:** in both modes everything is scheduled with auto-publish on, including posts
+  due within 24 hours. In reviewed mode the user's "good" at the checkpoint is the review the
+  24-hour draft rule exists for.
 - **Footage:** b-roll comes from the clip library named in the profile. If a reel needs b-roll
   that doesn't exist there, swap the idea for one the library covers, or hold that reel and
   list the missing clips under "Needs you".
