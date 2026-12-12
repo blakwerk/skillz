@@ -29,18 +29,22 @@ The bridge contract (fields, delivery modes, update behaviour) is in
 - **Canva exports:** pass the export URL straight to Metricool. It copies the file, so a
   short-lived link is fine.
 - **Locally built files (ffmpeg videos, PIL images):**
-  1. Copy them into the **week folder** inside the delivery folder on the user's computer (up
+  1. Copy them into the **week folder** (inside the brand folder in the delivery folder) on the user's computer (up
      to 50 files per call). Ask for access to the delivery folder once if it isn't connected.
   2. Wait about a minute for Google Drive for desktop to sync.
   3. Find each file with Google Drive search (title contains the file name).
   4. Pass `https://drive.google.com/file/d/<id>/view` to Metricool.
-- **Week folders:** every upload goes in a subfolder of the delivery folder named by the date
-  range it covers, `YYYY-MM-DD_to_YYYY-MM-DD` (first to last publish date), for example
-  `2026-12-14_to_2026-12-20`. A weekly batch uses its batch window. A one-off post goes in the
-  folder whose range covers its publish date, or a new Monday-to-Sunday folder if none does.
-  Never put files loose in the delivery folder or mix weeks in one folder; a replacement file
-  for a fix goes in the same week folder as the post. This is so old weeks can be cleaned up
-  in one go.
+- **Brand, then week folders:** every upload goes in
+  `<delivery folder>/<brand>/<YYYY-MM-DD_to_YYYY-MM-DD>/`.
+  - **Brand folder:** one per Metricool brand (`blogId`), named for the brand or channel, the
+    same name every time. Save the name to the profile in memory (`upload_brand_folder`).
+  - **Week folder:** inside the brand folder, named by the date range it covers (first to last
+    publish date), for example `2026-12-14_to_2026-12-20`. A weekly batch uses its batch
+    window. A one-off post goes in the folder whose range covers its publish date, or a new
+    Monday-to-Sunday folder if none does.
+  - Never put files loose in the delivery folder or a brand folder, mix brands, or mix weeks in
+    one folder; a replacement file for a fix goes in the same week folder as the post. This is
+    so old weeks can be cleaned up per brand in one go.
 - The folder must be shared anyone-with-link (Viewer). If a file shows as private, ask the user
   to fix the folder's sharing; don't change sharing yourself.
 - Keep only post-ready media in that folder.

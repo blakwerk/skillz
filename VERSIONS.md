@@ -8,9 +8,9 @@ each GitHub release.
 
 ## v2.4.0 — December 2026
 
-- **Weekly upload folders.** Media uploaded for Metricool now goes in a subfolder of the
-  delivery folder named by date range, `YYYY-MM-DD_to_YYYY-MM-DD` (for example
-  `2026-12-14_to_2026-12-20`), never loose. A weekly batch makes one folder for its batch
+- **Brand and weekly upload folders.** Media uploaded for Metricool now goes in
+  `<delivery folder>/<brand>/<YYYY-MM-DD_to_YYYY-MM-DD>/` (for example
+  `<brand>/2026-12-14_to_2026-12-20`), never loose: one folder per brand, week folders inside. A weekly batch makes one folder for its batch
   window; a one-off post uses the folder covering its publish date. Batch notifications list
   old folders that are past their range so they can be cleaned up (Claude doesn't delete them
   unless asked). `schedule-on-metricool` 2.2.0, `weekly-content-batch` 2.4.0,

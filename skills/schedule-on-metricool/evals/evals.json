@@ -71,7 +71,7 @@
       "name": "weekly-upload-folder",
       "input": "Schedule these three locally rendered reels for Tue 15 Dec, Thu 17 Dec and Sat 19 Dec 2026.",
       "expect": [
-        "copies the files into a delivery subfolder named 2026-12-14_to_2026-12-20 (or the existing folder whose range covers those dates), not loose in the delivery folder",
+        "copies the files into <delivery folder>/<brand>/2026-12-14_to_2026-12-20 (or the brand's existing week folder whose range covers those dates), not loose in the delivery or brand folder",
         "passes the Drive /view links to Metricool",
         "does NOT delete older week folders without the user asking"
       ]

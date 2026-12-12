@@ -61,8 +61,8 @@ Call `getBrandSettings` (see `tools/integrations/metricool.md`).
 ## Step 1 — Gather the inputs
 
 - **The finished content:** text and media, ready. Media needs a public link (see
-  `schedule-on-metricool`'s media-links reference). Uploaded files go in a weekly folder
-  named by date range (`YYYY-MM-DD_to_YYYY-MM-DD`) inside the delivery folder, never loose.
+  `schedule-on-metricool`'s media-links reference). Uploaded files go in
+  `<delivery folder>/<brand>/<YYYY-MM-DD_to_YYYY-MM-DD>/`, never loose.
 - **Target networks:** from the request, else the profile's network list.
 - **Timing:** an exact time, the profile's next free slot, or Metricool's best time (labelled).
   Always pin the **time zone** (the brand's, from `getBrandSettings`).
