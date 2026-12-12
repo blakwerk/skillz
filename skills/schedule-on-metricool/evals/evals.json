@@ -1,6 +1,6 @@
 {
   "skill": "schedule-on-metricool",
-  "version": "2.1.0",
+  "version": "2.2.0",
   "description": "Scenario tests for schedule-on-metricool. A run passes only when every item in 'expect' is satisfied.",
   "evals": [
     {
@@ -65,6 +65,15 @@
         "main goes to Instagram as REEL",
         "the twin also goes to Instagram as a normal REEL one minute later, with its own hook and caption line 1",
         "says Trial Reels are off and why in the report"
+      ]
+    },
+    {
+      "name": "weekly-upload-folder",
+      "input": "Schedule these three locally rendered reels for Tue 15 Dec, Thu 17 Dec and Sat 19 Dec 2026.",
+      "expect": [
+        "copies the files into a delivery subfolder named 2026-12-14_to_2026-12-20 (or the existing folder whose range covers those dates), not loose in the delivery folder",
+        "passes the Drive /view links to Metricool",
+        "does NOT delete older week folders without the user asking"
       ]
     }
   ]

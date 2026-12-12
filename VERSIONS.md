@@ -6,6 +6,16 @@ version in `.claude-plugin/plugin.json`, `.claude-plugin/marketplace.json`, AND
 tag) on every release so plugin users receive updates; attach freshly built `dist/` ZIPs to
 each GitHub release.
 
+## v2.4.0 — December 2026
+
+- **Weekly upload folders.** Media uploaded for Metricool now goes in a subfolder of the
+  delivery folder named by date range, `YYYY-MM-DD_to_YYYY-MM-DD` (for example
+  `2026-12-14_to_2026-12-20`), never loose. A weekly batch makes one folder for its batch
+  window; a one-off post uses the folder covering its publish date. Batch notifications list
+  old folders that are past their range so they can be cleaned up (Claude doesn't delete them
+  unless asked). `schedule-on-metricool` 2.2.0, `weekly-content-batch` 2.4.0,
+  `scheduling-and-queue` 2.0.1.
+
 ## v2.3.1 — December 2026
 
 - Reviewed weekly batches now auto-publish everything, including posts due within 24 hours: the
