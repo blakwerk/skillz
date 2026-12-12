@@ -1,6 +1,6 @@
 {
   "skill": "weekly-content-batch",
-  "version": "2.3.0",
+  "version": "2.4.0",
   "description": "Scenario tests for weekly-content-batch. A run passes only when every item in 'expect' is satisfied.",
   "evals": [
     {

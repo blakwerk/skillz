@@ -13,7 +13,7 @@ description: >-
   explains how to connect; it never pretends to post. It does NOT write content (use the
   content skills) or interpret analytics (route measurement to analytics-and-reporting).
 metadata:
-  version: 2.0.0
+  version: 2.0.1
 license: MIT
 allowed-tools: Metricool MCP (brand settings, scheduled posts, analytics, best time); WoopSocial MCP as alternate
 ---
@@ -61,7 +61,8 @@ Call `getBrandSettings` (see `tools/integrations/metricool.md`).
 ## Step 1 — Gather the inputs
 
 - **The finished content:** text and media, ready. Media needs a public link (see
-  `schedule-on-metricool`'s media-links reference).
+  `schedule-on-metricool`'s media-links reference). Uploaded files go in
+  `<delivery folder>/<brand>/<YYYY-MM-DD_to_YYYY-MM-DD>/`, never loose.
 - **Target networks:** from the request, else the profile's network list.
 - **Timing:** an exact time, the profile's next free slot, or Metricool's best time (labelled).
   Always pin the **time zone** (the brand's, from `getBrandSettings`).

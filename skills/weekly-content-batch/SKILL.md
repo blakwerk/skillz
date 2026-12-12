@@ -14,7 +14,7 @@ description: >-
   deletes. For planning a period without producing it use
   batch-content-plan; for one-off scheduling use scheduling-and-queue.
 metadata:
-  version: 2.3.0
+  version: 2.4.0
 license: MIT
 ---
 
@@ -151,6 +151,10 @@ rotation. With twins on, only reels ship as a **main + twin** pair. Routing per 
      Detail: `references/formats-and-pairs.md`.
    - List the free slots in the window and assign a format to each. Make a week folder in the project files,
      named by the week's Monday date.
+   - Make the batch's **upload folder**: inside the brand's folder in the delivery folder
+     (`<delivery folder>/<brand>/`), a week folder named by the batch window as
+     `YYYY-MM-DD_to_YYYY-MM-DD` (for example `2026-12-14_to_2026-12-20`). Every file uploaded
+     for Metricool this week goes there (`schedule-on-metricool`).
 2. **Review last week (Growth Analyst).** Run `review-performance`. Put its REVIEW block and the
    one thing to lean into at the top of `week-plan.md`. Save new findings to performance memory.
 3. **Ideas (Research Analyst, Idea Strategist).**
@@ -209,10 +213,13 @@ rotation. With twins on, only reels ship as a **main + twin** pair. Routing per 
      A missing label is a hard fail.
 7. **Schedule (Publisher).** Run `schedule-on-metricool` with the routing in
    `references/formats-and-pairs.md`. Test one post, then the rest. Record every post id.
+   Locally built media goes in this batch's upload folder, never loose in the delivery or brand folder.
 8. **Notify and log (Head of Content).**
    - One message to the user: outcome and the window covered (start date through end Sunday),
      what went where, what was checked, anything left as a draft, a **"Needs you"** list
      (questions, assumptions made, pieces held), the planner link and the week-plan file.
+   - Name the upload folder used, and list this brand's older week folders that are past their range
+     and can be cleaned up.
    - Append the schedule table (date, slot, format, hooks, post ids) to `week-plan.md`.
    - Add the batch and its post ids to performance memory.
 
