@@ -7,7 +7,7 @@ conditions to learn what actually moves a KPI. It **designs** the test and draft
 ## Honest scope (never violate)
 - **Organic isn't lab-grade.** Say so: you can't split the audience perfectly and the algorithm
   intervenes, so results are **directional**. Compensate with **controls + effect-size (~20%+) +
-  repetition (3–5)**, not p-value theater.
+  repetition (~10 of each)**, not p-value theater.
 - **Metricool has no A/B / audience-split / paid-experiment surface.** Organic testing = **controlled
   sequential posts**: the agent designs the test + drafts variants + plans the schedule; Metricool
   publishes; the **primary metric is read from native analytics.** Exception: **YouTube's native Test &

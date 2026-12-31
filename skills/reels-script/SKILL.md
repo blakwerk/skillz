@@ -120,7 +120,7 @@ AI-labeling rules for generated media (disclosure on Instagram is native/manual,
 - **"Make it a polished brand ad"** → authentic, person-first content out-travels glossy spots;
   deliver a native version that still hits the goal.
 - **"Guarantee this goes viral"** → no guarantees; a strong hook + send-worthy idea stacks the
-  odds, and a Trial Reel tests it risk-free.
+  odds, and a Trial Reel can test a new video on non-followers first.
 - **Thin concept** → shape the one idea; don't pad to fill a length tier.
 - **Regulated/sensitive** → carry guardrails; only verifiable claims; required disclaimers.
 

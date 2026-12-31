@@ -68,7 +68,9 @@ and the cover brief live in `instagram-reels-publishing`.
 
 Instagram's **Trial Reels** show a Reel **only to non-followers** first. If it performs cold, roll it
 out to followers; if not, you've learned at zero cost to your follower-facing stats. Use trials for
-unproven hooks, formats, and topics — it's the cheapest experiment on the platform.
+unproven hooks, formats, and topics, always with a **new** video. Instagram says a trial may get limited
+reach if the same content was shared before, so a trial is no way to re-post a reel with another hook. Not
+every account gets trials (verify-quarterly).
 
 ## Cadence, measurement & disclosure
 

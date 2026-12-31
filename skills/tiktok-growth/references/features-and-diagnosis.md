@@ -49,6 +49,7 @@ business — don't chase follower count as if it drives reach.
 
 | Symptom | Broken stage | Primary fix (skill) |
 |---|---|---|
+| **0 to ~20 views, several posts in a row** | **Not being shown** — an account limit, duplicates, too many posts a day | **stop posting**, check account status in the app, remove duplicates from the queue, then restart at one a day. This is not a hook problem |
 | ~200 views then stops | **Phase-1 death** — weak 1-sec hook / low completion | `tiktok-script`, `hook-writer` (hook + completion + loop) |
 | Decent early views, plateaus fast | **Phase-2** — doesn't hold a colder/broader audience | broaden the hook, add a rewatch trigger, less inside-baseball |
 | Views but **few follows** | **Follow-conversion** — no reason to follow / weak profile | `profile-optimization` + **Series** + consistent niche |

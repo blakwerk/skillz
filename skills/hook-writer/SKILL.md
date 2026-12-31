@@ -13,7 +13,7 @@ description: >-
   follows and never overpromise. For full captions use caption-writer; for full video scripts
   use the video skills. This writes the opening itself.
 metadata:
-  version: 1.1.0
+  version: 1.2.0
 license: MIT
 ---
 
@@ -105,6 +105,16 @@ First the five **fail tests** (any fail knocks the candidate out; full wording a
 | **Receipt** | the pain or claim isn't traceable to a real signal (a hypothesis may ship only if labeled as one) |
 | **Save** | the payoff behind the hook has nothing worth screenshotting |
 
+**The account's own numbers beat these tests.** If plain titles ("10 ways to
+reuse one photo") are among the account's best posts by watch time and views, a plain title passes
+Restate for that account, and so does a mechanism the profile rules in. Say so next to the
+test. A plain promise of what the viewer gets is not the same failure as a vague topic label.
+
+**What scoring can and can't do.** It's good at throwing out weak hooks and poor at picking the
+winner. One [public test](https://github.com/Jakeschincariol/instagram-agent-skill) on 74 real short-video hooks found a text score near a coin flip at telling
+a creator's hits from their misses (AUC 0.56), and good at catching deliberately bad ones (0.83).
+So use the tests to reject, not to rank, and let watch time decide.
+
 Then score the survivors on the rubric (Gap, Specificity, Truth, Fit, Voice, Pull). Every test
 and score quotes the exact words it judged — no bare numbers.
 
@@ -126,7 +136,7 @@ what the hook promises — if it doesn't, change the hook, not the truth.
 Give the user the **top 2–3 hooks** on different mechanisms, each with its payoff (and visual
 hook for video), and recommend one with a one-line reason tied to the goal. Call the pick what
 it is: **a best guess from the rubric**. Real audience data outranks it — say how to test it
-(a main/twin pair, a Trial Reel, rotating hooks) rather than claiming certainty.
+(taking turns between hook styles on different videos) rather than claiming certainty.
 
 When a process skill asks for a **review card** (as `weekly-content-batch` does), deliver only
 the four lines it asks for — idea, hook, payoff, visual hook — with no reasoning attached.

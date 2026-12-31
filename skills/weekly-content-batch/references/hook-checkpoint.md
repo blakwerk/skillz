@@ -21,8 +21,8 @@ Visual:  Inbox refreshing, zero new mail
 - **Hook** — the on-screen text hook (the caption's first line isn't shown).
 - **Payoff** — the specific thing the viewer walks away with, in one line.
 - **Visual** — the visual hook: frame one of a reel, or the cover of a carousel or image.
-- Same four lines for every format. With twins on, add a second `Hook:` and `Visual:` pair
-  labeled `Twin`.
+- Same four lines for every format. A twin is a different video, so it gets its
+  own card.
 - Open questions for the user (if any) go in a short list under the cards, each with the best
   guess already made.
 

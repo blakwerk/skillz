@@ -15,7 +15,7 @@ Always tie the choice to the **KPI** you're moving.
 HYPOTHESIS: [variable] change will lift [primary metric] for [audience/platform]
 VARIABLE (one): ...                 CONTROL: same platform/format/topic/length/window
 PRIMARY METRIC: ...                 DECISION RULE (pre-set): B wins if ... 
-GUARDRAIL: ... must not worsen      DURATION: >=7d (small acct 2-4 wks)   REPS: 3-5 paired
+GUARDRAIL: ... must not worsen      DURATION: >=7d (small acct 2-4 wks)   REPS: ~10 of each version
 READOUT: native analytics           LOG + NEXT: scale / retire / re-test
 ```
 
@@ -24,7 +24,7 @@ READOUT: native analytics           LOG + NEXT: scale / retire / re-test
 - **Week 2 — First-frame / thumbnail:** 3 paired; vary only the opening visual.
 - **Week 3 — Posting time:** same content, two windows, repeated.
 - **Week 4 — Format or CTA:** 3 paired; vary one.
-Always have **one test running**; log each; promote only patterns seen across **3–5** reps.
+Always have **one test running**; log each; promote only patterns seen across **about 10** of each version.
 
 ## The testing log (keep it)
 | Date | Platform | Variable | A vs B | Primary metric | Result (effect) | Decision | Learning |
@@ -47,5 +47,5 @@ PRIMARY: reach. RULE: 8am wins if reach +15% over 4 paired posts. GUARDRAIL: ER 
 READOUT: native analytics. RESULT: +9% (below threshold) -> a "tie": time isn't the lever here; test format next.
 ```
 
-Both: one variable; pre-set rule + guardrail; controlled context; 3–5 reps; read from native analytics;
+Both: one variable; pre-set rule + guardrail; controlled context; ~10 of each version; read from native analytics;
 logged; scaled or dropped honestly. Winners feed `content-recycling`/`social-strategy`.

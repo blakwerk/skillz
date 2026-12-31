@@ -80,4 +80,6 @@ Made-for-Instagram, original, watermark-free is the price of entry for reach.
 
 Instagram lets you post a **Trial Reel** shown **only to non-followers** first. If it performs with a
 cold audience, push it to your followers; if not, you learn at no cost to your follower-facing stats.
-Use it to test hooks/formats/topics risk-free.
+Use it to test hooks, formats and topics on **new** videos. It isn't risk-free: Instagram says a trial may
+get limited reach if the same content was shared before, and only public accounts it can recommend, above
+a follower minimum, get trials (verify-quarterly). Never re-post a reel as a trial.

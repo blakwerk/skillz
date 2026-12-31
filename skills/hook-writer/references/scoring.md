@@ -28,6 +28,10 @@ or says what the video is *about* instead of opening a gap, it fails.
 - Idea: "Portfolio fixes that get brands to reply."
 - ✗ "3 portfolio tweaks that help you stand out to brands." (the idea, restated)
 - ✓ "Brands open your portfolio. Then nothing." (a gap the idea resolves)
+- **Exception, from the account's own data:** when plain titles are among its best posts by
+  average watch time and views, a clear title that promises a specific thing passes. Never
+  switch a growing account from plain titles to teasers on the strength of this test; try
+  teasers on part of the posts and keep the rest as they are.
 
 ### 2. Leak — is it a full idea in disguise?
 If the hook contains the answer, the list items, or the instruction, the viewer has the
@@ -94,7 +98,7 @@ yet.
 ## Honest ranking
 
 The rubric picks a best guess, not a winner. When recommending, say so, and name the test that
-will settle it (a main/twin pair, a Trial Reel, rotating hooks across similar posts). Don't
+will settle it (taking turns between hook styles across different videos, about 10 of each). Don't
 claim confidence the scores can't support; if two hooks tie, say they tie.
 
 ## The hook bank (the user's taste)

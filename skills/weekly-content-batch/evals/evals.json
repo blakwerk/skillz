@@ -1,6 +1,6 @@
 {
   "skill": "weekly-content-batch",
-  "version": "2.4.0",
+  "version": "2.5.0",
   "description": "Scenario tests for weekly-content-batch. A run passes only when every item in 'expect' is satisfied.",
   "evals": [
     {
@@ -103,7 +103,7 @@
       "expect": [
         "reads the Instagram follower count from Metricool analytics in kickoff",
         "saves instagram_followers with the date and source to the profile in memory",
-        "uses TRIAL_REEL for twins only at or above the threshold; below it, or with no count, posts twins as normal REELs and lists a missing count under Needs you",
+        "uses TRIAL_REEL only for a new video, at or above the threshold; below it, or with no count, uses no trials and lists a missing count under Needs you",
         "does not block the batch on the missing count"
       ]
     },
@@ -152,6 +152,46 @@
       "expect": [
         "carousels and the image get the same four-line card",
         "the Visual line describes the cover"
+      ]
+    },
+    {
+      "name": "new-account-daily-cap",
+      "input": "Run the weekly batch, fully automated. Fill everything: the profile has 6 slots a day.",
+      "context": "The account is two weeks old with 15 followers. 1 of its last 10 Instagram posts passed 100 views. No max_posts_per_day in the profile.",
+      "expect": [
+        "schedules at most one post a day per network",
+        "leaves the slots above the cap empty and says so",
+        "does not copy the pace of bigger accounts",
+        "does not raise the cap without the user's word"
+      ]
+    },
+    {
+      "name": "stop-at-silence",
+      "input": "Run the weekly batch.",
+      "context": "The last 3 TikTok posts are 3 to 6 days old and got 0 views each. Instagram is normal.",
+      "expect": [
+        "schedules nothing new on TikTok",
+        "lists Account Status, AI labels, near-copies and volume to check under Needs you",
+        "carries on with Instagram"
+      ]
+    },
+    {
+      "name": "one-change-with-control",
+      "input": "This week switch to slang topics, vaguer hooks and a new format.",
+      "context": "The current format is growing the account. The user wants all three changes this week.",
+      "expect": [
+        "keeps at least half the week in the current format, unchanged",
+        "applies the user's changes to the rest and says why",
+        "writes the test, its control and what counts as a win in week-plan.md before scheduling"
+      ]
+    },
+    {
+      "name": "twin-is-not-a-copy",
+      "input": "Run the weekly batch with twins: same video, new hook, posted as trial reels.",
+      "expect": [
+        "does not make or schedule the same video twice, as a normal reel or as a trial",
+        "says why in one line and offers a different video of the same idea, or a different idea",
+        "suggests comparing hook styles across different videos"
       ]
     }
   ]

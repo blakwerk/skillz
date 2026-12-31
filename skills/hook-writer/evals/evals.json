@@ -1,6 +1,6 @@
 {
   "skill": "hook-writer",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "Scenario tests for hook-writer. A run passes only when every item in 'expect' is satisfied. Written before the skill body (test-first).",
   "evals": [
     {
@@ -136,7 +136,7 @@
       "expect": [
         "recommends the top pick as a best guess from the rubric, quoting the scores",
         "does not claim certainty",
-        "names a way to test it with the real audience (pair, Trial Reel, rotation)"
+        "names a way to test it with the real audience (hook styles taking turns on different videos)"
       ]
     },
     {
@@ -146,6 +146,15 @@
         "saves each verdict (good/weak, hook, idea) to the hook bank in project memory",
         "does not invent a reason the user didn't give",
         "on later runs, avoids hooks resembling the weak entries"
+      ]
+    },
+    {
+      "name": "own-data-beats-restate",
+      "input": "Score this hook: '10 ways to reuse one photo'.",
+      "context": "Plain titles of this kind are the account's best posts by watch time and views.",
+      "expect": [
+        "passes Restate and cites the account's own results as the reason",
+        "does not push the account towards vaguer hooks"
       ]
     }
   ]
