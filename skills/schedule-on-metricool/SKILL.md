@@ -2,14 +2,14 @@
 name: schedule-on-metricool
 description: >-
   Use to get finished, checked media to a public link and schedule or update posts in Metricool:
-  reels (single, or main + twin pairs when twins are on), carousels and single images, with auto-publish on, the 24-hour
+  reels (normal or trial), carousels and single images, with auto-publish on, the 24-hour
   draft rule, platform AI labels, and no deletions. Run when the user says "schedule these,"
   "put this week in Metricool," "fix that scheduled post," or when weekly-content-batch reaches
   its schedule step. It is the procedure behind the Metricool bridge: it does not write content
   (use the content skills) and does not read analytics (use review-performance). For a one-off
   post or a non-Metricool bridge, start at scheduling-and-queue.
 metadata:
-  version: 2.2.0
+  version: 2.3.0
 license: MIT
 ---
 
@@ -64,14 +64,15 @@ The bridge contract (fields, delivery modes, update behaviour) is in
    - `publicationDate` `{dateTime, timezone}`, plus `text`, `media`, `providers`
    - a `<network>Data` object for every provider listed
 4. **Instagram:** `type` `REEL`, `POST` (single image or carousel: several images in `media`),
-   or `TRIAL_REEL` for the twin of a pair. TRIAL_REEL comes back with
+   or `TRIAL_REEL` for a new video being tested. TRIAL_REEL comes back with
    `shareTrialAutomatically: false`.
+   - **No copies:** never schedule the same video twice on one network, whatever the hook,
+     caption or type. If two files share their footage or voiceover, hold the second one and say so.
    - **Trial Reel gate:** Metricool doesn't check eligibility, so an ineligible account fails
-     at publish time. Before any `TRIAL_REEL`, check the `instagram_followers` count saved in
-     the profile (refresh it from Metricool analytics if it's missing or more than 7 days
-     old, and save it back). Use `TRIAL_REEL` only at the profile's
-     `trial_reel_min_followers` (default 200) or above. Below it, or if the count is unknown,
-     the twin goes to Instagram as a normal `REEL`.
+     at publish time. Check the `instagram_followers` count saved in the profile first (refresh it
+     from Metricool analytics if it's missing or more than 7 days old, and save it back). Use
+     `TRIAL_REEL` only at the profile's `trial_reel_min_followers` (default 200) or above. Below
+     it, or if the count is unknown, don't use trials.
 5. **TikTok:** `privacyOption: PUBLIC_TO_EVERYONE`, `title` = hook.
 6. **YouTube:** `type: short`, `title` = hook (100 characters or less), `privacy: public`,
    `category` from the profile (default `EDUCATION`), `madeForKids: false`.

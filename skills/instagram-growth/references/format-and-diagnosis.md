@@ -43,7 +43,8 @@ Growth is stuck at a **specific stage** of the loop. Diagnose it, then route:
 
 | Symptom | Broken stage | Primary fix (skill) |
 |---|---|---|
-| Low reach / few non-follower views | **Reach** — weak hook/watch time, not enough Reels, not original, watermarked, unclear niche | `reels-script`, `hook-writer`, niche clarity, originality |
+| **Under ~20 views, several posts in a row** | **Not being shown** — a limit on the account, missing AI labels, near-copies, a jump in volume | **stop posting**, check Account Status and labels, then restart at one a day. More reels or a new hook won't fix it |
+| Low reach / few non-follower views | **Reach** — weak hook/watch time, not original, watermarked, unclear niche | `reels-script`, `hook-writer`, niche clarity, originality |
 | Decent views but **few follows** | **Follow-conversion** — the profile doesn't convert | `profile-optimization` |
 | Views but content **doesn't travel** | **Sends** — not share-worthy | `the-sends-lever.md`, `viral-reverse-engineering` |
 | Followers **don't engage / drift** | **Retention** — weak Stories/community/relationship | Stories + broadcast channel + community/engagement routine |

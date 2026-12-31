@@ -26,8 +26,8 @@ Most "testing" on social is vibes — post two things, eyeball the likes, declar
 Real experimentation turns guesses into evidence: change **one variable**, control everything else, set
 the **decision rule before you publish**, and run it **long and often enough** to separate signal from
 noise. Organic can't give clean statistical significance (small samples, an algorithm in the middle), so
-you compensate with tighter controls, a **~20%+ effect threshold**, **guardrail metrics**, and **3–5
-repetitions** — and treat a single viral post as **noise, not a strategy.**
+you compensate with tighter controls, a **~20%+ effect threshold**, **guardrail metrics**, and **about
+10 of each version** — and treat a single viral post as **noise, not a strategy.**
 
 ## Read these first
 1. **brand-profile** — voice/format constraints for the variants.
@@ -41,7 +41,7 @@ repetitions** — and treat a single viral post as **noise, not a strategy.**
   publishing ("B wins if reach +15% and saves/reach not worse"); no post-hoc rationalizing.
 - **S — Set controls + sample:** same platform/format/topic/length/window; run ≥7 days (small accounts
   2–4 weeks); judge on a **~20%+ consistent effect** (a tie = "test elsewhere").
-- **T — Tally, repeat, scale:** **3–5 paired repetitions** before a "best practice"; log every test;
+- **T — Tally, repeat, scale:** **about 10 of each version** before a "best practice"; log every test;
   scale winners into the playbook (`content-recycling`), retire the rest.
 
 ## What to test (highest leverage, in your control)
@@ -77,7 +77,7 @@ skill. Publish variants: **scheduling-and-queue → Metricool** (controlled sequ
 
 ## Definition of done
 A clear hypothesis testing ONE variable tied to a KPI; identical controlled context; a primary metric +
-win threshold + guardrail set **before** publishing; duration ≥7 days (2–4 weeks small accounts) and 3–5
-paired repetitions; results read from native analytics and judged on a ~20%+ consistent effect (ties
+win threshold + guardrail set **before** publishing; duration ≥7 days (2–4 weeks small accounts) and about
+10 of each version; results read from native analytics and judged on a ~20%+ consistent effect (ties
 acknowledged); winners logged and scaled to content-recycling/strategy; organic limits stated, nothing
 fabricated or p-hacked, correctly distinguished from analytics-and-reporting and goals-and-kpis.

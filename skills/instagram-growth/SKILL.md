@@ -53,7 +53,7 @@ table in `references/format-and-diagnosis.md`.
 If reach is the issue: prioritize **Reels** (the non-follower engine), nail the **3-second hook**
 (watch time), and clear the **eligibility gates** — **original, no TikTok watermark**, has audio,
 under the length cap, **clear niche** (the algorithm must categorize you). Use **Trial Reels** to
-test with non-followers risk-free. → `reels-script`, `hook-writer`. See `references/the-growth-engine.md`.
+test new videos on non-followers first. → `reels-script`, `hook-writer`. See `references/the-growth-engine.md`.
 
 ## Step 3 — Pull the sends lever
 

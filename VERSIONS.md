@@ -6,6 +6,35 @@ version in `.claude-plugin/plugin.json`, `.claude-plugin/marketplace.json`, AND
 tag) on every release so plugin users receive updates; attach freshly built `dist/` ZIPs to
 each GitHub release.
 
+## v2.5.0 — December 2026
+
+- **Account guardrails in `weekly-content-batch` 2.5.0**, checked at kickoff per network: a daily
+  cap that only goes up when posts earn it and the user agrees, never above 3; stop after 3 posts
+  in a row under 20 views; a short pause when a week stays under the view floor; about 4 in 5
+  posts in the format that works; one change at a time against a control.
+- **No more copies.** Twins used to be the same video with another hook, one minute apart. A twin
+  is now a different video or it isn't made, and a trial reel is only for a new video. Replaces
+  the v2.2.0 routing. A copy check in step 6 stops the rest.
+- **`review-performance` 2.1.0** checks first whether the account is being shown, compares with the
+  account's own median, keeps trials apart, names where a reel loses people before suggesting a
+  fix, and may end on "no change".
+- **`hook-writer` 1.2.0:** plain titles pass the Restate test when the account's own numbers back
+  them, and scoring rejects weak hooks instead of picking winners.
+- `instagram-growth` and `tiktok-growth` diagnose near-zero views as "not being shown", instead of
+  a hook or volume problem. `experimentation-and-ab-testing` asks for about 10 of each version
+  instead of 3 to 5 pairs.
+- **Ideas adapted, in our own words, from MIT-licensed collections:** earning volume in stages and
+  the 1-in-5 test share from
+  [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills); own-median
+  comparisons and the hook-scoring test from
+  [Jakeschincariol/instagram-agent-skill](https://github.com/Jakeschincariol/instagram-agent-skill);
+  keeping trials out of the baseline from
+  [Ootto-AI/claude-content-skills](https://github.com/Ootto-AI/claude-content-skills); fault before
+  fix from
+  [Akshat-Agrawal18/brand-builder-plugin](https://github.com/Akshat-Agrawal18/brand-builder-plugin);
+  Instagram's list of reels it shows less from
+  [manifoldmcp/marketing-skills](https://github.com/manifoldmcp/marketing-skills).
+
 ## v2.4.0 — December 2026
 
 - **Brand and weekly upload folders.** Media uploaded for Metricool now goes in

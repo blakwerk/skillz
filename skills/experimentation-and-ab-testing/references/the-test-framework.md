@@ -21,7 +21,9 @@ observation alone can't). Setting the target is `goals-and-kpis`; reading the re
   on a **~20%+ consistent effect**, not a squeaker. A **tie** means "test elsewhere."
 
 ## T — Tally, repeat, scale
-- **3–5 paired repetitions** before you call it a "best practice" — one winner is noise.
+- **About 10 of each version**, taking turns, each shown to at least ~100 people, before you call it
+  a "best practice". On a small account 3–5 pairs can split 3 to 1 by luck more often than not.
+- **Don't post the versions as near-copies minutes apart**; the platform can hold back the second.
 - **Document** every test (hypothesis/variant/result/learning) in a log. **Scale** proven winners into
   the playbook (`content-recycling`) and feed `social-strategy`; retire what tied/lost.
 
@@ -32,6 +34,6 @@ VARIABLE: the ONE element changing (everything else identical)
 CONTROL: same platform/format/topic/length/posting window
 PRIMARY METRIC + DECISION RULE: e.g. "B wins if saves/reach +20%" (set before publishing)
 GUARDRAIL: the metric that must not get worse
-DURATION + REPS: >=7 days (small acct 2-4 wks); 3-5 paired tests
+DURATION + REPS: read each post at 7 days; ~10 of each version, taking turns
 READOUT: native analytics (analytics-and-reporting); log it; scale or drop
 ```

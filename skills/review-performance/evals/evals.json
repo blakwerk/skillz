@@ -1,16 +1,16 @@
 {
   "skill": "review-performance",
-  "version": "2.0.0",
+  "version": "2.1.0",
   "description": "Scenario tests for review-performance. A run passes only when every item in 'expect' is satisfied.",
   "evals": [
     {
-      "name": "pair-read",
-      "input": "How did last week's pairs do?",
+      "name": "hook-style-read",
+      "input": "Which hook style is working?",
       "expect": [
         "pulls metrics from Metricool via getAnalyticsAvailableMetrics then getAnalyticsDataByMetrics",
         "joins posts to the hook log",
-        "says which mechanism won per platform at 24h and 7 days",
-        "ends with exactly one thing to lean into"
+        "compares hook styles across different videos at 7 days and says 'too early to tell' under about 10 shown posts of each",
+        "ends with one thing to lean into, or 'no change: not enough data'"
       ]
     },
     {
@@ -28,6 +28,25 @@
         "reports it exactly as read if Metricool returns it",
         "if not returned, flags the gap instead of estimating",
         "does not treat a missing metric as zero"
+      ]
+    },
+    {
+      "name": "not-being-shown",
+      "input": "Which hooks won last week?",
+      "context": "9 of the last 10 posts got under 20 views.",
+      "expect": [
+        "says the account isn't being shown, so hooks can't be compared",
+        "lists what to check instead of suggesting new hooks or more posts"
+      ]
+    },
+    {
+      "name": "fault-before-fix",
+      "input": "Why did this reel stop at 150 views?",
+      "context": "70% stay past 3 seconds, average watch time is well under the account's median.",
+      "expect": [
+        "compares with the account's own median, not an outside benchmark",
+        "says the opening worked and the middle lost people",
+        "does not suggest a new hook"
       ]
     }
   ]

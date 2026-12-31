@@ -1,6 +1,6 @@
 {
   "skill": "schedule-on-metricool",
-  "version": "2.2.0",
+  "version": "2.3.0",
   "description": "Scenario tests for schedule-on-metricool. A run passes only when every item in 'expect' is satisfied.",
   "evals": [
     {
@@ -9,7 +9,7 @@
       "expect": [
         "confirms blogId and time zone with getBrandSettings",
         "checks getScheduledPosts for a clash first",
-        "main goes to Instagram REEL, TikTok and YouTube; twin to Instagram TRIAL_REEL and YouTube one minute later",
+        "if the two files are the same video with another hook, schedules only the first and says so; if they are different videos, spaces them out as two posts",
         "sets AI labels when the voiceover is AI",
         "schedules one post first and checks the response"
       ]
@@ -59,12 +59,11 @@
     },
     {
       "name": "trial-reel-gate-under-threshold",
-      "input": "Schedule this reel pair for Tuesday 9am. The profile says instagram_followers: 140.",
+      "input": "Schedule this new reel as a trial for Tuesday 9am. The profile says instagram_followers: 140.",
       "expect": [
         "checks the saved follower count against trial_reel_min_followers (default 200) before using TRIAL_REEL",
-        "main goes to Instagram as REEL",
-        "the twin also goes to Instagram as a normal REEL one minute later, with its own hook and caption line 1",
-        "says Trial Reels are off and why in the report"
+        "does not schedule it as a trial",
+        "says Trial Reels are off and why, and offers a normal REEL"
       ]
     },
     {

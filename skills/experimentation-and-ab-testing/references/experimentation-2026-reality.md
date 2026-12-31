@@ -20,7 +20,7 @@ reads the result.)
   algorithm intervenes) → look for a **consistent ~20%+ effect across multiple tests**, not a one-time
   winner. Paid: use platform/Optimizely/VWO significance (aim ~95%). **A tie is valuable** — that element
   doesn't move behavior, so test elsewhere.
-- **Repeat.** Aim for **3–5 paired tests** before declaring a new "best practice." One winner is noise; a
+- **Repeat.** Aim for **about 10 of each version** before declaring a new "best practice." One winner is noise; a
   pattern is signal.
 - **Control the context.** Same platform, format, similar topic, length, and posting window.
 - **Document.** Keep a testing log (hypothesis, variant, result, learning) or you re-learn the same things.
@@ -36,7 +36,7 @@ reads the result.)
 ## The process (6 steps)
 1. **Choose the test type** (creative / distribution / offer). 2. **Lock the variable** (one element).
 3. **Control the context** (same platform/format/topic/length/window). 4. **Define success** (primary
-metric + decision rule + guardrail, pre-set). 5. **Run repetitions** (3–5 paired). 6. **Document + scale**
+metric + decision rule + guardrail, pre-set). 5. **Run repetitions** (about 10 of each version). 6. **Document + scale**
 (log it; roll the winner into the playbook → `content-recycling`).
 
 ## Cadence
