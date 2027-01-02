@@ -52,11 +52,7 @@ if memory has none):
 
 If there's no profile, run `brand-profile` (and `voice-builder` if samples exist) first.
 
-### When building a reusable hook library
-
-Keep each hook usable on its own. Give it a short name, a concrete cue, the question or expectation it creates, and the payoff it requires. Use separate fields for delivery (Audio, Video, Text, Other) and the hypothesized mechanism (curiosity, surprise, recognition, proof, stakes, participation or unknown). Tag every contributing channel. Count matching subtitles once with the spoken line. Separate two cues when either still works alone. A plain script without production notes can leave delivery unspecified.
-
-Try a visible result with its cause withheld, then a recognizable situation with the same payoff. For example, show a wet umbrella opening indoors, or say “My upstairs neighbor just watered my desk.” Both need a real reveal. Test muted, audio-only and together. Give viewers enough context to form a question. [Headline field experiments](https://www.nature.com/articles/s41598-024-81575-9) support testing specificity in context. Their outcome was clicks. Measure retention separately.
+**Optional** — Only for explicit requests to catalogue reusable hooks. Ordinary hook writing and batch reviews skip this guide. See [guide](references/hook-catalogue.md).
 
 ## Step 1 — Pin the format and its cutoff
 

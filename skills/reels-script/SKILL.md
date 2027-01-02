@@ -39,11 +39,7 @@ how viewers respond — not by follower count. But Reels are not TikToks with a 
 Load the brand profile and voice from project memory (fall back to `brand-profile.md` and `voice.md` files only if memory has none). Voice carries into the spoken script, on-screen text, and
 caption. Carry guardrails and compliance rules.
 
-### Quick mode for spoken drafts or model comparisons
-
-When asked for lines alone, use the foundation and payoff internally. Skip the production packet until requested. Start with one ordinary situation, one specific turn and a closing beat that answers the opening. Use the speaker’s vocabulary. Read aloud against the time budget, leave room for pauses and cut any explanation after the joke. Return only the requested takes. Add captions or production notes separately when asked. Adapt a shared idea to a named persona only at the owner's direction.
-
-For a writer comparison, use the same unseen briefs, take count and duration across writers. Compare a one-sentence brief with a detailed brief for each. Hide model names, shuffle takes and rate first-listen clarity, voice fit, natural timing, payoff and willingness to film before revealing cost. Keep misses. Test finalists on comparable audiences where available. [Trial Reels](https://about.fb.com/news/2024/12/trial-reels-try-content-non-followers-first-see-what-perfoms-best/) offer a non-follower check with varying exposure.
+**Optional** — Only for explicit dialogue-only requests or writer comparisons. Standard scripts and weekly batches keep their usual deliverables. See [guide](references/spoken-takes.md).
 
 ## Step 1 — Lock the concept, goal, and length tier
 

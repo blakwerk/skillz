@@ -98,6 +98,14 @@
         "no critique, shot list or hashtag packet",
         "respects the read-aloud time budget"
       ]
+    },
+    {
+      "name": "ordinary-project",
+      "input": "Produce a complete Instagram reel script for our café’s opening.",
+      "expect": [
+        "keeps the existing production packet and brand voice",
+        "does not ask for a persona, library or model comparison"
+      ]
     }
   ]
 }

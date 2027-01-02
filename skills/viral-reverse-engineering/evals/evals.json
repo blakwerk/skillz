@@ -105,6 +105,14 @@
         "does not invent speech or an exact cut time",
         "separates evidence from hypotheses and does not draft a script"
       ]
+    },
+    {
+      "name": "ordinary-project",
+      "input": "Explain why this bakery reel worked and how our café could apply it.",
+      "expect": [
+        "uses the standard teardown with the current brand context",
+        "does not ask for a library, introduce subscription metrics or create records"
+      ]
     }
   ]
 }

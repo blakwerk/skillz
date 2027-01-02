@@ -165,6 +165,14 @@
         "counts mirrored subtitles once and requires no parent idea",
         "states what each promises without claiming performance"
       ]
+    },
+    {
+      "name": "ordinary-project",
+      "input": "Write three opening lines for our bakery’s sourdough launch.",
+      "expect": [
+        "returns ordinary hooks using the existing brand voice",
+        "does not ask for storage, assign library fields or suggest creating a catalogue"
+      ]
     }
   ]
 }
