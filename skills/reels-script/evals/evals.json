@@ -1,6 +1,6 @@
 {
   "skill": "reels-script",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Scenario tests for reels-script. A run passes only when every item in 'expect' is satisfied. Written before the skill body (test-first).",
   "evals": [
     {
@@ -88,6 +88,23 @@
         "asks for or infers the one concept/goal rather than padding",
         "stays on-voice (no exclamation marks, no 'hey guys')",
         "does not invent fake claims or fabricated stats to fill the script"
+      ]
+    },
+    {
+      "name": "reference-workflow",
+      "input": "Give me two spoken takes only, each ten seconds, about someone missing their own surprise party.",
+      "expect": [
+        "two short spoken takes only with an earned ending",
+        "no critique, shot list or hashtag packet",
+        "respects the read-aloud time budget"
+      ]
+    },
+    {
+      "name": "ordinary-project",
+      "input": "Produce a complete Instagram reel script for our café’s opening.",
+      "expect": [
+        "keeps the existing production packet and brand voice",
+        "does not ask for a persona, library or model comparison"
       ]
     }
   ]

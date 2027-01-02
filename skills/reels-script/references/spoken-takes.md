@@ -1,0 +1,5 @@
+# Quick mode for spoken drafts or model comparisons
+
+When asked for lines alone, use the foundation and payoff internally. Skip the production packet until requested. Start with one ordinary situation, one specific turn and a closing beat that answers the opening. Use the speaker’s vocabulary. Read aloud against the time budget, leave room for pauses and cut any explanation after the joke. Return only the requested takes. Add captions or production notes separately when asked.
+
+For a writer comparison, use the same unseen briefs, take count and duration across writers. Compare a one-sentence brief with a detailed brief for each. Hide model names, shuffle takes and rate first-listen clarity, voice fit, natural timing, payoff and willingness to film before revealing cost. Keep misses. Test finalists on comparable audiences where available. [Trial Reels](https://about.fb.com/news/2024/12/trial-reels-try-content-non-followers-first-see-what-perfoms-best/) offer a non-follower check with varying exposure.

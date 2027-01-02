@@ -13,7 +13,7 @@ description: >-
   (Metricool analytics for your own posts). Single-POST teardown only: for the account-level competitive
   landscape use competitor-analysis; for riding a live trend use trend-jacking.
 metadata:
-  version: 1.0.0
+  version: 1.1.0
 license: MIT
 ---
 
@@ -35,6 +35,8 @@ Two commitments:
 ## Step 0 — Read the foundation
 
 Load `brand-profile.md` and `audience.md` (for the "apply to your niche" step).
+
+**Optional** — Only for explicit requests to catalogue reference reels. Ordinary teardowns and competitor reviews skip this guide. See [guide](references/reference-catalogue.md).
 
 ## Step 1 — Source the content (the step everyone skips)
 

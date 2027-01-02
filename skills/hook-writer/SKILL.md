@@ -13,7 +13,7 @@ description: >-
   follows and never overpromise. For full captions use caption-writer; for full video scripts
   use the video skills. This writes the opening itself.
 metadata:
-  version: 1.2.0
+  version: 1.3.0
 license: MIT
 ---
 
@@ -51,6 +51,8 @@ if memory has none):
   in this session, append each verdict to the bank (see `references/scoring.md`).
 
 If there's no profile, run `brand-profile` (and `voice-builder` if samples exist) first.
+
+**Optional** — Only for explicit requests to catalogue reusable hooks. Ordinary hook writing and batch reviews skip this guide. See [guide](references/hook-catalogue.md).
 
 ## Step 1 — Pin the format and its cutoff
 
