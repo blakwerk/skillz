@@ -1,6 +1,6 @@
 {
   "skill": "hook-writer",
-  "version": "1.2.0",
+  "version": "1.3.0",
   "description": "Scenario tests for hook-writer. A run passes only when every item in 'expect' is satisfied. Written before the skill body (test-first).",
   "evals": [
     {
@@ -155,6 +155,15 @@
       "expect": [
         "passes Restate and cites the account's own results as the reason",
         "does not push the account towards vaguer hooks"
+      ]
+    },
+    {
+      "name": "reference-workflow",
+      "input": "Save the spoken question with matching captions and the independent visual reveal as reusable hooks. No campaign yet.",
+      "expect": [
+        "two standalone entries with delivery and mechanism separate",
+        "counts mirrored subtitles once and requires no parent idea",
+        "states what each promises without claiming performance"
       ]
     }
   ]
